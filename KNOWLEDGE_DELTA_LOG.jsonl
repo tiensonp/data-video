@@ -1,0 +1,96 @@
+{"knowledge_id": "K-B001-001", "delta": "NEW", "version": "1.0"}
+{"knowledge_id": "K-B001-002", "delta": "NEW", "version": "1.0"}
+{"knowledge_id": "K-B001-003", "delta": "NEW", "version": "1.0"}
+{"knowledge_id": "K-B001-004", "delta": "NEW", "version": "1.0"}
+{"knowledge_id": "K-B001-005", "delta": "NEW", "version": "1.0"}
+{"knowledge_id": "K-B001-006", "delta": "NEW", "version": "1.0"}
+{"knowledge_id": "K-B001-007", "delta": "NEW", "version": "1.0"}
+{"knowledge_id": "K-B001-008", "delta": "NEW", "version": "1.0"}
+{"knowledge_id": "K-B001-009", "delta": "NEW", "version": "1.0"}
+{"knowledge_id": "K-B001-010", "delta": "NEW", "version": "1.0"}
+{"knowledge_id": "K-B001-011", "delta": "NEW", "version": "1.0"}
+{"knowledge_id": "K-B001-012", "delta": "NEW", "version": "1.0"}
+{"knowledge_id": "K-B001-001", "delta": "REINFORCED", "version": "1.1", "evidence": [{"video_id": "V026", "timestamps": [0.0, 2.9333, 5.6]}, {"video_id": "V035", "timestamps": [0.0, 2.1333, 16.0, 18.1333]}], "note": "Thay đổi cỡ cảnh thấy ở video mới; camera/subject chưa phân giải.", "validation": "UNCHANGED"}
+{"knowledge_id": "K-B001-002", "delta": "REINFORCED", "version": "1.1", "evidence": [{"video_id": "V026", "timestamps": [5.6, 8.5333, 22.4]}, {"video_id": "V033", "timestamps": [0.0, 5.3333, 21.6, 24.2667]}, {"video_id": "V035", "timestamps": [8.0, 12.0, 14.1333]}], "note": "Nghiêng/đổi góc và trở lại mặt trước.", "validation": "UNCHANGED"}
+{"knowledge_id": "K-B001-003", "delta": "REINFORCED", "version": "1.1", "evidence": [{"video_id": "V022", "timestamps": [0.0, 2.9333, 10.1333, 13.0667]}, {"video_id": "V028", "timestamps": [0.0, 5.6, 11.4667, 12.8]}, {"video_id": "V035", "timestamps": [6.1333, 8.0, 14.1333]}], "note": "Cử chỉ tay quanh mặt và đầu.", "validation": "UNCHANGED"}
+{"knowledge_id": "K-B001-005", "delta": "REINFORCED", "version": "1.1", "evidence": [{"video_id": "V019", "timestamps": [9.0667, 11.2, 13.6, 15.7333]}, {"video_id": "V031", "timestamps": [8.008, 10.6773, 13.3467, 16.016]}, {"video_id": "V034", "timestamps": [0.0, 3.7333, 7.7333]}], "note": "Cận vải/bo tay và cấu trúc dệt nhìn thấy.", "validation": "UNCHANGED"}
+{"knowledge_id": "K-B001-007", "delta": "REINFORCED", "version": "1.1", "evidence": [{"video_id": "V021", "timestamps": [0.0, 3.4667, 17.0667, 20.5333, 30.6667]}], "note": "Mở gói, giới thiệu và mặc thử.", "validation": "UNCHANGED"}
+{"knowledge_id": "K-B001-008", "delta": "REINFORCED", "version": "1.1", "evidence": [{"video_id": "V023", "timestamps": [0.0, 1.6, 12.2667]}, {"video_id": "V034", "timestamps": [0.0, 15.4667, 19.2, 34.6667]}], "note": "Hai màu/áo trong cùng khung; không xác nhận SKU.", "validation": "UNCHANGED"}
+{"knowledge_id": "K-B001-009", "delta": "REINFORCED", "version": "1.1", "evidence": [{"video_id": "V033", "timestamps": [0.0, 10.6667, 18.9333, 24.2667]}, {"video_id": "V030", "timestamps": [0.0, 5.3333, 10.4, 15.7333]}, {"video_id": "V036", "timestamps": [3.4667, 10.4, 24.2667]}], "note": "Bối cảnh đời thường có lớp không gian phụ.", "validation": "UNCHANGED"}
+{"knowledge_id": "K-B001-010", "delta": "REINFORCED", "version": "1.1", "evidence": [{"video_id": "V028", "timestamps": [0.0, 4.2667, 5.6, 8.5333, 12.8]}], "note": "Cử chỉ ngồi, góc quay hẹp, thay pose.", "validation": "UNCHANGED"}
+{"knowledge_id": "K-B002-001", "delta": "NEW", "version": "1.0", "batch": "B002"}
+{"knowledge_id": "K-B002-002", "delta": "NEW", "version": "1.0", "batch": "B002"}
+{"knowledge_id": "K-B002-003", "delta": "NEW", "version": "1.0", "batch": "B002"}
+{"knowledge_id": "K-B002-004", "delta": "NEW", "version": "1.0", "batch": "B002"}
+{"knowledge_id": "K-B002-005", "delta": "NEW", "version": "1.0", "batch": "B002"}
+{"knowledge_id": "K-B002-006", "delta": "NEW", "version": "1.0", "batch": "B002"}
+{"knowledge_id": "K-B002-007", "delta": "NEW", "version": "1.0", "batch": "B002"}
+{"knowledge_id": "K-B002-008", "delta": "NEW", "version": "1.0", "batch": "B002"}
+{"knowledge_id": "K-B001-001", "delta": "REINFORCED", "version": "1.2", "batch": "B003", "note": "Cỡ cảnh xa/gần; chưa tách camera và chủ thể."}
+{"knowledge_id": "K-B001-002", "delta": "REINFORCED", "version": "1.2", "batch": "B003", "note": "Thêm váy dài, áo polo và áo dài; giữ góc có bằng chứng SKU."}
+{"knowledge_id": "K-B001-003", "delta": "REINFORCED", "version": "1.2", "batch": "B003", "note": "Cử chỉ tay quanh mặt/vài, bàn tay mở/khép; beat chưa xác nhận."}
+{"knowledge_id": "K-B001-004", "delta": "REINFORCED", "version": "1.1", "batch": "B003", "note": "Mở tay với áo dài; tránh khăn/tà che form."}
+{"knowledge_id": "K-B001-005", "delta": "REINFORCED", "version": "1.2", "batch": "B003", "note": "Cận cổ cao và vân dệt; không xác nhận thành phần sợi."}
+{"knowledge_id": "K-B001-006", "delta": "REINFORCED", "version": "1.1", "batch": "B003", "note": "Toàn thân xen cận chi tiết áo dài."}
+{"knowledge_id": "K-B001-009", "delta": "REINFORCED", "version": "1.2", "batch": "B003", "note": "Bối cảnh trang trí đỏ, kệ phòng, hiên mái tôn; chưa có tác động retention."}
+{"knowledge_id": "K-B002-001", "delta": "REINFORCED", "version": "1.1", "batch": "B003", "note": "Áo cổ cao trên móc, cận thân và cổ."}
+{"knowledge_id": "K-B002-007", "delta": "REINFORCED", "version": "1.1", "batch": "B003", "note": "Mirror fashion với mặt bị che/crop và tay còn lại tạo dáng."}
+{"knowledge_id": "K-B002-008", "delta": "REINFORCED", "version": "1.1", "batch": "B003", "note": "Phối áo mắt thưa với lớp trong, gile và áo tay dài."}
+{"knowledge_id": "K-B003-001", "delta": "NEW", "version": "1.0", "batch": "B003"}
+{"knowledge_id": "K-B003-002", "delta": "NEW", "version": "1.0", "batch": "B003"}
+{"knowledge_id": "K-B003-003", "delta": "NEW", "version": "1.0", "batch": "B003"}
+{"knowledge_id": "K-B003-004", "delta": "NEW", "version": "1.0", "batch": "B003"}
+{"knowledge_id": "K-B003-005", "delta": "NEW", "version": "1.0", "batch": "B003"}
+{"knowledge_id": "K-B003-006", "delta": "NEW", "version": "1.0", "batch": "B003"}
+{"knowledge_id": "K-B003-007", "delta": "NEW", "version": "1.0", "batch": "B003"}
+{"knowledge_id": "K-B003-008", "delta": "NEW", "version": "1.0", "batch": "B003"}
+{"knowledge_id": "K-B003-009", "delta": "NEW", "version": "1.0", "batch": "B003"}
+{"knowledge_id": "K-B003-010", "delta": "NEW", "version": "1.0", "batch": "B003"}
+{"knowledge_id": "K-B004-001", "delta": "NEW", "version": "1.0", "batch": "B004", "evidence": [{"video_id": "V080", "timestamps": [0.0, 2.125, 4.2083, 6.3333, 8.4167, 10.5, 14.7083]}]}
+{"knowledge_id": "K-B004-002", "delta": "NEW", "version": "1.0", "batch": "B004", "evidence": [{"video_id": "V075", "timestamps": [0.0, 2.875, 5.7083, 14.2083, 19.875]}, {"video_id": "V081", "timestamps": [0.0, 2.8, 5.6, 8.4, 13.9667, 16.7667]}, {"video_id": "V072", "timestamps": [1.8667, 3.7333, 5.5667, 7.4333, 9.2667]}]}
+{"knowledge_id": "K-B004-003", "delta": "NEW", "version": "1.0", "batch": "B004", "evidence": [{"video_id": "V082", "timestamps": [0.0, 2.6667, 10.625, 13.25, 15.9167, 18.5417]}, {"video_id": "V080", "timestamps": [10.5, 12.625, 14.7083]}]}
+{"knowledge_id": "K-B004-004", "delta": "NEW", "version": "1.0", "batch": "B004", "evidence": [{"video_id": "V070", "timestamps": [0.0, 3.9583, 11.875, 15.8333, 19.7917, 23.7083, 27.6667]}, {"video_id": "V083", "timestamps": [0.0, 10.0333, 15.0333, 20.0333, 35.0667]}]}
+{"knowledge_id": "K-B004-005", "delta": "NEW", "version": "1.0", "batch": "B004", "evidence": [{"video_id": "V076", "timestamps": [9.5667]}, {"video_id": "V078", "timestamps": [6.8333, 9.5667]}, {"video_id": "V079", "timestamps": [9.7333]}]}
+{"knowledge_id": "K-B001-002", "delta": "REINFORCED", "version": "1.3", "batch": "B004", "evidence": [{"video_id": "V072", "timestamps": [0.0, 1.8667, 9.2667, 11.1333, 12.9667]}, {"video_id": "V074", "timestamps": [0.0, 2.8333, 5.625, 14.0833, 16.875]}], "validation": "UNCHANGED"}
+{"knowledge_id": "K-B001-003", "delta": "REINFORCED", "version": "1.3", "batch": "B004", "evidence": [{"video_id": "V076", "timestamps": [1.3667, 2.7333, 4.1, 8.2, 9.5667]}, {"video_id": "V077", "timestamps": [2.1333, 6.3333, 12.6333, 14.7333]}], "validation": "UNCHANGED"}
+{"knowledge_id": "K-B001-005", "delta": "REINFORCED", "version": "1.3", "batch": "B004", "evidence": [{"video_id": "V070", "timestamps": [11.875, 15.8333]}, {"video_id": "V083", "timestamps": [10.0333, 15.0333]}], "validation": "UNCHANGED"}
+{"knowledge_id": "K-B002-001", "delta": "REINFORCED", "version": "1.2", "batch": "B004", "evidence": [{"video_id": "V070", "timestamps": [0.0, 3.9583, 7.9167, 19.7917, 23.7083]}, {"video_id": "V083", "timestamps": [0.0, 20.0333, 30.0333, 35.0667]}], "validation": "UNCHANGED"}
+{"knowledge_id": "K-B005-001", "delta": "NEW", "version": "1.0", "batch": "B005", "evidence": [{"video_id": "V086", "timestamps": [0.0, 5.26667, 21.03333, 31.53333, 36.76667]}], "validation": "NOT_RUN"}
+{"knowledge_id": "K-B005-002", "delta": "NEW", "version": "1.0", "batch": "B005", "evidence": [{"video_id": "V085", "timestamps": [0.0, 5.79167, 23.125]}, {"video_id": "V087", "timestamps": [0.0, 5.43333, 32.53333]}, {"video_id": "V088", "timestamps": [0.0, 11.7, 40.86667]}, {"video_id": "V091", "timestamps": [0.0, 24.23333, 42.4]}], "validation": "NOT_RUN"}
+{"knowledge_id": "K-B005-003", "delta": "NEW", "version": "1.0", "batch": "B005", "evidence": [{"video_id": "V090", "timestamps": [0.0, 14.70833, 22.04167, 29.375, 51.375]}, {"video_id": "V094", "timestamps": [0.0, 6.6, 13.2, 23.1]}], "validation": "NOT_RUN"}
+{"knowledge_id": "K-B001-002", "delta": "REINFORCED", "version": "1.4", "batch": "B005", "evidence": [{"video_id": "V084", "timestamps": [0.0, 3.41667, 4.54167, 7.91667]}, {"video_id": "V088", "timestamps": [0.0, 11.7, 17.53333]}], "validation": "UNCHANGED"}
+{"knowledge_id": "K-B001-006", "delta": "REINFORCED", "version": "1.2", "batch": "B005", "evidence": [{"video_id": "V087", "timestamps": [0.0, 16.3, 21.7, 27.1]}, {"video_id": "V091", "timestamps": [0.0, 18.16667, 24.23333, 36.33333, 42.4]}], "validation": "UNCHANGED"}
+{"knowledge_id": "K-B003-001", "delta": "REINFORCED", "version": "1.1", "batch": "B005", "evidence": [{"video_id": "V089", "timestamps": [4.26667, 6.4, 14.9]}, {"video_id": "V092", "timestamps": [1.4, 2.8, 7.0, 9.8]}, {"video_id": "V093", "timestamps": [14.16667, 17.0]}], "validation": "UNCHANGED"}
+{"knowledge_id": "K-B003-003", "delta": "REINFORCED", "version": "1.1", "batch": "B005", "evidence": [{"video_id": "V090", "timestamps": [0.0, 7.375, 14.70833, 36.70833, 44.04167]}, {"video_id": "V092", "timestamps": [0.0, 4.2, 8.4]}], "validation": "UNCHANGED"}
+{"knowledge_id": "K-B003-005", "delta": "REINFORCED", "version": "1.1", "batch": "B005", "evidence": [{"video_id": "V085", "timestamps": [0.0, 17.33333, 40.45833]}, {"video_id": "V084", "timestamps": [0.0, 3.41667, 7.91667]}], "validation": "UNCHANGED"}
+{"knowledge_id": "K-B002-007", "delta": "REINFORCED", "version": "1.2", "batch": "B005", "evidence": [{"video_id": "V084", "timestamps": [0.0, 3.41667, 4.54167, 7.91667]}, {"video_id": "V094", "timestamps": [0.0, 3.3, 9.9, 19.8]}], "validation": "UNCHANGED"}
+{"knowledge_id": "K-R001-001", "delta": "SPECIALIZED", "version": "R001.1", "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-R001-002", "delta": "SPECIALIZED", "version": "R001.1", "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-R001-003", "delta": "SPECIALIZED", "version": "R001.1", "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-R001-006", "delta": "SPECIALIZED", "version": "R001.1", "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-R001-007", "delta": "SPECIALIZED", "version": "R001.1", "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-R001-008", "delta": "SPECIALIZED", "version": "R001.1", "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-R001-009", "delta": "SPECIALIZED", "version": "R001.1", "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-R001-012", "delta": "SPECIALIZED", "version": "R001.1", "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-R001-013", "delta": "SPECIALIZED", "version": "R001.1", "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-B006-001", "delta": "NEW", "version": "B006.1-R001.1-P001.1", "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-B006-002", "delta": "NEW", "version": "B006.1-R001.1-P001.1", "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-B001-003", "delta": "CORROBORATING_OBSERVATIONS", "version": "B006.1-R001.1-P001.1", "source_ids": ["V095", "V096", "V102"], "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-B002-008", "delta": "CORROBORATING_OBSERVATIONS", "version": "B006.1-R001.1-P001.1", "source_ids": ["V096", "V098"], "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-R001-006", "delta": "CORROBORATING_OBSERVATIONS", "version": "B006.1-R001.1-P001.1", "source_ids": ["V101"], "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-R001-007", "delta": "CORROBORATING_OBSERVATIONS", "version": "B006.1-R001.1-P001.1", "source_ids": ["V097", "V098"], "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-R001-009", "delta": "CORROBORATING_OBSERVATIONS", "version": "B006.1-R001.1-P001.1", "source_ids": ["V101", "V103"], "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-R001-012", "delta": "CORROBORATING_OBSERVATIONS", "version": "B006.1-R001.1-P001.1", "source_ids": ["V099"], "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-B007-001", "delta": "NEW", "version": "B007.1-R001.1-P001.1", "source_ids": ["V107", "V112"], "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-B001-002", "delta": "CORROBORATING_OBSERVATIONS", "version": "B007.1-R001.1-P001.1", "source_ids": ["V108", "V109", "V119"], "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-B001-003", "delta": "CORROBORATING_OBSERVATIONS", "version": "B007.1-R001.1-P001.1", "source_ids": ["V104", "V105", "V107", "V112"], "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-B001-004", "delta": "CORROBORATING_OBSERVATIONS", "version": "B007.1-R001.1-P001.1", "source_ids": ["V106", "V109"], "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-B002-005", "delta": "CORROBORATING_OBSERVATIONS", "version": "B007.1-R001.1-P001.1", "source_ids": ["V114"], "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-B002-008", "delta": "CORROBORATING_OBSERVATIONS", "version": "B007.1-R001.1-P001.1", "source_ids": ["V106", "V109"], "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-B004-005", "delta": "CORROBORATING_OBSERVATIONS", "version": "B007.1-R001.1-P001.1", "source_ids": ["V111", "V115"], "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-R001-002", "delta": "CORROBORATING_OBSERVATIONS", "version": "B007.1-R001.1-P001.1", "source_ids": ["V109", "V117", "V118"], "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-B008-001", "delta": "NEW", "version": "B008.1-R001.1-P001.1", "source_ids": ["V123", "V126"], "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-B008-002", "delta": "NEW", "version": "B008.1-R001.1-P001.1", "source_ids": ["V127", "V129"], "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-R001-003", "delta": "CORROBORATING_OBSERVATIONS", "version": "B008.1-R001.1-P001.1", "source_ids": ["V123"], "evidence": ["batch008_evidence/V123_focus.jpg"], "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-R001-002", "delta": "CORROBORATING_OBSERVATIONS", "version": "B008.1-R001.1-P001.1", "source_ids": ["V125", "V128"], "evidence": ["batch008_evidence/V128_focus.jpg", "batch008_evidence/focus.json"], "performance_validation": "NOT_RUN"}
+{"knowledge_id": "K-B001-003", "delta": "CORROBORATING_OBSERVATIONS", "version": "B008.1-R001.1-P001.1", "source_ids": ["V121", "V122", "V124", "V130"], "evidence": [], "performance_validation": "NOT_RUN"}

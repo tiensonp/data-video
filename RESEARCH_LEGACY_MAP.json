@@ -1,0 +1,158 @@
+[
+  {
+    "legacy": {
+      "id": "D-B001-01",
+      "finding": "V009 và V018 có bối cảnh/trang phục tương tự; cần fingerprint theo đoạn trước khi đếm độc lập",
+      "status": "HYPOTHESIS"
+    },
+    "research_id": "R-ADR-005"
+  },
+  {
+    "legacy": {
+      "id": "D-B001-02",
+      "finding": "Đo histogram ngưỡng 0.50 không phát hiện được một số thay đổi thấy rõ trong frame mẫu; không dùng làm EDL đã xác nhận",
+      "status": "OBSERVED_METHOD_LIMIT"
+    },
+    "research_id": "R-ADR-003"
+  },
+  {
+    "legacy": {
+      "id": "D-B001-03",
+      "finding": "16 video dọc, 2 ngang; không resize sai tỷ lệ khi đánh giá form",
+      "status": "MEASURED"
+    },
+    "research_id": "R-ADR-011"
+  },
+  {
+    "legacy": {
+      "id": "D-B002-01",
+      "finding": "V019/V025/V032 tương tự áo, phông và thao tác; V020/V030 tương tự bối cảnh/áo. Không đếm như nguồn độc lập trước kiểm fingerprint đoạn.",
+      "status": "HYPOTHESIS"
+    },
+    "research_id": "R-ADR-005"
+  },
+  {
+    "legacy": {
+      "id": "D-B002-02",
+      "finding": "V029 đạo cụ đầu bất thường tại chủ thể; có thể gây tò mò nhưng không có metrics.",
+      "status": "OBSERVED_PATTERN"
+    },
+    "research_id": "R-ADR-013"
+  },
+  {
+    "legacy": {
+      "id": "D-B002-03",
+      "finding": "V027,V031,V033 không phải 9:16. Đã sửa ảnh bằng chứng giữ tỷ lệ; metric resize vẫn bị biến dạng, không so tuyệt đối giữa tỷ lệ.",
+      "status": "OBSERVED_METHOD_LIMIT"
+    },
+    "research_id": "R-ADR-011"
+  },
+  {
+    "legacy": {
+      "id": "D-B002-04",
+      "finding": "8/18 audio có ứng viên autocorrelation >=0.5; half/double ambiguity, không xác minh beat.",
+      "status": "MEASURED_SIGNAL_ONLY"
+    },
+    "research_id": "R-ADR-010"
+  },
+  {
+    "legacy": {
+      "id": "D-B002-05",
+      "finding": "V036 các mẫu pose gần giống nhau; cần kiểm frame duplicate/freeze hoặc montage trước khi suy nhịp dựng.",
+      "status": "HYPOTHESIS"
+    },
+    "research_id": "R-ADR-003"
+  },
+  {
+    "legacy": {
+      "batch": "B003",
+      "description": "V040/V058 rất tương đồng áo mắt thưa, váy phồng, gương và cử chỉ; cần fingerprint temporal, không tính độc lập."
+    },
+    "research_id": "R-ADR-005"
+  },
+  {
+    "legacy": {
+      "batch": "B003",
+      "description": "V041/V043/V063/V069 váy nâu bóng và dạng gesture tương tự, khác bối cảnh/pose; không kết luận cùng footage."
+    },
+    "research_id": "R-ADR-005"
+  },
+  {
+    "legacy": {
+      "batch": "B003",
+      "description": "V047/V048/V054 có khăn tua rua; cần lấy mẫu dày quanh nâng/hạ tay để đo lag và occlusion."
+    },
+    "research_id": "R-ADR-002"
+  },
+  {
+    "legacy": {
+      "batch": "B003",
+      "description": "V045 bố cục đôi/cận chồng; histogram toàn khung bỏ sót một số cut hoặc insert; cần scene/region detection."
+    },
+    "research_id": "R-ADR-003"
+  },
+  {
+    "legacy": {
+      "id": "D-B004-01",
+      "finding": "V071 và V073 tương tự váy/bối cảnh; V076 và V078 cùng thời lượng và phông, nhưng trang phục khác. Cần fingerprint theo đoạn; không gộp hoặc coi là nguồn độc lập đã xác minh.",
+      "status": "HYPOTHESIS"
+    },
+    "research_id": "R-ADR-005"
+  },
+  {
+    "legacy": {
+      "id": "D-B004-02",
+      "finding": "V080 nắm tay và đổi hướng nhìn; cần tracking hai chủ thể, kiểm tra điểm tiếp xúc và bố cục sản phẩm theo từng người.",
+      "status": "OBSERVED_METHOD_LIMIT"
+    },
+    "research_id": "R-ADR-001"
+  },
+  {
+    "legacy": {
+      "id": "D-B004-03",
+      "finding": "V082 và V080 có hình chồng; cần phân biệt transition chủ đích với artifact, không dùng flow toàn khung để suy động tác.",
+      "status": "OBSERVED_METHOD_LIMIT"
+    },
+    "research_id": "R-ADR-003"
+  },
+  {
+    "legacy": {
+      "id": "D-B004-04",
+      "finding": "Flow B004 giữ tỷ lệ ảnh theo cạnh dài 160px, không so số tuyệt đối với batch cũ. Audio chỉ RMS/peak mono, chưa đo chu kỳ/beat.",
+      "status": "MEASURED_METHOD_LIMIT"
+    },
+    "research_id": "R-ADR-011"
+  },
+  {
+    "legacy": {
+      "id": "D-B005-01",
+      "finding": "V085/V087/V088/V090/V091 có kiểu vách xám sàn bóng tương tự; không kết luận chung nguồn; cần fingerprint.",
+      "status": "HYPOTHESIS"
+    },
+    "research_id": "R-ADR-005"
+  },
+  {
+    "legacy": {
+      "id": "D-B005-02",
+      "finding": "V086 có ô và người/thiết bị hậu cảnh, chưa biết hành động liên tục hay hiệu quả chú ý.",
+      "status": "OBSERVED_PATTERN"
+    },
+    "research_id": "R-ADR-009"
+  },
+  {
+    "legacy": {
+      "id": "D-B005-03",
+      "finding": "Trừ median flow chỉ là proxy dịch chuyển chung, không loại zoom, rotation, parallax, chủ thể lớn hoặc cut.",
+      "status": "OBSERVED_METHOD_LIMIT"
+    },
+    "research_id": "R-ADR-011"
+  },
+  {
+    "legacy": {
+      "id": "D-B005-04",
+      "finding": "V094 có phản chiếu gương và nhiều biến thể màu; cần kiểm phản chiếu/chi tiết SKU trên render.",
+      "status": "OBSERVED_PATTERN"
+    },
+    "research_id": "R-ADR-006"
+  }
+]

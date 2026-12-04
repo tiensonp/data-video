@@ -1,0 +1,143 @@
+{
+  "MULTI_PERSON_MOTION_LIBRARY": {
+    "research_id": "R-ADR-001",
+    "module_id": "PM-R001-001",
+    "status": "PARTIAL_OR_DESIGN_ONLY"
+  },
+  "GROUP_CHOREOGRAPHY_MODULE": {
+    "research_id": "R-ADR-001",
+    "module_id": "PM-R001-001",
+    "status": "PARTIAL_OR_DESIGN_ONLY"
+  },
+  "LAYERED_GARMENT_PHYSICS_LIBRARY": {
+    "research_id": "R-ADR-002",
+    "module_id": "PM-R001-002",
+    "status": "PARTIAL_OR_DESIGN_ONLY"
+  },
+  "LAYERED_MATERIAL_DYNAMICS_LIBRARY": {
+    "research_id": "R-ADR-002",
+    "module_id": "PM-R001-002",
+    "status": "PARTIAL_OR_DESIGN_ONLY"
+  },
+  "TRANSITION_CLASSIFICATION_LIBRARY": {
+    "research_id": "R-ADR-003",
+    "module_id": "PM-R001-003",
+    "status": "PARTIAL_OR_DESIGN_ONLY"
+  },
+  "ARTIFACT_REPAIR_MODULE": {
+    "research_id": "R-ADR-003",
+    "module_id": "PM-R001-003",
+    "status": "PARTIAL_OR_DESIGN_ONLY"
+  },
+  "ADAPTIVE_MOTION_RETARGETING_MODULE": {
+    "research_id": "R-ADR-004",
+    "module_id": "PM-R001-004",
+    "status": "PARTIAL_OR_DESIGN_ONLY"
+  },
+  "REFLECTION_INTELLIGENCE_MODULE": {
+    "research_id": "R-ADR-006",
+    "module_id": "PM-R001-006",
+    "status": "PARTIAL_OR_DESIGN_ONLY"
+  },
+  "REFLECTION_QUALITY_GATE": {
+    "research_id": "R-ADR-006",
+    "module_id": "PM-R001-006",
+    "status": "PARTIAL_OR_DESIGN_ONLY"
+  },
+  "GAIT_LIBRARY": {
+    "research_id": "R-ADR-007",
+    "module_id": "PM-R001-007",
+    "status": "PARTIAL_OR_DESIGN_ONLY"
+  },
+  "CATWALK_MODULE": {
+    "research_id": "R-ADR-007",
+    "module_id": "PM-R001-007",
+    "status": "PARTIAL_OR_DESIGN_ONLY"
+  },
+  "FOOT_CONTACT_VALIDATION": {
+    "research_id": "R-ADR-007",
+    "module_id": "PM-R001-007",
+    "status": "PARTIAL_OR_DESIGN_ONLY"
+  },
+  "VARIANT_CONTINUITY_MODULE": {
+    "research_id": "R-ADR-008",
+    "module_id": "PM-R001-008",
+    "status": "PARTIAL_OR_DESIGN_ONLY"
+  },
+  "BACKGROUND_CHOREOGRAPHY_MODULE": {
+    "research_id": "R-ADR-009",
+    "module_id": "PM-R001-009",
+    "status": "PARTIAL_OR_DESIGN_ONLY"
+  },
+  "MUSIC_MOTION_ALIGNMENT_LIBRARY": {
+    "research_id": "R-ADR-010",
+    "module_id": "PM-R001-010",
+    "status": "PARTIAL_OR_DESIGN_ONLY"
+  },
+  "BEAT_DRIVEN_CHOREOGRAPHY_MODULE": {
+    "research_id": "R-ADR-010",
+    "module_id": "PM-R001-010",
+    "status": "PARTIAL_OR_DESIGN_ONLY"
+  },
+  "MOTION_MEASUREMENT_PROTOCOL": {
+    "research_id": "R-ADR-011",
+    "module_id": "PM-R001-011",
+    "status": "PARTIAL_OR_DESIGN_ONLY"
+  },
+  "MOTION_EVIDENCE_LIBRARY": {
+    "research_id": "R-ADR-011",
+    "module_id": "PM-R001-011",
+    "status": "PARTIAL_OR_DESIGN_ONLY"
+  },
+  "PRODUCT_ONLY_FASHION_BRANCH": {
+    "research_id": "R-ADR-012",
+    "module_id": "PM-R001-012",
+    "status": "PARTIAL_OR_DESIGN_ONLY"
+  },
+  "CURIOSITY_SOURCE_LIBRARY": {
+    "research_id": "R-ADR-013",
+    "module_id": "PM-R001-013",
+    "status": "PARTIAL_OR_DESIGN_ONLY"
+  },
+  "ATTENTION_BALANCE_MODULE": {
+    "research_id": "R-ADR-013",
+    "module_id": "PM-R001-013",
+    "status": "PARTIAL_OR_DESIGN_ONLY"
+  },
+  "LIVING_WORLD_VALIDATION": {
+    "research_id": "R-ADR-014",
+    "module_id": "PM-R001-014",
+    "status": "PARTIAL_OR_DESIGN_ONLY"
+  },
+  "CHOREOGRAPHY_REUSE_MODULE": {
+    "research_ids": [
+      "R-ADR-004",
+      "R-ADR-005",
+      "R-ADR-010"
+    ],
+    "module_id": "PM-B007-001",
+    "knowledge_id": "K-B007-001",
+    "test_id": "T21",
+    "status": "PARTIAL_OR_DESIGN_ONLY",
+    "evidence": "batch007_evidence/focus.json"
+  },
+  "HIGH_ANGLE_DEPTH_GESTURE": {
+    "knowledge_id": "K-B008-001",
+    "module_id": "PM-B008-001",
+    "status": "PARTIAL_OR_DESIGN_ONLY",
+    "evidence": [
+      "evidence/V123.jpg",
+      "evidence/V126.jpg",
+      "batch008_evidence/V126_focus.jpg"
+    ]
+  },
+  "PRINT_DETAIL_CONTINUITY": {
+    "knowledge_id": "K-B008-002",
+    "module_id": "PM-B008-002",
+    "status": "PARTIAL_OR_DESIGN_ONLY",
+    "evidence": [
+      "evidence/V127.jpg",
+      "evidence/V129.jpg"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "batch": "B008",
+  "parent_batch": "B007",
+  "distinct_files": 10,
+  "duration_seconds": 121.064944,
+  "decoded_frames": 3630,
+  "metric_sample_frames": 487,
+  "visual_review_frames": 171,
+  "domains": {
+    "FASHION": 10
+  },
+  "cumulative": {
+    "distinct_files": 130,
+    "duration_seconds": 2653.1433570000004,
+    "decoded_frames": 79171,
+    "metric_sample_frames": 9393,
+    "visual_review_frames": 1359,
+    "domains": {
+      "FASHION": 129,
+      "UNKNOWN_DOMAIN": 1
+    }
+  },
+  "deduplication": "SHA256 unique; 45 within-batch coarse pair screens; source independence unverified",
+  "performance": "UNKNOWN"
+}

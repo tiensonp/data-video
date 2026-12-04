@@ -1,0 +1,18 @@
+{
+  "exact_existing": [
+    [
+      "oIOMSQDNqrB7MhejBnFEgEDaE4ARkcAEIZfKcz.mp4",
+      "V051",
+      "b1fc2db54671aab0c47609610fa5142800c643393d62743def02f4e7208f47c7"
+    ],
+    [
+      "oUAFTng8jVQZeoDeCBMBP4WSssZgAAegYgLSRI.mp4",
+      "V057",
+      "f7ccbe078614376f74b5166f5907f9c577f4d7c3a365f063136262127c272d0d"
+    ]
+  ],
+  "repeated_name": "ospRIfovAzdjAQj0VIIGS4LLImDeoFeLCNgEG8.mp4",
+  "repeat_bytes_verification": "UNAVAILABLE_SEPARATE_COPY",
+  "upload_events": 17,
+  "accessible_paths": 16
+}

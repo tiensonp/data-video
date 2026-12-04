@@ -1,0 +1,29 @@
+{
+  "render_failures": [],
+  "method_failures": [
+    {
+      "failure_id": "MF-P001-001",
+      "tool": "GrabCut",
+      "source": "V019 1.0s",
+      "evidence": "production_evidence/V019_grabcut.jpg",
+      "observed": "mask bỏ sót tay áo",
+      "status": "FAIL_PRODUCT_MASK",
+      "root_cause": "ROI crop/màu nền tương tự là giả thuyết",
+      "repair": "Dùng reference nhiều góc, manual mask/segmentation model đã xác minh; không dùng mask này làm product lock."
+    }
+  ],
+  "root_cause_taxonomy": [
+    "PROMPT_AMBIGUITY",
+    "PROMPT_CONFLICT",
+    "EXCESSIVE_COMPLEXITY",
+    "REFERENCE_ERROR",
+    "PRODUCT_INFORMATION_MISSING",
+    "MOTION_CONTROL_LIMITATION",
+    "MODEL_LIMITATION",
+    "TEMPORAL_INCONSISTENCY",
+    "AUDIO_SYNC_ERROR",
+    "PHYSICS_ERROR",
+    "GENERATION_RANDOMNESS",
+    "UNKNOWN_CAUSE"
+  ]
+}

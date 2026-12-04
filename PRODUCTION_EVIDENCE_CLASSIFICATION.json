@@ -1,0 +1,377 @@
+{
+  "source_cards": [
+    {
+      "knowledge_id": "K-B001-001",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B001-002",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B001-003",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B001-004",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B001-005",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B001-006",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B001-007",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B001-008",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B001-009",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B001-010",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B001-011",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B001-012",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B002-001",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B002-002",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B002-003",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B002-004",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B002-005",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B002-006",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B002-007",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B002-008",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B003-001",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B003-002",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B003-003",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B003-004",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B003-005",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B003-006",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B003-007",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B003-008",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B003-009",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B003-010",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B004-001",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B004-002",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B004-003",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B004-004",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B004-005",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B005-001",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B005-002",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B005-003",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-R001-001",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-R001-002",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-R001-003",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-R001-006",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-R001-007",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-R001-008",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-R001-009",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-R001-012",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-R001-013",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "Source label follows prior evidence; production is hypothesis, not validation."
+    },
+    {
+      "knowledge_id": "K-B006-001",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN"
+    },
+    {
+      "knowledge_id": "K-B006-002",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN"
+    },
+    {
+      "knowledge_id": "K-B007-001",
+      "source_class": "SOURCE_OBSERVED_AND_MEASURED_SIGNAL",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN",
+      "note": "No render or source independence confirmation."
+    },
+    {
+      "knowledge_id": "K-B008-001",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN"
+    },
+    {
+      "knowledge_id": "K-B008-002",
+      "source_class": "SOURCE_OBSERVED",
+      "production_class": "PROMPT_DESIGNED",
+      "performance": "NOT_RUN"
+    }
+  ],
+  "production_labels": [
+    "SOURCE_OBSERVED",
+    "SOURCE_MEASURED",
+    "THEORETICAL",
+    "PRODUCTION_HYPOTHESIS",
+    "PROMPT_DESIGNED",
+    "RENDER_TESTED",
+    "RENDER_VALIDATED",
+    "RENDER_FAILED",
+    "TOOL_SPECIFIC_VALIDATED",
+    "PERFORMANCE_VALIDATED"
+  ],
+  "control_class": "THEORETICAL/MEASURED_CONTROL; no source production promotion"
+}

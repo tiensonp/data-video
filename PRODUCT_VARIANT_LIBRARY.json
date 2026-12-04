@@ -1,0 +1,39 @@
+{
+  "family_id": "PF-R001-V094-VISUAL",
+  "status": "VISUAL_GROUP_ONLY_NOT_VERIFIED_SKU",
+  "variants": [
+    {
+      "variant_id": "VAR-R001-V094-BLACK",
+      "observed_color": "BLACK",
+      "observed_sample_range": [
+        0,
+        4
+      ],
+      "source": "V094",
+      "shared_features_candidate": "off-shoulder wrap/slit dress appearance",
+      "unknown": "catalog SKU, construction, exact color, material, unseen detail"
+    },
+    {
+      "variant_id": "VAR-R001-V094-WHITE",
+      "observed_color": "WHITE",
+      "observed_sample_range": [
+        5,
+        13
+      ],
+      "source": "V094",
+      "shared_features_candidate": "off-shoulder wrap/slit dress appearance",
+      "unknown": "catalog SKU, construction, exact color, material, unseen detail"
+    },
+    {
+      "variant_id": "VAR-R001-V094-RED",
+      "observed_color": "RED",
+      "observed_sample_range": [
+        14,
+        23
+      ],
+      "source": "V094",
+      "shared_features_candidate": "off-shoulder wrap/slit dress appearance",
+      "unknown": "catalog SKU, construction, exact color, material, unseen detail"
+    }
+  ]
+}

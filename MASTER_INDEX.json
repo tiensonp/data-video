@@ -1,0 +1,391 @@
+{
+  "videos": {
+    "V001": "8485c7733c8f4972a110fe519e937acd.mp4",
+    "V002": "c904a903102141b4b0b9cf81d7e758db.mp4",
+    "V003": "o0A2iAGLWfLeA8MrxWfY8hfGZ58JPQOAA03lFB.mp4",
+    "V004": "o0kIweWXWgMk9EAAhgeA8nQfVvRGj1ZD4ZG5zC.mp4",
+    "V005": "o4AXACUzqiqQLI5EhwhfAiE87BBnmII7ZITivw.mp4",
+    "V006": "o8cEbgFGnQDTkxgA40BgfxEyoeInRo0BUbXXnB.mp4",
+    "V007": "oADYb9IIQGAq79feEWLQebd260Ze4RABGFLGg3.mp4",
+    "V008": "oAqBoBxyi8PQEoiw0cCAIiMfOU8IAdCmxIA7O8.mp4",
+    "V009": "oIVfgWfIAMQ9jA3HM2QC8WSXkD4fXRw9jt1sWA.mp4",
+    "V010": "oMPb4fdC7CzQUALjTDeIU7AgQXIKAReVxmSGIg.mp4",
+    "V011": "oYv7cI2EDn91KBrwgEfZAyQNGFexCqBEC7pR6s.mp4",
+    "V012": "oc8uAfDQnEUBFZwxZofCjCjiGet2XFITAEDWnI.mp4",
+    "V013": "ocFBfRojQdRGEaOEFnAn6IEDugpU72gB8dfFL0.mp4",
+    "V014": "ocxQZEBIr01AhNaJ3iipAidCIA6BqwPqBIfzo2.mp4",
+    "V015": "okkPLAMrgDCQHedS8IAARMfXQgX9H8fiHHZjoB.mp4",
+    "V016": "oo9UCQQDqBJuLtfFEB6CZAImCBJwf8JgOVESDW.mp4",
+    "V017": "oofgDmAXHV66IAEdQrEFJIzDCSDFwEjgfe4AQD.mp4",
+    "V018": "owiGewrApg5dfBB2MGATItWe8uAFXA8yQnRhXe.mp4",
+    "V019": "o0GEo7F7XQD0gigA14egfrEZqtIaRTbBUGXd3B.mp4",
+    "V020": "o0cIUEFIgAZUB17ZRifFvnBB6JfiliEygI5EQj.mp4",
+    "V021": "o0fvkDsADgCEfhAvspDHoSI8yQLe0djROFQIhO.mp4",
+    "V022": "o88EL3ikQHgIoDCCXLIDfDIj2eAFgF9ADfrTIo.mp4",
+    "V023": "o8KIAe5xLAhjGtCIgLWIA5CozD4LQwruVfgArf.mp4",
+    "V024": "oAB0DftJEEDUEJ4HfQqgFBlSI9RuAJoujBkBNK.mp4",
+    "V025": "oICferVveAFtg3GNRIATDDIARLGMfppGiQIQGs.mp4",
+    "V026": "oM8RY5g7JLDeAFQ6AlatG4AFeIQ0eGsGIz5eEq.mp4",
+    "V027": "oMI17YiddAAi7VBAiXPY8lay7BOHiEUvaIEhF.mp4",
+    "V028": "oMfS44jDITDfV5eEvOFvzQaMDaCHIACqJXg41A.mp4",
+    "V029": "oUOrf6AFqA1OwGNfAgLoe4QGbeSL8K3IGRFv2Q.mp4",
+    "V030": "oc5BMVgeN2YSZrA66kcfsQ5Y4CAAffREfegHQw.mp4",
+    "V031": "ocVEkEgDg2BBGRYFf8qRBQAeIdKvayE9lhEPAc.mp4",
+    "V032": "oo4b6H2jeI50IJqDEVkA3hDsFefQACECvEH1iW.mp4",
+    "V033": "osQlIgGTG8uyAfGrfLXXebERmCNR1ILAwRfOFB.mp4",
+    "V034": "osVBYCaCAROXyo8yAliAvTuiItQ1bI3ElPi2t.mp4",
+    "V035": "owCwxcIwqNAimiZJhdISxsf3ZMBrAABEYQk0Pj.mp4",
+    "V036": "owSRAISAGtDgrASe7fken0eH1izGRFLJQ9VGRV.mp4",
+    "V037": "o0WBd1DtFG3h1boKTRzaABoEAmyQIUgfgqD6fE.mp4",
+    "V038": "o49vogbRGnMRnCdxAIetAYA90LRkJVDIUj8jee.mp4",
+    "V039": "o4EQ0vQgUrAFyEhFeORzhrf0SODTBBDIUgHp6u.mp4",
+    "V040": "o4IWcArAfWCrBegzDGQExZFmjPgF7AfuEeJ9U7.mp4",
+    "V041": "o4Ua8PXRXIiIEyfBEq8g0lDzFEfQABVBHEpzn9.mp4",
+    "V042": "o4XYGDfERA1HVeM4KIChjKArv1QOFYIYDmfiFr.mp4",
+    "V043": "o4Yd5QlwYEAcWjAQAsEUIEthBTvF2yitl8Bia.mp4",
+    "V044": "o4gTIIvmBEt8iB3VARiQ0hIsqAfl1BgIiJwcCI.mp4",
+    "V045": "o4ktVeMxgWATRgFf8AQAWNRJGyzP8GXfqf67AT.mp4",
+    "V046": "o4zuX5giQESPbNGDplSIeDhCfIJT4BqfAAQFDj.mp4",
+    "V047": "o8pnDBmIoBigAM7fBw7U5o14EbKnaAaviESAQH.mp4",
+    "V048": "oA4AAeGAhRVGLrXfeAeKtBRqepDW3NSSAIMsVg.mp4",
+    "V049": "oAXBHDeV5AvUDfXgQeQc3rwCgkl8IbdEEVGAQM.mp4",
+    "V050": "oIKEzagBgivj2BqqAHQTETI8feECpBBULB0Rvi.mp4",
+    "V051": "oIOMSQDNqrB7MhejBnFEgEDaE4ARkcAEIZfKcz.mp4",
+    "V052": "oMWMHFSWBtAiP9zBPE9HCRn8BaEXIQYQ8Q1ia.mp4",
+    "V053": "oMbfJVKfeACLgFGvIkTxxHIApLj0k4wCP4IQDw.mp4",
+    "V054": "oMfq2TVOCpDqXrqEkWFraITuBeCcEgBz1wQQCA.mp4",
+    "V055": "oMqDQXqNCBTQiAFV9BCILo8gC6CEgdff1aJDEk.mp4",
+    "V056": "oQQGrfmEwhBiRF8uFhMGPDTAIfQ8fZygvAeLGE.mp4",
+    "V057": "oUAFTng8jVQZeoDeCBMBP4WSssZgAAegYgLSRI.mp4",
+    "V058": "oUBEWi6QREaxMiHCruifmPaK7mF2AIwpN0IrAA.mp4",
+    "V059": "oUTRzzF2JQDDTogAfc3Af1EtptIsGErGwEee7F.mp4",
+    "V060": "oY2XQokBoDAgFhLVnBF1DjVgfIuAOCgeIVfV4E.mp4",
+    "V061": "oYfqnbRvEjD7EtmE3tFVBIxbBfB3EgB1bYQUzA.mp4",
+    "V062": "oc1oIcIfKDAlCLCPdwFsBRqQ3E0giBO2EWfBbE.mp4",
+    "V063": "ocERicqADyH50zXwDBIhM8FTdCQBfgf9EOEyhO.mp4",
+    "V064": "ocbauDfQKCFLDVafIA90s4Vev8j9NAXdEITCg6.mp4",
+    "V065": "ocvzDfpLEEkUIfFoLgqgFBMZQLRIAmkyWBjE1A.mp4",
+    "V066": "ogeRIRBqBgMEAnRrCE36fQ5AxkFD8F1NWcZY5E.mp4",
+    "V067": "okjqB835i6YixnbAdgEIfi6BRaaRBBM8EftEVU.mp4",
+    "V068": "ow7QTgviGwKo1fl08EAcIrAQB0Ioi0CCB25JLR.mp4",
+    "V069": "owVvAiLBPvBAzjWurajuEXNIkiW6HgBESjYQ7.mp4",
+    "V070": "o0C2jMD97vfftJNPvqfG4PHEg60FQIV7DIAAvC.mp4",
+    "V071": "o0fDhyWABQBExRg72rDpcqET4IEk5iRbYFBEve.mp4",
+    "V072": "o8CYIUk5CDAo1eCHydFlBRqQTExgBBm5EwfLlE.mp4",
+    "V073": "oIeGghInHHUfqDwqR9SfE3AQGeAULGgiMFlriI.mp4",
+    "V074": "oIeRj3AniLM8AGkfzrVXGAAM6Ig8eGYGRv7fHb.mp4",
+    "V075": "oM1J5lyideIg5ETqAiQER3YigfTJCZEUBBVBg8.mp4",
+    "V076": "oMDeZc8uIBwnMQEivfRyEr1Bdrg2sg1xgMACFq.mp4",
+    "V077": "oQMmQd8OQfeJVWCI2T8CAP4CQoEDSIfAjvbHPi.mp4",
+    "V078": "oUEirQaSVS9BY8XGuhIOAnPoBAOhiABqUyX5E.mp4",
+    "V079": "ocUXBofDUIy6RpqEfwa0bw0cBBWA9EFNFQBQEg.mp4",
+    "V080": "ocfieFHRGI1AxQneaHQgSCGrzDsLIGH8FAsX4f.mp4",
+    "V081": "oogDRAGvWeohAUMrvXfh8rvg4SfJLQJAAjflFV.mp4",
+    "V082": "ospRIfovAzdjAQj0VIIGS4LLImDeoFeLCNgEG8.mp4",
+    "V083": "owZk3vfigifAAefPMe4gxvzANS4pXYgLMAVDKy.mp4",
+    "V084": "ocLUYklV3A3fDRzRIkaCnjJC4fceIuQvIFwAQG.mp4",
+    "V085": "oYDa0UQ8IBbDZQEuefRTEigB1dsASg4OgZAMFq.mp4",
+    "V086": "oUV1IUBpBgcEnQRfGEbRfQUAKJODCFhgtUh3wE.mp4",
+    "V087": "okRy3B5XA3xICghq0lUFEyNUQBXfiLGkfgDuE5.mp4",
+    "V088": "o8fE4DQUViWtABUSzq0wRWgHCiIcfBkBEP4ap1.mp4",
+    "V089": "oYwzVZ4oqIQBC5B9KBeiOnRiEgBQtbANogf7Ow.mp4",
+    "V090": "o4FeqniYgsQLAs6eTBABdAGXeHevFyY8REn4GN.mp4",
+    "V091": "o00EeFBRQDpH9gE8bgH8AA4OIfgiMQBEJjEkGQ.mp4",
+    "V092": "o0iIzaEp0PR9bkBcAwfSimAuQhIsRBHtAPd18C.mp4",
+    "V093": "oEAQBiTZQYkJBKDCIfJAJJC6wuirAPdEd1NgIT.mp4",
+    "V094": "owIsEeQAo3AFsEywcAjO9Gf9OPDqDCEIhgeTTs.mp4",
+    "V095": "oMfzgAMZLQQjOEEq34FfBBgjQuMnssISVBD9Cq.mp4",
+    "V096": "o0wR1MEQRDJwOwUVEz0jLjgQDfA0FBgDMBeqCI.mp4",
+    "V097": "o8sa33wbfAIyomzNQBK1h3A1EiAoiBi4SQBE5w.mp4",
+    "V098": "oMhBEBAFuIQe5RQgxzEQ4ZECLqM7Df6BcRZpLA.mp4",
+    "V099": "oMs7RbmDoQUEEwB3dBnFqcnEIJDgvoAnkgf7ek.mp4",
+    "V100": "ocNGiZbkw84IAI2z0FEAHgi1CmAguCfXAWQNBW.mp4",
+    "V101": "oo3VXAa2tYjFRZ3iEEOBSlBPiaQyAKwbE5IAJ.mp4",
+    "V102": "oQIjcp8EKBKDQgRXzqEANFEBOpDc1XQOffdtVc.mp4",
+    "V103": "ocM0Ae85AXxEsXURUULFAfQ4QARGTgZAGegdHe.mp4",
+    "V104": "oMq5IJrz1IqCCpA5NAXijWviEwBQKBAlHwfL6F.mp4",
+    "V105": "o8bCZm0ipdIUQE4ItAi1AO7BwEuoCAYkfRYC6w.mp4",
+    "V106": "oEUEIDALWQFIVjgAefIVvoI6EaqxGeNC4mDVjX.mp4",
+    "V107": "o4HdTQUDqBN0g5MFECXTVAI4EBd5fuNgeRE1mH.mp4",
+    "V108": "o4g3cUGfRqEFMcBhBmD1kxFvKGwmgA3QxifCIE.mp4",
+    "V109": "o4P4qBSFEAut45QC2ABiXzJCEIuIwKi71XAQAf.mp4",
+    "V110": "oIw7TLgQQIWetbEGKUqReGoFfItqwc7eAAULtG.mp4",
+    "V111": "os8wMGvVRAQ1DkARXGhIaOeKfgqGAALVqfFU4e.mp4",
+    "V112": "oMfk4Q7IGRWmbC3MAIePAGgAfLkqFVDITxsjcI.mp4",
+    "V113": "o0gfRAG5GSzfAxGqTLrQe8tVch2RRILAwN0GFe.mp4",
+    "V114": "o8BdAPkCsF4CqEDQIqEDe1fsEZyWg9raBcID3R.mp4",
+    "V115": "owTmAUgIETDAkcHFxfBB0qJJ4GQBREgEQpNpfT.mp4",
+    "V116": "ockARCuyqIUCEHB0KBgFuajEEeDQQZALbgfIPP.mp4",
+    "V117": "owdfQ4EAXDAfj2EXMIFxDjUgCIgAwCyjIlfzME.mp4",
+    "V118": "oII2bvQA4EALiItaeyjBfMe29CGWDCDIigGVvZ.mp4",
+    "V119": "oYfiiGCABQBECKg6e4DVcqExoIC8szRssFQEaV.mp4",
+    "V120": "osSDBAtqPqQlkiE1FIifAAwv28uHgHIaIDBwCV.mp4",
+    "V121": "oMgQ5EBEH1rAlZRndni9BiBCVBxBYgeQOIfUCR.mp4",
+    "V122": "osarnUpQBAT7QRpkgIi6B6cBefcunoOiBEBIEE.mp4",
+    "V123": "ok1IqwrcLA7IcAiI9A7EiDVQCVCDwKfWj4nBiJ.mp4",
+    "V124": "oEIBALeoKEAk5BI2iaiQcPQBYwi3qABt1IOKSi.mp4",
+    "V125": "oIVfQBnIAGIYdAsCCx6CeLgHtD4kpIxJj4geqg.mp4",
+    "V126": "okozL0gcQErNBvDB1UqC3DwBtI4pQtefgAqFyV.mp4",
+    "V127": "ocT74BKEREbARc3f2hIQfSDqQowFEBp1BgGEcU.mp4",
+    "V128": "oAuSTLFEeaQyiFtVAjgIrwpFofGuaeEgDDqCA0.mp4",
+    "V129": "oUIETUEIaCpBdAjWjfEApLIDobGbepQ24esvS4.mp4",
+    "V130": "o4iNZApiBOlpuQaBIXQYOCvmxHEBQgAY7BEBA.mp4"
+  },
+  "knowledge": {
+    "K-B001-001": "Đổi cỡ cảnh bằng khoảng cách chủ thể",
+    "K-B001-002": "Xoay nghiêng trình diễn form",
+    "K-B001-003": "Cử chỉ tay và nghiêng đầu",
+    "K-B001-004": "Mở tay để lộ silhouette",
+    "K-B001-005": "Cận cổ tay và cấu trúc dệt",
+    "K-B001-006": "Toàn cảnh–chi tiết–trở về form",
+    "K-B001-007": "Unboxing nối mặc thử",
+    "K-B001-008": "So sánh biến thể bằng thao tác tay",
+    "K-B001-009": "Bối cảnh đời thường làm lớp phụ",
+    "K-B001-010": "Cử chỉ ngồi trong khung hẹp",
+    "K-B001-011": "Biến thiên pose toàn thân và cận chi tiết",
+    "K-B001-012": "Từ unboxing sang trình diễn chi tiết",
+    "K-B002-001": "Trình diễn áo trên móc: nâng–đỡ–thả",
+    "K-B002-002": "Xoay móc để trình diễn mặt trước–sau",
+    "K-B002-003": "Flat-lay: toàn áo–điểm cấu tạo–toàn áo",
+    "K-B002-004": "Demo mặc và điều chỉnh áo khoác dài",
+    "K-B002-005": "Đạo cụ bất thường tại chủ thể chính",
+    "K-B002-006": "Bố cục cận thân ngoài trời với hậu cảnh sống",
+    "K-B002-007": "Mirror fashion bố cục hẹp, pose biên độ nhỏ",
+    "K-B002-008": "Trình diễn lớp áo trong–ngoài cùng khung",
+    "K-B003-001": "Áo dài: cử chỉ tạo hình quanh cằm và ngực",
+    "K-B003-002": "Khăn tua rua làm lớp chuyển động phụ của áo dài",
+    "K-B003-003": "Áo dài bóng: góc thân và dải highlight",
+    "K-B003-004": "So sánh áo dài bằng bố cục hai màu song song",
+    "K-B003-005": "Cầm bó hoa hoặc túi: chuyển pose không đổi đạo cụ",
+    "K-B003-006": "Váy ôm bóng: cử chỉ tay tương phản vùng thân",
+    "K-B003-007": "Mirror fashion: lớp dệt mắt thưa và lớp trong",
+    "K-B003-008": "Chèn hình mặc thử trong cảnh sản phẩm trên móc",
+    "K-B003-009": "Khung gương crop mặt nhưng giữ giày và phối đồ",
+    "K-B003-010": "Nền trang trí đỏ và áo dài sáng: phân cấp chú ý",
+    "K-B004-001": "Trình diễn trang phục hai người đồng bộ",
+    "K-B004-002": "Tay áo rủ nhiều lớp như chuyển động phụ",
+    "K-B004-003": "Đổi cỡ cảnh bằng collage và hòa hình có chủ đích",
+    "K-B004-004": "Trình diễn bộ áo dài trên móc kèm quần và phụ kiện",
+    "K-B004-005": "Đưa lòng bàn tay về phía camera như điểm nhấn",
+    "K-B005-001": "Trình diễn váy trên thảm đỏ với ô và hậu cảnh hoạt động",
+    "K-B005-002": "Không gian sàn bóng và dải sáng dọc cho catwalk",
+    "K-B005-003": "Trình diễn biến thể màu nối tiếp qua các pose tương ứng",
+    "K-B006-001": "Phân biệt pose cắt dựng và xoay liên tục",
+    "K-B006-002": "Khóa phụ kiện độc lập với trang phục",
+    "K-B007-001": "Tái sử dụng timeline gesture trên trang phục khác",
+    "K-R001-001": "MULTI_PERSON_MOTION",
+    "K-R001-002": "LAYERED_MATERIAL_DYNAMICS",
+    "K-R001-003": "EDITING_INTELLIGENCE",
+    "K-R001-006": "REFLECTION_INTELLIGENCE",
+    "K-R001-007": "CATWALK_GAIT",
+    "K-R001-008": "PRODUCT_VARIANT_CONTINUITY",
+    "K-R001-009": "BACKGROUND_CHOREOGRAPHY",
+    "K-R001-012": "PRODUCT_ONLY_FASHION",
+    "K-R001-013": "UNIVERSAL_CURIOSITY",
+    "K-B008-001": "Góc máy cao và cử chỉ hướng ống kính",
+    "K-B008-002": "Bảo toàn họa tiết và viền trên đồ thể thao"
+  },
+  "modules": {
+    "PM-B001-001": [
+      "K-B001-001"
+    ],
+    "PM-B001-002": [
+      "K-B001-002"
+    ],
+    "PM-B001-003": [
+      "K-B001-003"
+    ],
+    "PM-B001-004": [
+      "K-B001-004"
+    ],
+    "PM-B001-005": [
+      "K-B001-005"
+    ],
+    "PM-B001-006": [
+      "K-B001-006"
+    ],
+    "PM-B001-007": [
+      "K-B001-007"
+    ],
+    "PM-B001-008": [
+      "K-B001-008"
+    ],
+    "PM-B001-009": [
+      "K-B001-009"
+    ],
+    "PM-B001-010": [
+      "K-B001-010"
+    ],
+    "PM-B001-011": [
+      "K-B001-011"
+    ],
+    "PM-B001-012": [
+      "K-B001-012"
+    ],
+    "PM-B002-001": [
+      "K-B002-001"
+    ],
+    "PM-B002-002": [
+      "K-B002-002"
+    ],
+    "PM-B002-003": [
+      "K-B002-003"
+    ],
+    "PM-B002-004": [
+      "K-B002-004"
+    ],
+    "PM-B002-005": [
+      "K-B002-005"
+    ],
+    "PM-B002-006": [
+      "K-B002-006"
+    ],
+    "PM-B002-007": [
+      "K-B002-007"
+    ],
+    "PM-B002-008": [
+      "K-B002-008"
+    ],
+    "PM-B003-001": [
+      "K-B003-001"
+    ],
+    "PM-B003-002": [
+      "K-B003-002"
+    ],
+    "PM-B003-003": [
+      "K-B003-003"
+    ],
+    "PM-B003-004": [
+      "K-B003-004"
+    ],
+    "PM-B003-005": [
+      "K-B003-005"
+    ],
+    "PM-B003-006": [
+      "K-B003-006"
+    ],
+    "PM-B003-007": [
+      "K-B003-007"
+    ],
+    "PM-B003-008": [
+      "K-B003-008"
+    ],
+    "PM-B003-009": [
+      "K-B003-009"
+    ],
+    "PM-B003-010": [
+      "K-B003-010"
+    ],
+    "PM-B004-001": [
+      "K-B004-001"
+    ],
+    "PM-B004-002": [
+      "K-B004-002"
+    ],
+    "PM-B004-003": [
+      "K-B004-003"
+    ],
+    "PM-B004-004": [
+      "K-B004-004"
+    ],
+    "PM-B004-005": [
+      "K-B004-005"
+    ],
+    "PM-B005-001": [
+      "K-B005-001"
+    ],
+    "PM-B005-002": [
+      "K-B005-002"
+    ],
+    "PM-B005-003": [
+      "K-B005-003"
+    ],
+    "PM-B006-001": [
+      "K-B006-001"
+    ],
+    "PM-B006-002": [
+      "K-B006-002"
+    ],
+    "PM-B007-001": [
+      "K-B007-001"
+    ],
+    "PM-R001-001": [
+      "K-R001-001"
+    ],
+    "PM-R001-002": [
+      "K-R001-002"
+    ],
+    "PM-R001-003": [
+      "K-R001-003"
+    ],
+    "PM-R001-004": [],
+    "PM-R001-005": [],
+    "PM-R001-006": [
+      "K-R001-006"
+    ],
+    "PM-R001-007": [
+      "K-R001-007"
+    ],
+    "PM-R001-008": [
+      "K-R001-008"
+    ],
+    "PM-R001-009": [
+      "K-R001-009"
+    ],
+    "PM-R001-010": [],
+    "PM-R001-011": [],
+    "PM-R001-012": [
+      "K-R001-012"
+    ],
+    "PM-R001-013": [
+      "K-R001-013"
+    ],
+    "PM-R001-014": [],
+    "PM-B008-001": [
+      "K-B008-001"
+    ],
+    "PM-B008-002": [
+      "K-B008-002"
+    ]
+  },
+  "research_backlog": "RESEARCH_BACKLOG.json",
+  "research_library_index": "RESEARCH_LIBRARY_INDEX.json",
+  "research_cards": [
+    "K-R001-001",
+    "K-R001-002",
+    "K-R001-003",
+    "K-R001-006",
+    "K-R001-007",
+    "K-R001-008",
+    "K-R001-009",
+    "K-R001-012",
+    "K-R001-013"
+  ],
+  "research_modules": [
+    "PM-R001-001",
+    "PM-R001-002",
+    "PM-R001-003",
+    "PM-R001-004",
+    "PM-R001-005",
+    "PM-R001-006",
+    "PM-R001-007",
+    "PM-R001-008",
+    "PM-R001-009",
+    "PM-R001-010",
+    "PM-R001-011",
+    "PM-R001-012",
+    "PM-R001-013",
+    "PM-R001-014"
+  ],
+  "production_learning": {
+    "TOOL_CAPABILITY_REGISTRY.json": "TOOL_CAPABILITY_REGISTRY.json",
+    "TOOL_SPECIFIC_PROMPT_LIBRARY.jsonl": "TOOL_SPECIFIC_PROMPT_LIBRARY.jsonl",
+    "PRODUCTION_TEST_REGISTRY.jsonl": "PRODUCTION_TEST_REGISTRY.jsonl",
+    "PRODUCTION_READINESS_AUDIT.json": "PRODUCTION_READINESS_AUDIT.json",
+    "RENDER_VALIDATION_LOG.json": "RENDER_VALIDATION_LOG.json",
+    "PRODUCTION_FAILURE_LIBRARY.json": "PRODUCTION_FAILURE_LIBRARY.json",
+    "VERIFIED_PRODUCTION_FORMULAS.json": "VERIFIED_PRODUCTION_FORMULAS.json",
+    "EXPERIMENT_BACKLOG.json": "EXPERIMENT_BACKLOG.json",
+    "PRODUCTION_EVIDENCE_CLASSIFICATION.json": "PRODUCTION_EVIDENCE_CLASSIFICATION.json"
+  }
+}

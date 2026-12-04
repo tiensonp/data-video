@@ -1,0 +1,3879 @@
+[
+  {
+    "a": "V071",
+    "b": "V073",
+    "relation": "POSSIBLE_SHARED_FOOTAGE_SEGMENT",
+    "screening": {
+      "a": "V071",
+      "b": "V073",
+      "samples_a": 115,
+      "samples_b": 112,
+      "best_mean_hamming_63": 6.0,
+      "max_hamming": 10,
+      "a_start": 10.25,
+      "b_start": 0.25,
+      "a_transform": 2,
+      "b_transform": 2,
+      "b_speed_relative": 1.1,
+      "distances": [
+        2,
+        2,
+        4,
+        8,
+        6,
+        10,
+        8,
+        8,
+        6
+      ],
+      "method": "4fps pHash 63bits; 2s window; full/flip/center crop 8px each edge and flip; seven speed hypotheses; approximate timestamps; screening only"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false
+  },
+  {
+    "a": "V009",
+    "b": "V018",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "a": "V009",
+      "b": "V018",
+      "samples_a": 60,
+      "samples_b": 145,
+      "best_mean_hamming_63": 18.0,
+      "max_hamming": 24,
+      "a_start": 12.5,
+      "b_start": 11.25,
+      "a_transform": 1,
+      "b_transform": 1,
+      "b_speed_relative": 0.75,
+      "distances": [
+        22,
+        24,
+        20,
+        12,
+        14,
+        16,
+        16,
+        20,
+        18
+      ],
+      "method": "4fps pHash 63bits; 2s window; full/flip/center crop 8px each edge and flip; seven speed hypotheses; approximate timestamps; screening only"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false
+  },
+  {
+    "a": "V040",
+    "b": "V058",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "a": "V040",
+      "b": "V058",
+      "samples_a": 82,
+      "samples_b": 80,
+      "best_mean_hamming_63": 9.777777777777779,
+      "max_hamming": 16,
+      "a_start": 17.75,
+      "b_start": 2.5,
+      "a_transform": 0,
+      "b_transform": 0,
+      "b_speed_relative": 0.75,
+      "distances": [
+        4,
+        12,
+        14,
+        14,
+        16,
+        12,
+        6,
+        6,
+        4
+      ],
+      "method": "4fps pHash 63bits; 2s window; full/flip/center crop 8px each edge and flip; seven speed hypotheses; approximate timestamps; screening only"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false
+  },
+  {
+    "a": "V019",
+    "b": "V025",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "a": "V019",
+      "b": "V025",
+      "samples_a": 82,
+      "samples_b": 87,
+      "best_mean_hamming_63": 20.88888888888889,
+      "max_hamming": 28,
+      "a_start": 14.25,
+      "b_start": 18.75,
+      "a_transform": 1,
+      "b_transform": 1,
+      "b_speed_relative": 0.9,
+      "distances": [
+        28,
+        26,
+        20,
+        18,
+        16,
+        16,
+        18,
+        22,
+        24
+      ],
+      "method": "4fps pHash 63bits; 2s window; full/flip/center crop 8px each edge and flip; seven speed hypotheses; approximate timestamps; screening only"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false
+  },
+  {
+    "a": "V019",
+    "b": "V032",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "a": "V019",
+      "b": "V032",
+      "samples_a": 82,
+      "samples_b": 77,
+      "best_mean_hamming_63": 19.555555555555557,
+      "max_hamming": 26,
+      "a_start": 7.0,
+      "b_start": 17.5,
+      "a_transform": 3,
+      "b_transform": 3,
+      "b_speed_relative": 0.75,
+      "distances": [
+        26,
+        20,
+        12,
+        16,
+        20,
+        20,
+        18,
+        24,
+        20
+      ],
+      "method": "4fps pHash 63bits; 2s window; full/flip/center crop 8px each edge and flip; seven speed hypotheses; approximate timestamps; screening only"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false
+  },
+  {
+    "a": "V025",
+    "b": "V032",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "a": "V025",
+      "b": "V032",
+      "samples_a": 87,
+      "samples_b": 77,
+      "best_mean_hamming_63": 19.555555555555557,
+      "max_hamming": 26,
+      "a_start": 19.25,
+      "b_start": 17.5,
+      "a_transform": 3,
+      "b_transform": 1,
+      "b_speed_relative": 0.8,
+      "distances": [
+        22,
+        20,
+        18,
+        16,
+        18,
+        26,
+        16,
+        18,
+        22
+      ],
+      "method": "4fps pHash 63bits; 2s window; full/flip/center crop 8px each edge and flip; seven speed hypotheses; approximate timestamps; screening only"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false
+  },
+  {
+    "a": "V020",
+    "b": "V030",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "a": "V020",
+      "b": "V030",
+      "samples_a": 159,
+      "samples_b": 64,
+      "best_mean_hamming_63": 20.444444444444443,
+      "max_hamming": 30,
+      "a_start": 5.5,
+      "b_start": 10.25,
+      "a_transform": 1,
+      "b_transform": 1,
+      "b_speed_relative": 0.75,
+      "distances": [
+        24,
+        30,
+        14,
+        12,
+        14,
+        22,
+        22,
+        22,
+        24
+      ],
+      "method": "4fps pHash 63bits; 2s window; full/flip/center crop 8px each edge and flip; seven speed hypotheses; approximate timestamps; screening only"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false
+  },
+  {
+    "a": "V076",
+    "b": "V078",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "a": "V076",
+      "b": "V078",
+      "samples_a": 40,
+      "samples_b": 40,
+      "best_mean_hamming_63": 17.333333333333332,
+      "max_hamming": 20,
+      "a_start": 2.0,
+      "b_start": 0.0,
+      "a_transform": 1,
+      "b_transform": 1,
+      "b_speed_relative": 0.8,
+      "distances": [
+        20,
+        18,
+        20,
+        16,
+        18,
+        18,
+        14,
+        16,
+        16
+      ],
+      "method": "4fps pHash 63bits; 2s window; full/flip/center crop 8px each edge and flip; seven speed hypotheses; approximate timestamps; screening only"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false
+  },
+  {
+    "a": "V085",
+    "b": "V087",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "a": "V085",
+      "b": "V087",
+      "samples_a": 162,
+      "samples_b": 152,
+      "best_mean_hamming_63": 17.77777777777778,
+      "max_hamming": 26,
+      "a_start": 14.0,
+      "b_start": 27.75,
+      "a_transform": 2,
+      "b_transform": 0,
+      "b_speed_relative": 0.8,
+      "distances": [
+        26,
+        24,
+        12,
+        12,
+        12,
+        18,
+        18,
+        18,
+        20
+      ],
+      "method": "4fps pHash 63bits; 2s window; full/flip/center crop 8px each edge and flip; seven speed hypotheses; approximate timestamps; screening only"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false
+  },
+  {
+    "a": "V085",
+    "b": "V088",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "a": "V085",
+      "b": "V088",
+      "samples_a": 162,
+      "samples_b": 164,
+      "best_mean_hamming_63": 22.0,
+      "max_hamming": 30,
+      "a_start": 12.25,
+      "b_start": 22.0,
+      "a_transform": 3,
+      "b_transform": 3,
+      "b_speed_relative": 0.75,
+      "distances": [
+        28,
+        30,
+        14,
+        20,
+        14,
+        22,
+        24,
+        24,
+        22
+      ],
+      "method": "4fps pHash 63bits; 2s window; full/flip/center crop 8px each edge and flip; seven speed hypotheses; approximate timestamps; screening only"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false
+  },
+  {
+    "a": "V085",
+    "b": "V090",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "a": "V085",
+      "b": "V090",
+      "samples_a": 162,
+      "samples_b": 206,
+      "best_mean_hamming_63": 19.77777777777778,
+      "max_hamming": 24,
+      "a_start": 2.75,
+      "b_start": 0.0,
+      "a_transform": 0,
+      "b_transform": 1,
+      "b_speed_relative": 0.9,
+      "distances": [
+        18,
+        20,
+        22,
+        24,
+        14,
+        14,
+        22,
+        22,
+        22
+      ],
+      "method": "4fps pHash 63bits; 2s window; full/flip/center crop 8px each edge and flip; seven speed hypotheses; approximate timestamps; screening only"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false
+  },
+  {
+    "a": "V085",
+    "b": "V091",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "a": "V085",
+      "b": "V091",
+      "samples_a": 162,
+      "samples_b": 170,
+      "best_mean_hamming_63": 13.333333333333334,
+      "max_hamming": 26,
+      "a_start": 38.25,
+      "b_start": 25.0,
+      "a_transform": 2,
+      "b_transform": 0,
+      "b_speed_relative": 0.75,
+      "distances": [
+        26,
+        16,
+        12,
+        14,
+        12,
+        8,
+        8,
+        12,
+        12
+      ],
+      "method": "4fps pHash 63bits; 2s window; full/flip/center crop 8px each edge and flip; seven speed hypotheses; approximate timestamps; screening only"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false
+  },
+  {
+    "a": "V087",
+    "b": "V088",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "a": "V087",
+      "b": "V088",
+      "samples_a": 152,
+      "samples_b": 164,
+      "best_mean_hamming_63": 24.88888888888889,
+      "max_hamming": 30,
+      "a_start": 5.5,
+      "b_start": 7.75,
+      "a_transform": 2,
+      "b_transform": 1,
+      "b_speed_relative": 0.9,
+      "distances": [
+        30,
+        20,
+        26,
+        24,
+        24,
+        22,
+        26,
+        28,
+        24
+      ],
+      "method": "4fps pHash 63bits; 2s window; full/flip/center crop 8px each edge and flip; seven speed hypotheses; approximate timestamps; screening only"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false
+  },
+  {
+    "a": "V087",
+    "b": "V090",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "a": "V087",
+      "b": "V090",
+      "samples_a": 152,
+      "samples_b": 206,
+      "best_mean_hamming_63": 17.555555555555557,
+      "max_hamming": 26,
+      "a_start": 30.0,
+      "b_start": 20.75,
+      "a_transform": 2,
+      "b_transform": 2,
+      "b_speed_relative": 0.75,
+      "distances": [
+        16,
+        20,
+        14,
+        12,
+        18,
+        16,
+        18,
+        18,
+        26
+      ],
+      "method": "4fps pHash 63bits; 2s window; full/flip/center crop 8px each edge and flip; seven speed hypotheses; approximate timestamps; screening only"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false
+  },
+  {
+    "a": "V087",
+    "b": "V091",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "a": "V087",
+      "b": "V091",
+      "samples_a": 152,
+      "samples_b": 170,
+      "best_mean_hamming_63": 18.444444444444443,
+      "max_hamming": 28,
+      "a_start": 17.0,
+      "b_start": 21.75,
+      "a_transform": 3,
+      "b_transform": 3,
+      "b_speed_relative": 1.1,
+      "distances": [
+        24,
+        14,
+        14,
+        22,
+        16,
+        28,
+        8,
+        16,
+        24
+      ],
+      "method": "4fps pHash 63bits; 2s window; full/flip/center crop 8px each edge and flip; seven speed hypotheses; approximate timestamps; screening only"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false
+  },
+  {
+    "a": "V088",
+    "b": "V090",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "a": "V088",
+      "b": "V090",
+      "samples_a": 164,
+      "samples_b": 206,
+      "best_mean_hamming_63": 18.0,
+      "max_hamming": 26,
+      "a_start": 32.75,
+      "b_start": 27.5,
+      "a_transform": 1,
+      "b_transform": 1,
+      "b_speed_relative": 0.75,
+      "distances": [
+        14,
+        14,
+        14,
+        16,
+        26,
+        20,
+        14,
+        24,
+        20
+      ],
+      "method": "4fps pHash 63bits; 2s window; full/flip/center crop 8px each edge and flip; seven speed hypotheses; approximate timestamps; screening only"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false
+  },
+  {
+    "a": "V088",
+    "b": "V091",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "a": "V088",
+      "b": "V091",
+      "samples_a": 164,
+      "samples_b": 170,
+      "best_mean_hamming_63": 22.0,
+      "max_hamming": 32,
+      "a_start": 15.75,
+      "b_start": 38.75,
+      "a_transform": 0,
+      "b_transform": 2,
+      "b_speed_relative": 0.8,
+      "distances": [
+        18,
+        22,
+        12,
+        18,
+        20,
+        26,
+        32,
+        28,
+        22
+      ],
+      "method": "4fps pHash 63bits; 2s window; full/flip/center crop 8px each edge and flip; seven speed hypotheses; approximate timestamps; screening only"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false
+  },
+  {
+    "a": "V090",
+    "b": "V091",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "a": "V090",
+      "b": "V091",
+      "samples_a": 206,
+      "samples_b": 170,
+      "best_mean_hamming_63": 19.11111111111111,
+      "max_hamming": 22,
+      "a_start": 0.0,
+      "b_start": 15.5,
+      "a_transform": 3,
+      "b_transform": 3,
+      "b_speed_relative": 0.8,
+      "distances": [
+        18,
+        12,
+        22,
+        22,
+        22,
+        20,
+        20,
+        18,
+        18
+      ],
+      "method": "4fps pHash 63bits; 2s window; full/flip/center crop 8px each edge and flip; seven speed hypotheses; approximate timestamps; screening only"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false
+  },
+  {
+    "a": "V041",
+    "b": "V043",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "a": "V041",
+      "b": "V043",
+      "samples_a": 38,
+      "samples_b": 39,
+      "best_mean_hamming_63": 22.444444444444443,
+      "max_hamming": 26,
+      "a_start": 0.75,
+      "b_start": 3.0,
+      "a_transform": 2,
+      "b_transform": 2,
+      "b_speed_relative": 0.75,
+      "distances": [
+        26,
+        26,
+        22,
+        24,
+        22,
+        20,
+        22,
+        16,
+        24
+      ],
+      "method": "4fps pHash 63bits; 2s window; full/flip/center crop 8px each edge and flip; seven speed hypotheses; approximate timestamps; screening only"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false
+  },
+  {
+    "a": "V041",
+    "b": "V063",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "a": "V041",
+      "b": "V063",
+      "samples_a": 38,
+      "samples_b": 80,
+      "best_mean_hamming_63": 23.333333333333332,
+      "max_hamming": 26,
+      "a_start": 0.25,
+      "b_start": 12.75,
+      "a_transform": 0,
+      "b_transform": 2,
+      "b_speed_relative": 0.75,
+      "distances": [
+        20,
+        24,
+        26,
+        24,
+        22,
+        22,
+        22,
+        24,
+        26
+      ],
+      "method": "4fps pHash 63bits; 2s window; full/flip/center crop 8px each edge and flip; seven speed hypotheses; approximate timestamps; screening only"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false
+  },
+  {
+    "a": "V041",
+    "b": "V069",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "a": "V041",
+      "b": "V069",
+      "samples_a": 38,
+      "samples_b": 40,
+      "best_mean_hamming_63": 23.11111111111111,
+      "max_hamming": 28,
+      "a_start": 2.5,
+      "b_start": 6.5,
+      "a_transform": 1,
+      "b_transform": 3,
+      "b_speed_relative": 0.8,
+      "distances": [
+        26,
+        22,
+        26,
+        26,
+        28,
+        26,
+        16,
+        18,
+        20
+      ],
+      "method": "4fps pHash 63bits; 2s window; full/flip/center crop 8px each edge and flip; seven speed hypotheses; approximate timestamps; screening only"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false
+  },
+  {
+    "a": "V043",
+    "b": "V063",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "a": "V043",
+      "b": "V063",
+      "samples_a": 39,
+      "samples_b": 80,
+      "best_mean_hamming_63": 23.77777777777778,
+      "max_hamming": 30,
+      "a_start": 3.5,
+      "b_start": 0.75,
+      "a_transform": 0,
+      "b_transform": 3,
+      "b_speed_relative": 0.8,
+      "distances": [
+        30,
+        28,
+        22,
+        22,
+        24,
+        24,
+        26,
+        16,
+        22
+      ],
+      "method": "4fps pHash 63bits; 2s window; full/flip/center crop 8px each edge and flip; seven speed hypotheses; approximate timestamps; screening only"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false
+  },
+  {
+    "a": "V043",
+    "b": "V069",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "a": "V043",
+      "b": "V069",
+      "samples_a": 39,
+      "samples_b": 40,
+      "best_mean_hamming_63": 22.666666666666668,
+      "max_hamming": 26,
+      "a_start": 2.5,
+      "b_start": 0.5,
+      "a_transform": 0,
+      "b_transform": 0,
+      "b_speed_relative": 0.75,
+      "distances": [
+        24,
+        26,
+        24,
+        22,
+        22,
+        18,
+        20,
+        24,
+        24
+      ],
+      "method": "4fps pHash 63bits; 2s window; full/flip/center crop 8px each edge and flip; seven speed hypotheses; approximate timestamps; screening only"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false
+  },
+  {
+    "a": "V063",
+    "b": "V069",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "a": "V063",
+      "b": "V069",
+      "samples_a": 80,
+      "samples_b": 40,
+      "best_mean_hamming_63": 23.77777777777778,
+      "max_hamming": 32,
+      "a_start": 16.0,
+      "b_start": 8.25,
+      "a_transform": 0,
+      "b_transform": 3,
+      "b_speed_relative": 0.8,
+      "distances": [
+        32,
+        26,
+        20,
+        22,
+        22,
+        20,
+        24,
+        26,
+        22
+      ],
+      "method": "4fps pHash 63bits; 2s window; full/flip/center crop 8px each edge and flip; seven speed hypotheses; approximate timestamps; screening only"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false
+  },
+  {
+    "a": "V097",
+    "b": "V098",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "a": "V097",
+      "b": "V098",
+      "mean_hamming": 13.777777777777779,
+      "max_hamming": 18,
+      "a_start": 13.5,
+      "b_start": 5.0,
+      "a_transform": 0,
+      "b_transform": 0,
+      "relative_speed": 0.8,
+      "method": "4fps 63-bit pHash 2s windows, full/flip/crop; three speeds; screening only"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false
+  },
+  {
+    "a": "V099",
+    "b": "V100",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "a": "V099",
+      "b": "V100",
+      "mean_hamming": 20.444444444444443,
+      "max_hamming": 24,
+      "a_start": 4.5,
+      "b_start": 3.75,
+      "a_transform": 0,
+      "b_transform": 1,
+      "relative_speed": 0.8,
+      "method": "4fps 63-bit pHash 2s windows, full/flip/crop; three speeds; screening only"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false
+  },
+  {
+    "a": "V101",
+    "b": "V102",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "a": "V101",
+      "b": "V102",
+      "mean_hamming": 19.77777777777778,
+      "max_hamming": 22,
+      "a_start": 22.25,
+      "b_start": 13.25,
+      "a_transform": 0,
+      "b_transform": 2,
+      "relative_speed": 0.8,
+      "method": "4fps 63-bit pHash 2s windows, full/flip/crop; three speeds; screening only"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false
+  },
+  {
+    "a": "V101",
+    "b": "V103",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "a": "V101",
+      "b": "V103",
+      "mean_hamming": 21.11111111111111,
+      "max_hamming": 24,
+      "a_start": 14.0,
+      "b_start": 13.75,
+      "a_transform": 2,
+      "b_transform": 3,
+      "relative_speed": 0.8,
+      "method": "4fps 63-bit pHash 2s windows, full/flip/crop; three speeds; screening only"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false
+  },
+  {
+    "a": "V104",
+    "b": "V105",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V104",
+        "V105"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.0303,
+      "lag_s": -0.180875,
+      "phash_same_index_mean": 29.867,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V104",
+    "b": "V106",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V104",
+        "V106"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.03708,
+      "lag_s": -0.167875,
+      "phash_same_index_mean": 27.933,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V104",
+    "b": "V107",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V104",
+        "V107"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.05909,
+      "lag_s": 0.086125,
+      "phash_same_index_mean": 29.567,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V104",
+    "b": "V108",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V104",
+        "V108"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.06554,
+      "lag_s": -0.421875,
+      "phash_same_index_mean": 28.25,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V104",
+    "b": "V109",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V104",
+        "V109"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.02355,
+      "lag_s": 0.115625,
+      "phash_same_index_mean": 30.967,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V104",
+    "b": "V110",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V104",
+        "V110"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.0348,
+      "lag_s": -0.165375,
+      "phash_same_index_mean": 28.467,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V104",
+    "b": "V111",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V104",
+        "V111"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.09228,
+      "lag_s": -0.305875,
+      "phash_same_index_mean": 28.9,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V104",
+    "b": "V112",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V104",
+        "V112"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.05815,
+      "lag_s": 0.170625,
+      "phash_same_index_mean": 28.833,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V104",
+    "b": "V113",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V104",
+        "V113"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.0809,
+      "lag_s": 0.427125,
+      "phash_same_index_mean": 26.833,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V104",
+    "b": "V114",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V104",
+        "V114"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.03215,
+      "lag_s": -0.047625,
+      "phash_same_index_mean": 28.333,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V104",
+    "b": "V115",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V104",
+        "V115"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.05748,
+      "lag_s": -0.217875,
+      "phash_same_index_mean": 30.267,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V104",
+    "b": "V116",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V104",
+        "V116"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.05135,
+      "lag_s": -0.381875,
+      "phash_same_index_mean": 29.533,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V104",
+    "b": "V117",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V104",
+        "V117"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.04797,
+      "lag_s": 0.29175,
+      "phash_same_index_mean": 27.627,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V104",
+    "b": "V118",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V104",
+        "V118"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.05257,
+      "lag_s": -0.120625,
+      "phash_same_index_mean": 31.0,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V104",
+    "b": "V119",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V104",
+        "V119"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.0502,
+      "lag_s": -0.41775,
+      "phash_same_index_mean": 29.533,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V104",
+    "b": "V120",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V104",
+        "V120"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.07448,
+      "lag_s": 0.309875,
+      "phash_same_index_mean": 29.867,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V105",
+    "b": "V106",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V105",
+        "V106"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.06488,
+      "lag_s": 0.21625,
+      "phash_same_index_mean": 31.033,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V105",
+    "b": "V107",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V105",
+        "V107"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.03015,
+      "lag_s": -0.00075,
+      "phash_same_index_mean": 28.15,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V105",
+    "b": "V108",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V105",
+        "V108"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.03549,
+      "lag_s": -0.473625,
+      "phash_same_index_mean": 30.9,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V105",
+    "b": "V109",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V105",
+        "V109"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.02135,
+      "lag_s": -0.2965,
+      "phash_same_index_mean": 27.0,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V105",
+    "b": "V110",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V105",
+        "V110"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.03896,
+      "lag_s": 0.2905,
+      "phash_same_index_mean": 30.4,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V105",
+    "b": "V111",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V105",
+        "V111"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.03952,
+      "lag_s": 0.299375,
+      "phash_same_index_mean": 29.825,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V105",
+    "b": "V112",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V105",
+        "V112"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.03313,
+      "lag_s": 0.0235,
+      "phash_same_index_mean": 27.975,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V105",
+    "b": "V113",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V105",
+        "V113"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.04674,
+      "lag_s": 0.0635,
+      "phash_same_index_mean": 30.14,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V105",
+    "b": "V114",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V105",
+        "V114"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.03771,
+      "lag_s": 0.2515,
+      "phash_same_index_mean": 30.933,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V105",
+    "b": "V115",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V105",
+        "V115"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.04145,
+      "lag_s": 0.465875,
+      "phash_same_index_mean": 26.225,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V105",
+    "b": "V116",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V105",
+        "V116"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.04111,
+      "lag_s": 0.236,
+      "phash_same_index_mean": 32.348,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V105",
+    "b": "V117",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V105",
+        "V117"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.03181,
+      "lag_s": 0.013875,
+      "phash_same_index_mean": 30.373,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V105",
+    "b": "V118",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V105",
+        "V118"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.03822,
+      "lag_s": 0.33025,
+      "phash_same_index_mean": 30.174,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V105",
+    "b": "V119",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V105",
+        "V119"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.03358,
+      "lag_s": 0.068125,
+      "phash_same_index_mean": 31.75,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V105",
+    "b": "V120",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V105",
+        "V120"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.06264,
+      "lag_s": 0.342625,
+      "phash_same_index_mean": 30.582,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V106",
+    "b": "V107",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V106",
+        "V107"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.03104,
+      "lag_s": 0.150125,
+      "phash_same_index_mean": 30.267,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V106",
+    "b": "V108",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V106",
+        "V108"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.16582,
+      "lag_s": -0.260375,
+      "phash_same_index_mean": 28.0,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V106",
+    "b": "V109",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V106",
+        "V109"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.02896,
+      "lag_s": 0.3825,
+      "phash_same_index_mean": 26.433,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V106",
+    "b": "V110",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V106",
+        "V110"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.02925,
+      "lag_s": 0.461875,
+      "phash_same_index_mean": 23.733,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V106",
+    "b": "V111",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V106",
+        "V111"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.03265,
+      "lag_s": -0.305125,
+      "phash_same_index_mean": 30.833,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V106",
+    "b": "V112",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V106",
+        "V112"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.03314,
+      "lag_s": 0.469375,
+      "phash_same_index_mean": 27.3,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V106",
+    "b": "V113",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V106",
+        "V113"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.03373,
+      "lag_s": 0.464875,
+      "phash_same_index_mean": 27.133,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V106",
+    "b": "V114",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V106",
+        "V114"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.03814,
+      "lag_s": -0.39675,
+      "phash_same_index_mean": 25.133,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V106",
+    "b": "V115",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V106",
+        "V115"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.18317,
+      "lag_s": -0.43975,
+      "phash_same_index_mean": 30.4,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V106",
+    "b": "V116",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V106",
+        "V116"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.02734,
+      "lag_s": 0.452875,
+      "phash_same_index_mean": 26.733,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V106",
+    "b": "V117",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V106",
+        "V117"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.03387,
+      "lag_s": 0.197375,
+      "phash_same_index_mean": 25.051,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V106",
+    "b": "V118",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V106",
+        "V118"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.03413,
+      "lag_s": -0.354,
+      "phash_same_index_mean": 26.367,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V106",
+    "b": "V119",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V106",
+        "V119"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.0469,
+      "lag_s": 0.14125,
+      "phash_same_index_mean": 26.9,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V106",
+    "b": "V120",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V106",
+        "V120"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.19264,
+      "lag_s": 0.1655,
+      "phash_same_index_mean": 26.4,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V107",
+    "b": "V108",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V107",
+        "V108"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.04247,
+      "lag_s": 0.024875,
+      "phash_same_index_mean": 29.45,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V107",
+    "b": "V109",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V107",
+        "V109"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.0276,
+      "lag_s": 0.48525,
+      "phash_same_index_mean": 29.475,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V107",
+    "b": "V110",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V107",
+        "V110"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.03409,
+      "lag_s": 0.305375,
+      "phash_same_index_mean": 28.925,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V107",
+    "b": "V111",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V107",
+        "V111"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.06795,
+      "lag_s": 0.102375,
+      "phash_same_index_mean": 25.55,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V107",
+    "b": "V112",
+    "relation": "POSSIBLE_SHARED_CHOREOGRAPHY_AND_AUDIO",
+    "screening": {
+      "pair": [
+        "V107",
+        "V112"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.96575,
+      "lag_s": 0.084125,
+      "phash_same_index_mean": 28.075,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Four 4s windows agree; paired pose samples; footage unverified."
+  },
+  {
+    "a": "V107",
+    "b": "V113",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V107",
+        "V113"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.04417,
+      "lag_s": 0.1075,
+      "phash_same_index_mean": 29.45,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V107",
+    "b": "V114",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V107",
+        "V114"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.04514,
+      "lag_s": -0.4785,
+      "phash_same_index_mean": 31.767,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V107",
+    "b": "V115",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V107",
+        "V115"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.04719,
+      "lag_s": -0.155875,
+      "phash_same_index_mean": 29.15,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V107",
+    "b": "V116",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V107",
+        "V116"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.04471,
+      "lag_s": 0.100875,
+      "phash_same_index_mean": 31.942,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V107",
+    "b": "V117",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V107",
+        "V117"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.03345,
+      "lag_s": -0.478,
+      "phash_same_index_mean": 30.475,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V107",
+    "b": "V118",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V107",
+        "V118"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.03449,
+      "lag_s": 0.02625,
+      "phash_same_index_mean": 30.464,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V107",
+    "b": "V119",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V107",
+        "V119"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.04592,
+      "lag_s": 0.035875,
+      "phash_same_index_mean": 32.35,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V107",
+    "b": "V120",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V107",
+        "V120"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.03723,
+      "lag_s": -0.362625,
+      "phash_same_index_mean": 31.899,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V108",
+    "b": "V109",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V108",
+        "V109"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.02739,
+      "lag_s": -0.067,
+      "phash_same_index_mean": 30.65,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V108",
+    "b": "V110",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V108",
+        "V110"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.04535,
+      "lag_s": 0.069625,
+      "phash_same_index_mean": 28.15,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V108",
+    "b": "V111",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V108",
+        "V111"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.03997,
+      "lag_s": 0.425375,
+      "phash_same_index_mean": 30.4,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V108",
+    "b": "V112",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V108",
+        "V112"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.03881,
+      "lag_s": 0.395375,
+      "phash_same_index_mean": 29.1,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V108",
+    "b": "V113",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V108",
+        "V113"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.09364,
+      "lag_s": 0.49575,
+      "phash_same_index_mean": 30.35,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V108",
+    "b": "V114",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V108",
+        "V114"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.05827,
+      "lag_s": -0.244125,
+      "phash_same_index_mean": 28.9,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V108",
+    "b": "V115",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V108",
+        "V115"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.21478,
+      "lag_s": -0.179625,
+      "phash_same_index_mean": 31.85,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V108",
+    "b": "V116",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V108",
+        "V116"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.03124,
+      "lag_s": -0.461625,
+      "phash_same_index_mean": 28.55,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V108",
+    "b": "V117",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V108",
+        "V117"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.0474,
+      "lag_s": -0.397875,
+      "phash_same_index_mean": 25.8,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V108",
+    "b": "V118",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V108",
+        "V118"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.05987,
+      "lag_s": 0.325625,
+      "phash_same_index_mean": 29.45,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V108",
+    "b": "V119",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V108",
+        "V119"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.03144,
+      "lag_s": 0.393875,
+      "phash_same_index_mean": 31.2,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V108",
+    "b": "V120",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V108",
+        "V120"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.17725,
+      "lag_s": 0.418,
+      "phash_same_index_mean": 28.35,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V109",
+    "b": "V110",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V109",
+        "V110"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.08955,
+      "lag_s": -0.36825,
+      "phash_same_index_mean": 28.9,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V109",
+    "b": "V111",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V109",
+        "V111"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.03029,
+      "lag_s": 0.27925,
+      "phash_same_index_mean": 29.625,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V109",
+    "b": "V112",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V109",
+        "V112"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.02765,
+      "lag_s": 0.466625,
+      "phash_same_index_mean": 30.425,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V109",
+    "b": "V113",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V109",
+        "V113"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.03225,
+      "lag_s": 0.3565,
+      "phash_same_index_mean": 30.95,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V109",
+    "b": "V114",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V109",
+        "V114"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.08531,
+      "lag_s": 0.277625,
+      "phash_same_index_mean": 27.9,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V109",
+    "b": "V115",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V109",
+        "V115"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.03882,
+      "lag_s": -0.111375,
+      "phash_same_index_mean": 27.325,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V109",
+    "b": "V116",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V109",
+        "V116"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.06413,
+      "lag_s": 0.478875,
+      "phash_same_index_mean": 29.971,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V109",
+    "b": "V117",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V109",
+        "V117"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.02514,
+      "lag_s": -0.142,
+      "phash_same_index_mean": 29.458,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V109",
+    "b": "V118",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V109",
+        "V118"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.0326,
+      "lag_s": 0.013875,
+      "phash_same_index_mean": 28.899,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V109",
+    "b": "V119",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V109",
+        "V119"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.03214,
+      "lag_s": 0.23825,
+      "phash_same_index_mean": 30.8,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V109",
+    "b": "V120",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V109",
+        "V120"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.03934,
+      "lag_s": -0.282625,
+      "phash_same_index_mean": 30.38,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V110",
+    "b": "V111",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V110",
+        "V111"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.05048,
+      "lag_s": -0.413125,
+      "phash_same_index_mean": 28.425,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V110",
+    "b": "V112",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V110",
+        "V112"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.03358,
+      "lag_s": -0.22125,
+      "phash_same_index_mean": 30.025,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V110",
+    "b": "V113",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V110",
+        "V113"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.02862,
+      "lag_s": -0.14225,
+      "phash_same_index_mean": 22.325,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V110",
+    "b": "V114",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V110",
+        "V114"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.19132,
+      "lag_s": 0.190875,
+      "phash_same_index_mean": 22.4,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V110",
+    "b": "V115",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V110",
+        "V115"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.03088,
+      "lag_s": 0.17225,
+      "phash_same_index_mean": 27.775,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V110",
+    "b": "V116",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V110",
+        "V116"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.01985,
+      "lag_s": -0.099125,
+      "phash_same_index_mean": 24.986,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V110",
+    "b": "V117",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V110",
+        "V117"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.04763,
+      "lag_s": 0.225,
+      "phash_same_index_mean": 24.305,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V110",
+    "b": "V118",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V110",
+        "V118"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.03727,
+      "lag_s": -0.14575,
+      "phash_same_index_mean": 23.681,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V110",
+    "b": "V119",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V110",
+        "V119"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.04045,
+      "lag_s": -0.194875,
+      "phash_same_index_mean": 24.475,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V110",
+    "b": "V120",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V110",
+        "V120"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.03482,
+      "lag_s": 0.185125,
+      "phash_same_index_mean": 26.481,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V111",
+    "b": "V112",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V111",
+        "V112"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.06403,
+      "lag_s": -0.01825,
+      "phash_same_index_mean": 31.875,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V111",
+    "b": "V113",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V111",
+        "V113"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.06598,
+      "lag_s": -0.36475,
+      "phash_same_index_mean": 29.15,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V111",
+    "b": "V114",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V111",
+        "V114"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.04864,
+      "lag_s": 0.150375,
+      "phash_same_index_mean": 32.233,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V111",
+    "b": "V115",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V111",
+        "V115"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.04205,
+      "lag_s": 0.375875,
+      "phash_same_index_mean": 29.05,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V111",
+    "b": "V116",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V111",
+        "V116"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.05001,
+      "lag_s": -0.17375,
+      "phash_same_index_mean": 30.696,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V111",
+    "b": "V117",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V111",
+        "V117"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.04127,
+      "lag_s": -0.424625,
+      "phash_same_index_mean": 30.542,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V111",
+    "b": "V118",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V111",
+        "V118"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.04187,
+      "lag_s": 0.144,
+      "phash_same_index_mean": 31.797,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V111",
+    "b": "V119",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V111",
+        "V119"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.04128,
+      "lag_s": -0.330125,
+      "phash_same_index_mean": 31.475,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V111",
+    "b": "V120",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V111",
+        "V120"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.05785,
+      "lag_s": 0.043,
+      "phash_same_index_mean": 33.316,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V112",
+    "b": "V113",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V112",
+        "V113"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.04615,
+      "lag_s": 0.02325,
+      "phash_same_index_mean": 26.225,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V112",
+    "b": "V114",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V112",
+        "V114"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.03491,
+      "lag_s": -0.27875,
+      "phash_same_index_mean": 26.467,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V112",
+    "b": "V115",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V112",
+        "V115"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.04597,
+      "lag_s": -0.239875,
+      "phash_same_index_mean": 28.675,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V112",
+    "b": "V116",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V112",
+        "V116"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.04961,
+      "lag_s": 0.452875,
+      "phash_same_index_mean": 28.406,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V112",
+    "b": "V117",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V112",
+        "V117"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.03159,
+      "lag_s": 0.1955,
+      "phash_same_index_mean": 27.39,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V112",
+    "b": "V118",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V112",
+        "V118"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.03482,
+      "lag_s": 0.36525,
+      "phash_same_index_mean": 27.826,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V112",
+    "b": "V119",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V112",
+        "V119"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.04562,
+      "lag_s": -0.04825,
+      "phash_same_index_mean": 27.55,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V112",
+    "b": "V120",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V112",
+        "V120"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.04071,
+      "lag_s": -0.227625,
+      "phash_same_index_mean": 24.684,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V113",
+    "b": "V114",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V113",
+        "V114"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.04997,
+      "lag_s": 0.3475,
+      "phash_same_index_mean": 25.333,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V113",
+    "b": "V115",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V113",
+        "V115"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.03929,
+      "lag_s": -0.068625,
+      "phash_same_index_mean": 28.15,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V113",
+    "b": "V116",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V113",
+        "V116"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.03453,
+      "lag_s": -0.2245,
+      "phash_same_index_mean": 26.957,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V113",
+    "b": "V117",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V113",
+        "V117"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.06713,
+      "lag_s": -0.107,
+      "phash_same_index_mean": 25.763,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V113",
+    "b": "V118",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V113",
+        "V118"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.05187,
+      "lag_s": -0.329875,
+      "phash_same_index_mean": 24.986,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V113",
+    "b": "V119",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V113",
+        "V119"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.02508,
+      "lag_s": -0.246875,
+      "phash_same_index_mean": 22.35,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V113",
+    "b": "V120",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V113",
+        "V120"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.05,
+      "lag_s": -0.172625,
+      "phash_same_index_mean": 23.949,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V114",
+    "b": "V115",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V114",
+        "V115"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.0461,
+      "lag_s": -0.04375,
+      "phash_same_index_mean": 28.7,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V114",
+    "b": "V116",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V114",
+        "V116"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.03882,
+      "lag_s": -0.13,
+      "phash_same_index_mean": 22.5,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V114",
+    "b": "V117",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V114",
+        "V117"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.04233,
+      "lag_s": 0.448625,
+      "phash_same_index_mean": 21.559,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V114",
+    "b": "V118",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V114",
+        "V118"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.0378,
+      "lag_s": -0.280125,
+      "phash_same_index_mean": 25.033,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V114",
+    "b": "V119",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V114",
+        "V119"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.04347,
+      "lag_s": 0.22425,
+      "phash_same_index_mean": 23.2,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V114",
+    "b": "V120",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V114",
+        "V120"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.03943,
+      "lag_s": -0.304375,
+      "phash_same_index_mean": 22.167,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V115",
+    "b": "V116",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V115",
+        "V116"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.03185,
+      "lag_s": 0.062,
+      "phash_same_index_mean": 29.71,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V115",
+    "b": "V117",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V115",
+        "V117"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.05539,
+      "lag_s": 0.218875,
+      "phash_same_index_mean": 27.695,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V115",
+    "b": "V118",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V115",
+        "V118"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.04789,
+      "lag_s": 0.0855,
+      "phash_same_index_mean": 27.971,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V115",
+    "b": "V119",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V115",
+        "V119"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.03179,
+      "lag_s": -0.29475,
+      "phash_same_index_mean": 28.925,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V115",
+    "b": "V120",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V115",
+        "V120"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.29483,
+      "lag_s": 0.1765,
+      "phash_same_index_mean": 26.633,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V116",
+    "b": "V117",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V116",
+        "V117"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.04427,
+      "lag_s": -0.320125,
+      "phash_same_index_mean": 23.763,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V116",
+    "b": "V118",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V116",
+        "V118"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.05085,
+      "lag_s": -0.2665,
+      "phash_same_index_mean": 27.652,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V116",
+    "b": "V119",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V116",
+        "V119"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.04112,
+      "lag_s": -0.23025,
+      "phash_same_index_mean": 25.333,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V116",
+    "b": "V120",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V116",
+        "V120"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.04211,
+      "lag_s": -0.413375,
+      "phash_same_index_mean": 24.899,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V117",
+    "b": "V118",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V117",
+        "V118"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.07217,
+      "lag_s": -0.09925,
+      "phash_same_index_mean": 25.119,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V117",
+    "b": "V119",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V117",
+        "V119"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.02643,
+      "lag_s": -0.45025,
+      "phash_same_index_mean": 25.593,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V117",
+    "b": "V120",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V117",
+        "V120"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.06058,
+      "lag_s": 0.39775,
+      "phash_same_index_mean": 22.441,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V118",
+    "b": "V119",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V118",
+        "V119"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": -0.03572,
+      "lag_s": -0.3655,
+      "phash_same_index_mean": 25.159,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V118",
+    "b": "V120",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V118",
+        "V120"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.05081,
+      "lag_s": 0.289,
+      "phash_same_index_mean": 24.986,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V119",
+    "b": "V120",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "screening": {
+      "pair": [
+        "V119",
+        "V120"
+      ],
+      "audio_corr_first_10s_max_abs_lag_0_5s": 0.03649,
+      "lag_s": -0.297,
+      "phash_same_index_mean": 24.785,
+      "status": "SOURCE_RELATION_UNVERIFIED"
+    },
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "notes": "Same-index pHash and first 10s waveform cross-correlation only; no speed/crop invariance. Not a negative duplicate proof."
+  },
+  {
+    "a": "V121",
+    "b": "V122",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.05299488827586174,
+      "lag_samples_8khz": 30,
+      "mean_same_index_phash_hamming63": 20.35,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V121",
+    "b": "V123",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.03260338306427002,
+      "lag_samples_8khz": 892,
+      "mean_same_index_phash_hamming63": 27.35,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V121",
+    "b": "V124",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.037284959107637405,
+      "lag_samples_8khz": -842,
+      "mean_same_index_phash_hamming63": 29.1,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V121",
+    "b": "V125",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.06024341285228729,
+      "lag_samples_8khz": 3373,
+      "mean_same_index_phash_hamming63": 31.53846153846154,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V121",
+    "b": "V126",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.03431212902069092,
+      "lag_samples_8khz": 2440,
+      "mean_same_index_phash_hamming63": 31.9,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V121",
+    "b": "V127",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.027812857180833817,
+      "lag_samples_8khz": -460,
+      "mean_same_index_phash_hamming63": 28.871794871794872,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V121",
+    "b": "V128",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.034152790904045105,
+      "lag_samples_8khz": 746,
+      "mean_same_index_phash_hamming63": 30.5,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V121",
+    "b": "V129",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.02041974477469921,
+      "lag_samples_8khz": 2075,
+      "mean_same_index_phash_hamming63": 35.15,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V121",
+    "b": "V130",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.04482154920697212,
+      "lag_samples_8khz": -2155,
+      "mean_same_index_phash_hamming63": 32.0,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V122",
+    "b": "V123",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.03876933827996254,
+      "lag_samples_8khz": -527,
+      "mean_same_index_phash_hamming63": 27.8,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V122",
+    "b": "V124",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.04752181097865105,
+      "lag_samples_8khz": 2594,
+      "mean_same_index_phash_hamming63": 27.9,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V122",
+    "b": "V125",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.05818185582756996,
+      "lag_samples_8khz": 2311,
+      "mean_same_index_phash_hamming63": 31.94871794871795,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V122",
+    "b": "V126",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.05299815908074379,
+      "lag_samples_8khz": 958,
+      "mean_same_index_phash_hamming63": 32.6,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V122",
+    "b": "V127",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.03926287591457367,
+      "lag_samples_8khz": -2929,
+      "mean_same_index_phash_hamming63": 30.71794871794872,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V122",
+    "b": "V128",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.04194153845310211,
+      "lag_samples_8khz": 1630,
+      "mean_same_index_phash_hamming63": 32.4,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V122",
+    "b": "V129",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.04855472221970558,
+      "lag_samples_8khz": 3345,
+      "mean_same_index_phash_hamming63": 38.55,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V122",
+    "b": "V130",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.07977940142154694,
+      "lag_samples_8khz": 2673,
+      "mean_same_index_phash_hamming63": 34.55,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V123",
+    "b": "V124",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.030185533687472343,
+      "lag_samples_8khz": -2025,
+      "mean_same_index_phash_hamming63": 22.20408163265306,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V123",
+    "b": "V125",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.02309778332710266,
+      "lag_samples_8khz": 3484,
+      "mean_same_index_phash_hamming63": 20.71794871794872,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V123",
+    "b": "V126",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.0952233299612999,
+      "lag_samples_8khz": 598,
+      "mean_same_index_phash_hamming63": 25.568627450980394,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V123",
+    "b": "V127",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.04956590384244919,
+      "lag_samples_8khz": -1781,
+      "mean_same_index_phash_hamming63": 25.333333333333332,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V123",
+    "b": "V128",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.01536908932030201,
+      "lag_samples_8khz": -435,
+      "mean_same_index_phash_hamming63": 22.392156862745097,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V123",
+    "b": "V129",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.027468781918287277,
+      "lag_samples_8khz": 3357,
+      "mean_same_index_phash_hamming63": 28.046511627906977,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V123",
+    "b": "V130",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.03867500275373459,
+      "lag_samples_8khz": 373,
+      "mean_same_index_phash_hamming63": 29.76,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V124",
+    "b": "V125",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.029270140454173088,
+      "lag_samples_8khz": -2100,
+      "mean_same_index_phash_hamming63": 23.53846153846154,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V124",
+    "b": "V126",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.03934473544359207,
+      "lag_samples_8khz": 1971,
+      "mean_same_index_phash_hamming63": 29.06122448979592,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V124",
+    "b": "V127",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.03384895622730255,
+      "lag_samples_8khz": -2695,
+      "mean_same_index_phash_hamming63": 22.76923076923077,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V124",
+    "b": "V128",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.02032962255179882,
+      "lag_samples_8khz": 70,
+      "mean_same_index_phash_hamming63": 24.775510204081634,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V124",
+    "b": "V129",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.04765789955854416,
+      "lag_samples_8khz": -552,
+      "mean_same_index_phash_hamming63": 29.348837209302324,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V124",
+    "b": "V130",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.046170733869075775,
+      "lag_samples_8khz": -1457,
+      "mean_same_index_phash_hamming63": 29.918367346938776,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V125",
+    "b": "V126",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.061954814940690994,
+      "lag_samples_8khz": 2778,
+      "mean_same_index_phash_hamming63": 28.358974358974358,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V125",
+    "b": "V127",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.030716488137841225,
+      "lag_samples_8khz": 1569,
+      "mean_same_index_phash_hamming63": 22.871794871794872,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V125",
+    "b": "V128",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.04448308050632477,
+      "lag_samples_8khz": 2568,
+      "mean_same_index_phash_hamming63": 19.53846153846154,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V125",
+    "b": "V129",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.031766071915626526,
+      "lag_samples_8khz": -3418,
+      "mean_same_index_phash_hamming63": 24.871794871794872,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V125",
+    "b": "V130",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.05807196721434593,
+      "lag_samples_8khz": 1619,
+      "mean_same_index_phash_hamming63": 28.153846153846153,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V126",
+    "b": "V127",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.03760482743382454,
+      "lag_samples_8khz": -1235,
+      "mean_same_index_phash_hamming63": 30.76923076923077,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V126",
+    "b": "V128",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.030977865681052208,
+      "lag_samples_8khz": 645,
+      "mean_same_index_phash_hamming63": 28.983606557377048,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V126",
+    "b": "V129",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.03931570425629616,
+      "lag_samples_8khz": -2470,
+      "mean_same_index_phash_hamming63": 30.13953488372093,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V126",
+    "b": "V130",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.060009341686964035,
+      "lag_samples_8khz": 2380,
+      "mean_same_index_phash_hamming63": 32.24,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V127",
+    "b": "V128",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.03431880101561546,
+      "lag_samples_8khz": -1555,
+      "mean_same_index_phash_hamming63": 23.333333333333332,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V127",
+    "b": "V129",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.03999004513025284,
+      "lag_samples_8khz": -3956,
+      "mean_same_index_phash_hamming63": 27.58974358974359,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V127",
+    "b": "V130",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.06009899079799652,
+      "lag_samples_8khz": 1614,
+      "mean_same_index_phash_hamming63": 24.153846153846153,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V128",
+    "b": "V129",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.02067575976252556,
+      "lag_samples_8khz": -776,
+      "mean_same_index_phash_hamming63": 25.58139534883721,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V128",
+    "b": "V130",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.023355357348918915,
+      "lag_samples_8khz": 3907,
+      "mean_same_index_phash_hamming63": 27.16,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  },
+  {
+    "a": "V129",
+    "b": "V130",
+    "relation": "SOURCE_RELATION_UNVERIFIED",
+    "confirmed_independent": false,
+    "confirmed_duplicate": false,
+    "screening": {
+      "waveform_r_proxy": 0.04814565181732178,
+      "lag_samples_8khz": -2024,
+      "mean_same_index_phash_hamming63": 23.25581395348837,
+      "method": "first up to 8s centered audio 8kHz normalized full-window correlation ±0.5s; pHash same index only; coarse screen"
+    }
+  }
+]

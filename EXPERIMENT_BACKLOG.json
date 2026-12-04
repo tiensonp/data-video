@@ -1,0 +1,233 @@
+[
+  {
+    "experiment_id": "EXP-P001-T01",
+    "test_id": "T01",
+    "priority": "P0",
+    "status": "BLOCKED_TOOL",
+    "required_inputs": "Ảnh nhân vật có quyền, chính diện và góc nghiêng nếu có",
+    "next_action": "Chọn tool/model và reference có quyền; chạy A/B; gửi file đầu ra kèm test/take ID.",
+    "planned_repeats": "3 paired takes if budget approved",
+    "actual_takes": [],
+    "validation": "NOT_RUN"
+  },
+  {
+    "experiment_id": "EXP-P001-T02",
+    "test_id": "T02",
+    "priority": "P0",
+    "status": "BLOCKED_TOOL",
+    "required_inputs": "Ảnh SKU thật nhiều góc, danh sách cúc/cổ/tay/đường may",
+    "next_action": "Chọn tool/model và reference có quyền; chạy A/B; gửi file đầu ra kèm test/take ID.",
+    "planned_repeats": "3 paired takes if budget approved",
+    "actual_takes": [],
+    "validation": "NOT_RUN"
+  },
+  {
+    "experiment_id": "EXP-P001-T03",
+    "test_id": "T03",
+    "priority": "P1",
+    "status": "BLOCKED_TOOL",
+    "required_inputs": "Ảnh toàn thân và giày có quyền",
+    "next_action": "Chọn tool/model và reference có quyền; chạy A/B; gửi file đầu ra kèm test/take ID.",
+    "planned_repeats": "3 paired takes if budget approved",
+    "actual_takes": [],
+    "validation": "NOT_RUN"
+  },
+  {
+    "experiment_id": "EXP-P001-T04",
+    "test_id": "T04",
+    "priority": "P0",
+    "status": "BLOCKED_TOOL",
+    "required_inputs": "Ảnh toàn thân, mặt sàn và giày nhìn thấy",
+    "next_action": "Chọn tool/model và reference có quyền; chạy A/B; gửi file đầu ra kèm test/take ID.",
+    "planned_repeats": "3 paired takes if budget approved",
+    "actual_takes": [],
+    "validation": "NOT_RUN"
+  },
+  {
+    "experiment_id": "EXP-P001-T05",
+    "test_id": "T05",
+    "priority": "P0",
+    "status": "BLOCKED_TOOL",
+    "required_inputs": "Ảnh toàn thân và master audio có quyền, beat map đo/xác nhận",
+    "next_action": "Chọn tool/model và reference có quyền; chạy A/B; gửi file đầu ra kèm test/take ID.",
+    "planned_repeats": "3 paired takes if budget approved",
+    "actual_takes": [],
+    "validation": "NOT_RUN"
+  },
+  {
+    "experiment_id": "EXP-P001-T06",
+    "test_id": "T06",
+    "priority": "P1",
+    "status": "BLOCKED_TOOL",
+    "required_inputs": "Ảnh outfit và giày, sàn thấy rõ",
+    "next_action": "Chọn tool/model và reference có quyền; chạy A/B; gửi file đầu ra kèm test/take ID.",
+    "planned_repeats": "3 paired takes if budget approved",
+    "actual_takes": [],
+    "validation": "NOT_RUN"
+  },
+  {
+    "experiment_id": "EXP-P001-T07",
+    "test_id": "T07",
+    "priority": "P0",
+    "status": "BLOCKED_TOOL",
+    "required_inputs": "Ảnh tóc, các lớp vải và điểm gắn xác minh",
+    "next_action": "Chọn tool/model và reference có quyền; chạy A/B; gửi file đầu ra kèm test/take ID.",
+    "planned_repeats": "3 paired takes if budget approved",
+    "actual_takes": [],
+    "validation": "NOT_RUN"
+  },
+  {
+    "experiment_id": "EXP-P001-T08",
+    "test_id": "T08",
+    "priority": "P1",
+    "status": "BLOCKED_TOOL",
+    "required_inputs": "Ảnh bối cảnh có quyền, sơ đồ vật thể",
+    "next_action": "Chọn tool/model và reference có quyền; chạy A/B; gửi file đầu ra kèm test/take ID.",
+    "planned_repeats": "3 paired takes if budget approved",
+    "actual_takes": [],
+    "validation": "NOT_RUN"
+  },
+  {
+    "experiment_id": "EXP-P001-T09",
+    "test_id": "T09",
+    "priority": "P1",
+    "status": "BLOCKED_TOOL",
+    "required_inputs": "Ảnh SKU và môi trường, hướng sáng xác minh",
+    "next_action": "Chọn tool/model và reference có quyền; chạy A/B; gửi file đầu ra kèm test/take ID.",
+    "planned_repeats": "3 paired takes if budget approved",
+    "actual_takes": [],
+    "validation": "NOT_RUN"
+  },
+  {
+    "experiment_id": "EXP-P001-T10",
+    "test_id": "T10",
+    "priority": "P1",
+    "status": "BLOCKED_TOOL",
+    "required_inputs": "Ảnh gương/sàn và góc camera có quyền",
+    "next_action": "Chọn tool/model và reference có quyền; chạy A/B; gửi file đầu ra kèm test/take ID.",
+    "planned_repeats": "3 paired takes if budget approved",
+    "actual_takes": [],
+    "validation": "NOT_RUN"
+  },
+  {
+    "experiment_id": "EXP-P001-T11",
+    "test_id": "T11",
+    "priority": "P1",
+    "status": "BLOCKED_TOOL",
+    "required_inputs": "Ảnh SKU, môi trường, đạo cụ và actor được phép",
+    "next_action": "Chọn tool/model và reference có quyền; chạy A/B; gửi file đầu ra kèm test/take ID.",
+    "planned_repeats": "3 paired takes if budget approved",
+    "actual_takes": [],
+    "validation": "NOT_RUN"
+  },
+  {
+    "experiment_id": "EXP-P001-T12",
+    "test_id": "T12",
+    "priority": "P1",
+    "status": "BLOCKED_TOOL",
+    "required_inputs": "Hai reference có quyền, blocking và contact",
+    "next_action": "Chọn tool/model và reference có quyền; chạy A/B; gửi file đầu ra kèm test/take ID.",
+    "planned_repeats": "3 paired takes if budget approved",
+    "actual_takes": [],
+    "validation": "NOT_RUN"
+  },
+  {
+    "experiment_id": "EXP-P001-T13",
+    "test_id": "T13",
+    "priority": "P1",
+    "status": "BLOCKED_TOOL",
+    "required_inputs": "Sản phẩm thật, file âm có quyền hoặc tự thu",
+    "next_action": "Chọn tool/model và reference có quyền; chạy A/B; gửi file đầu ra kèm test/take ID.",
+    "planned_repeats": "3 paired takes if budget approved",
+    "actual_takes": [],
+    "validation": "NOT_RUN"
+  },
+  {
+    "experiment_id": "EXP-P001-T14",
+    "test_id": "T14",
+    "priority": "P1",
+    "status": "BLOCKED_TOOL",
+    "required_inputs": "Master audio hợp lệ và cue sheet",
+    "next_action": "Chọn tool/model và reference có quyền; chạy A/B; gửi file đầu ra kèm test/take ID.",
+    "planned_repeats": "3 paired takes if budget approved",
+    "actual_takes": [],
+    "validation": "NOT_RUN"
+  },
+  {
+    "experiment_id": "EXP-P001-T15",
+    "test_id": "T15",
+    "priority": "P0",
+    "status": "BLOCKED_TOOL",
+    "required_inputs": "3 clip 8s hoặc cấu hình được xác minh, reference/handoff thật",
+    "next_action": "Chọn tool/model và reference có quyền; chạy A/B; gửi file đầu ra kèm test/take ID.",
+    "planned_repeats": "3 paired takes if budget approved",
+    "actual_takes": [],
+    "validation": "NOT_RUN"
+  },
+  {
+    "experiment_id": "EXP-P001-T16",
+    "test_id": "T16",
+    "priority": "P0",
+    "status": "BLOCKED_TOOL",
+    "required_inputs": "Master track thật có quyền và beat map, 3/4 clip theo EDL",
+    "next_action": "Chọn tool/model và reference có quyền; chạy A/B; gửi file đầu ra kèm test/take ID.",
+    "planned_repeats": "3 paired takes if budget approved",
+    "actual_takes": [],
+    "validation": "NOT_RUN"
+  },
+  {
+    "experiment_id": "EXP-P001-T17",
+    "test_id": "T17",
+    "priority": "P0",
+    "status": "BLOCKED_TOOL",
+    "required_inputs": "Ảnh SKU và móc, góc trước/sau xác minh",
+    "next_action": "Chọn tool/model và reference có quyền; chạy A/B; gửi file đầu ra kèm test/take ID.",
+    "planned_repeats": "3 paired takes if budget approved",
+    "actual_takes": [],
+    "validation": "NOT_RUN"
+  },
+  {
+    "experiment_id": "EXP-P001-T18",
+    "test_id": "T18",
+    "priority": "P0",
+    "status": "BLOCKED_TOOL",
+    "required_inputs": "Ảnh riêng từng SKU/VARIANT_ID có quyền",
+    "next_action": "Chọn tool/model và reference có quyền; chạy A/B; gửi file đầu ra kèm test/take ID.",
+    "planned_repeats": "3 paired takes if budget approved",
+    "actual_takes": [],
+    "validation": "NOT_RUN"
+  },
+  {
+    "experiment_id": "EXP-P001-T19",
+    "test_id": "T19",
+    "priority": "P0",
+    "status": "BLOCKED_TOOL",
+    "required_inputs": "Ảnh người mẫu, SKU và bối cảnh có quyền",
+    "next_action": "Chọn tool/model và reference có quyền; chạy A/B; gửi file đầu ra kèm test/take ID.",
+    "planned_repeats": "3 paired takes if budget approved",
+    "actual_takes": [],
+    "validation": "NOT_RUN"
+  },
+  {
+    "experiment_id": "EXP-P001-T20",
+    "test_id": "T20",
+    "priority": "P0",
+    "status": "BLOCKED_TOOL",
+    "required_inputs": "SKU, claim ledger, nhạc có quyền, mục tiêu, giá/CTA xác minh",
+    "next_action": "Chọn tool/model và reference có quyền; chạy A/B; gửi file đầu ra kèm test/take ID.",
+    "planned_repeats": "3 paired takes if budget approved",
+    "actual_takes": [],
+    "validation": "NOT_RUN"
+  },
+  {
+    "experiment_id": "EXP-B007-T21",
+    "test_id": "T21",
+    "priority": "P0",
+    "status": "BLOCKED_TOOL",
+    "required_inputs": "Hai ảnh SKU đã xác minh, timeline gesture có quyền; master audio có quyền nếu dùng",
+    "next_action": "Chọn tool/model và hai ảnh SKU có quyền, chạy A/B, gửi output cùng metadata.",
+    "planned_repeats": "3 paired takes per SKU if budget approved",
+    "actual_takes": [],
+    "validation": "NOT_RUN"
+  }
+]

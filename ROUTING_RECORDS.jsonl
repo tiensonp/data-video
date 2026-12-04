@@ -1,0 +1,130 @@
+{"video_id": "V001", "primary_domain": "UNKNOWN_DOMAIN", "formats": ["UNBOXING", "PRODUCT_DETAIL"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V002", "primary_domain": "FASHION", "formats": ["UNBOXING", "TRY_ON", "PRODUCT_DETAIL"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V003", "primary_domain": "FASHION", "formats": ["GESTURE_DANCE", "PRODUCT_SHOWCASE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V004", "primary_domain": "FASHION", "formats": ["TRY_ON", "REVIEW", "MIX_AND_MATCH"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V005", "primary_domain": "FASHION", "formats": ["LIFESTYLE", "PRODUCT_DETAIL"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V006", "primary_domain": "FASHION", "formats": ["REVIEW", "VARIANT_SHOWCASE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V007", "primary_domain": "FASHION", "formats": ["GESTURE_DANCE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V008", "primary_domain": "FASHION", "formats": ["TRY_ON", "PRODUCT_DETAIL"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V009", "primary_domain": "FASHION", "formats": ["GESTURE_DANCE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V010", "primary_domain": "FASHION", "formats": ["LIFESTYLE", "PRODUCT_DETAIL"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V011", "primary_domain": "FASHION", "formats": ["PRODUCT_DETAIL", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V012", "primary_domain": "FASHION", "formats": ["GESTURE_DANCE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V013", "primary_domain": "FASHION", "formats": ["TRY_ON", "REVIEW", "PRODUCT_DETAIL"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V014", "primary_domain": "FASHION", "formats": ["GESTURE_DANCE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V015", "primary_domain": "FASHION", "formats": ["SEATED_GESTURE", "SEASONAL"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V016", "primary_domain": "FASHION", "formats": ["PRODUCT_DETAIL", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V017", "primary_domain": "FASHION", "formats": ["MIX_AND_MATCH", "REVIEW"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V018", "primary_domain": "FASHION", "formats": ["GESTURE_DANCE", "PRODUCT_DETAIL"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V019", "primary_domain": "FASHION", "subdomain": "CARDIGAN", "formats": ["PRODUCT_DETAIL", "DEMO"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V020", "primary_domain": "FASHION", "subdomain": "LONG_HOODED_COAT", "formats": ["TRY_ON", "FUNCTION_DEMO", "PRODUCT_DETAIL"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V021", "primary_domain": "FASHION", "subdomain": "CARDIGAN", "formats": ["UNBOXING", "REVIEW", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V022", "primary_domain": "FASHION", "subdomain": "CARDIGAN", "formats": ["TRY_ON", "MIX_AND_MATCH"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V023", "primary_domain": "FASHION", "subdomain": "CARDIGAN", "formats": ["PRODUCT_DETAIL", "VARIANT_SHOWCASE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V024", "primary_domain": "FASHION", "subdomain": "CARDIGAN", "formats": ["MIRROR_FASHION", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V025", "primary_domain": "FASHION", "subdomain": "CARDIGAN", "formats": ["PRODUCT_DETAIL", "DEMO"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V026", "primary_domain": "FASHION", "subdomain": "CARDIGAN", "formats": ["TRY_ON", "REVIEW", "MIX_AND_MATCH"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V027", "primary_domain": "FASHION", "subdomain": "CARDIGAN", "formats": ["PRODUCT_DETAIL"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V028", "primary_domain": "FASHION", "subdomain": "CARDIGAN", "formats": ["GESTURE_SHOWCASE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V029", "primary_domain": "FASHION", "subdomain": "DRESS_OUTFIT", "formats": ["GESTURE_DANCE", "LIFESTYLE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V030", "primary_domain": "FASHION", "subdomain": "LONG_HOODED_COAT", "formats": ["FUNCTION_DEMO", "LIFESTYLE", "PRODUCT_DETAIL"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V031", "primary_domain": "FASHION", "subdomain": "CARDIGAN", "formats": ["FLAT_LAY", "PRODUCT_DETAIL"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V032", "primary_domain": "FASHION", "subdomain": "CARDIGAN", "formats": ["PRODUCT_DETAIL", "DEMO"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V033", "primary_domain": "FASHION", "subdomain": "CARDIGAN", "formats": ["LIFESTYLE", "PRODUCT_DETAIL", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V034", "primary_domain": "FASHION", "subdomain": "CARDIGAN", "formats": ["REVIEW", "VARIANT_SHOWCASE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V035", "primary_domain": "FASHION", "subdomain": "CARDIGAN", "formats": ["TRY_ON", "GESTURE_SHOWCASE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V036", "primary_domain": "FASHION", "subdomain": "LAYERED_KNIT_OUTFIT", "formats": ["LIFESTYLE", "CINEMATIC_FASHION"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V037", "primary_domain": "FASHION", "subdomain": "AO_DAI", "formats": ["GESTURE_DANCE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V038", "primary_domain": "FASHION", "subdomain": "LAYERED_KNIT_OUTFIT", "formats": ["MIRROR_FASHION"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V039", "primary_domain": "FASHION", "subdomain": "DRESS", "formats": ["MIRROR_FASHION"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V040", "primary_domain": "FASHION", "subdomain": "OPEN_KNIT_TOP", "formats": ["MIRROR_FASHION"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V041", "primary_domain": "FASHION", "subdomain": "GLOSSY_DRESS", "formats": ["GESTURE_DANCE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V042", "primary_domain": "FASHION", "subdomain": "DRESS", "formats": ["FASHION_POSE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V043", "primary_domain": "FASHION", "subdomain": "GLOSSY_DRESS", "formats": ["GESTURE_DANCE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V044", "primary_domain": "FASHION", "subdomain": "CASUAL_SET", "formats": ["GESTURE_DANCE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V045", "primary_domain": "FASHION", "subdomain": "AO_DAI", "formats": ["COMPARISON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V046", "primary_domain": "FASHION", "subdomain": "POLO_SHORTS", "formats": ["MIRROR_FASHION"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V047", "primary_domain": "FASHION", "subdomain": "AO_DAI", "formats": ["GESTURE_DANCE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V048", "primary_domain": "FASHION", "subdomain": "AO_DAI", "formats": ["GESTURE_DANCE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V049", "primary_domain": "FASHION", "subdomain": "AO_DAI", "formats": ["PRODUCT_SHOWCASE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V050", "primary_domain": "FASHION", "subdomain": "CASUAL_TOP", "formats": ["MIRROR_FASHION"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V051", "primary_domain": "FASHION", "subdomain": "AO_DAI", "formats": ["FASHION_POSE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V052", "primary_domain": "FASHION", "subdomain": "AO_DAI", "formats": ["GESTURE_DANCE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V053", "primary_domain": "FASHION", "subdomain": "GLOSSY_DRESS", "formats": ["GESTURE_DANCE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V054", "primary_domain": "FASHION", "subdomain": "AO_DAI", "formats": ["FASHION_POSE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V055", "primary_domain": "FASHION", "subdomain": "GLOSSY_DRESS", "formats": ["GESTURE_DANCE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V056", "primary_domain": "FASHION", "subdomain": "DRESS", "formats": ["MIRROR_FASHION"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V057", "primary_domain": "FASHION", "subdomain": "AO_DAI", "formats": ["FASHION_POSE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V058", "primary_domain": "FASHION", "subdomain": "OPEN_KNIT_TOP", "formats": ["MIRROR_FASHION"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V059", "primary_domain": "FASHION", "subdomain": "LAYERED_DRESS", "formats": ["GESTURE_DANCE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V060", "primary_domain": "FASHION", "subdomain": "KNIT_TOP", "formats": ["PRODUCT_DETAIL"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V061", "primary_domain": "FASHION", "subdomain": "KNIT_TOP", "formats": ["PRODUCT_DETAIL"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V062", "primary_domain": "FASHION", "subdomain": "AO_DAI", "formats": ["MIRROR_FASHION"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V063", "primary_domain": "FASHION", "subdomain": "GLOSSY_DRESS", "formats": ["GESTURE_DANCE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V064", "primary_domain": "FASHION", "subdomain": "AO_DAI", "formats": ["GESTURE_DANCE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V065", "primary_domain": "FASHION", "subdomain": "GLOSSY_DRESS", "formats": ["GESTURE_DANCE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V066", "primary_domain": "FASHION", "subdomain": "AO_DAI", "formats": ["GESTURE_DANCE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V067", "primary_domain": "FASHION", "subdomain": "LAYERED_KNIT_OUTFIT", "formats": ["MIRROR_FASHION"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V068", "primary_domain": "FASHION", "subdomain": "DRESS", "formats": ["GESTURE_DANCE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V069", "primary_domain": "FASHION", "subdomain": "GLOSSY_DRESS", "formats": ["GESTURE_DANCE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V070", "primary_domain": "FASHION", "formats": ["HANGER_DEMO", "PRODUCT_DETAIL", "VARIANT_SHOWCASE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V071", "primary_domain": "FASHION", "formats": ["TRY_ON", "VARIANT_SHOWCASE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V072", "primary_domain": "FASHION", "formats": ["TRY_ON", "GESTURE_DANCE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V073", "primary_domain": "FASHION", "formats": ["TRY_ON", "VARIANT_SHOWCASE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V074", "primary_domain": "FASHION", "formats": ["TRY_ON", "LIFESTYLE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V075", "primary_domain": "FASHION", "formats": ["GESTURE_DANCE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V076", "primary_domain": "FASHION", "formats": ["GESTURE_DANCE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V077", "primary_domain": "FASHION", "formats": ["GESTURE_DANCE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V078", "primary_domain": "FASHION", "formats": ["GESTURE_DANCE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V079", "primary_domain": "FASHION", "formats": ["GESTURE_DANCE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V080", "primary_domain": "FASHION", "formats": ["COUPLE_FASHION", "LIFESTYLE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V081", "primary_domain": "FASHION", "formats": ["GESTURE_DANCE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V082", "primary_domain": "FASHION", "formats": ["PRODUCT_DETAIL", "TRY_ON", "MONTAGE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V083", "primary_domain": "FASHION", "formats": ["HANGER_DEMO", "PRODUCT_DETAIL"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V084", "primary_domain": "FASHION", "formats": ["MIRROR_FASHION", "DRESS"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V085", "primary_domain": "FASHION", "formats": ["CATWALK", "PRODUCT_DETAIL"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V086", "primary_domain": "FASHION", "formats": ["CATWALK", "LIVING_WORLD"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V087", "primary_domain": "FASHION", "formats": ["CATWALK", "PRODUCT_DETAIL"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V088", "primary_domain": "FASHION", "formats": ["CATWALK", "PRODUCT_DETAIL"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V089", "primary_domain": "FASHION", "formats": ["AO_DAI", "GESTURE_DANCE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V090", "primary_domain": "FASHION", "formats": ["CATWALK", "COLOR_VARIANT"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V091", "primary_domain": "FASHION", "formats": ["CATWALK", "PRODUCT_DETAIL"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V092", "primary_domain": "FASHION", "formats": ["AO_DAI", "GESTURE_DANCE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V093", "primary_domain": "FASHION", "formats": ["AO_DAI", "GESTURE_DANCE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V094", "primary_domain": "FASHION", "formats": ["MIRROR_FASHION", "COLOR_VARIANT"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V095", "primary_domain": "FASHION", "formats": ["GESTURE_DANCE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V096", "primary_domain": "FASHION", "formats": ["GESTURE_DANCE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V097", "primary_domain": "FASHION", "formats": ["TRY_ON", "POSE_SEQUENCE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V098", "primary_domain": "FASHION", "formats": ["TRY_ON", "POSE_SEQUENCE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V099", "primary_domain": "FASHION", "formats": ["PRODUCT_DETAIL", "TRY_ON", "HANGER"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V100", "primary_domain": "FASHION", "formats": ["LIFESTYLE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V101", "primary_domain": "FASHION", "formats": ["MIRROR_FASHION", "TRY_ON", "LIFESTYLE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V102", "primary_domain": "FASHION", "formats": ["GESTURE_DANCE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V103", "primary_domain": "FASHION", "formats": ["TRY_ON", "LIFESTYLE"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V104", "primary_domain": "FASHION", "formats": ["FASHION_GESTURE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V105", "primary_domain": "FASHION", "formats": ["FASHION_GESTURE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V106", "primary_domain": "FASHION", "formats": ["FASHION_GESTURE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V107", "primary_domain": "FASHION", "formats": ["FASHION_GESTURE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V108", "primary_domain": "FASHION", "formats": ["FASHION_GESTURE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V109", "primary_domain": "FASHION", "formats": ["FASHION_GESTURE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V110", "primary_domain": "FASHION", "formats": ["FASHION_GESTURE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V111", "primary_domain": "FASHION", "formats": ["FASHION_GESTURE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V112", "primary_domain": "FASHION", "formats": ["FASHION_GESTURE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V113", "primary_domain": "FASHION", "formats": ["FASHION_GESTURE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V114", "primary_domain": "FASHION", "formats": ["FASHION_GESTURE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V115", "primary_domain": "FASHION", "formats": ["FASHION_GESTURE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V116", "primary_domain": "FASHION", "formats": ["FASHION_GESTURE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V117", "primary_domain": "FASHION", "formats": ["FASHION_GESTURE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V118", "primary_domain": "FASHION", "formats": ["FASHION_GESTURE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V119", "primary_domain": "FASHION", "formats": ["FASHION_GESTURE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V120", "primary_domain": "FASHION", "formats": ["FASHION_GESTURE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V121", "primary_domain": "FASHION", "formats": ["FASHION_GESTURE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V122", "primary_domain": "FASHION", "formats": ["FASHION_GESTURE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V123", "primary_domain": "FASHION", "formats": ["FASHION_GESTURE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V124", "primary_domain": "FASHION", "formats": ["FASHION_GESTURE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V125", "primary_domain": "FASHION", "formats": ["FASHION_GESTURE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V126", "primary_domain": "FASHION", "formats": ["FASHION_GESTURE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V127", "primary_domain": "FASHION", "formats": ["FASHION_GESTURE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V128", "primary_domain": "FASHION", "formats": ["FASHION_GESTURE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V129", "primary_domain": "FASHION", "formats": ["FASHION_GESTURE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}
+{"video_id": "V130", "primary_domain": "FASHION", "formats": ["FASHION_GESTURE", "TRY_ON"], "evidence_type": "OBSERVED", "content_purpose": "UNKNOWN"}

@@ -1,0 +1,18 @@
+{
+  "ffprobe": "AVAILABLE",
+  "opencv": "AVAILABLE",
+  "ffmpeg_audio_signal": "AVAILABLE",
+  "frame_visual": "LIMITED_SAMPLED",
+  "pose": "NOT_RUN",
+  "audio_semantic": "UNAVAILABLE",
+  "beat_sync": "NOT_RUN",
+  "storage": "LOCAL_EXPORT_ONLY",
+  "tool_versions": {
+    "opencv": "4.13.0"
+  },
+  "batch4_audio": "MEASURED_MONO_RMS_PEAK_ONLY",
+  "batch4_flow": "MEASURED_COMPOSITE_FLOW_NO_CAMERA_COMPENSATION",
+  "batch5_flow": "MEASURED_MEDIAN_TRANSLATION_RESIDUAL_PROXY_NOT_CAMERA_SEPARATION",
+  "batch5_audio": "MEASURED_MONO_RMS_PEAK_ONLY",
+  "batch5_timebase": "FFPROBE_FRAME_PTS_COUNT_MATCHED_OPENCV"
+}

@@ -1,0 +1,1000 @@
+[
+  {
+    "RESEARCH_ID": "R-ADR-001",
+    "DISCOVERY_ID": "D-ADR-001",
+    "PROBLEM": "MULTI_PERSON_MOTION",
+    "PRIORITY": "P1",
+    "RELATED_VIDEO_IDS": [
+      "V080",
+      "V074"
+    ],
+    "REQUIRED_DATA": "Video nguồn, PTS, reference SKU/rig/analytics nếu liên quan",
+    "REQUIRED_TOOLS": "OpenCV/FFmpeg/SciPy; bổ sung Chưa tracking khớp/ID và beat; vùng cố định lẫn nền.",
+    "RESEARCH_METHOD": "V080_tracking.jpg roi_summary.json V080_signal_check.json",
+    "ACCEPTANCE_CRITERIA": "Track ID qua che khuất, contact, bước và hướng nhìn; so sánh cue audio xác minh.",
+    "CURRENT_STATUS": "PARTIALLY_RESOLVED",
+    "EVIDENCE": [
+      "research_evidence/V080_tracking.jpg",
+      "research_evidence/roi_summary.json",
+      "research_evidence/V080_signal_check.json"
+    ],
+    "RESULTS": "V080 0–12s: hai vùng nhân vật chuyển động khác nhau, P90 trung vị 2.712 và 2.856 px/3 frame; tương quan vùng 0.527, không phải sync beat.",
+    "KNOWLEDGE_UPDATE": "K-R001-001",
+    "PRODUCTION_MODULE": "PM-R001-001",
+    "VALIDATION_STATUS": {
+      "research": "RESEARCHED",
+      "measurement": "MEASURED_PROXY",
+      "production": "NOT_RUN",
+      "effectiveness": "NOT_RUN"
+    },
+    "BLOCKER": "Chưa tracking khớp/ID và beat; vùng cố định lẫn nền.",
+    "NEXT_ACTION": "Track ID qua che khuất, contact, bước và hướng nhìn; so sánh cue audio xác minh."
+  },
+  {
+    "RESEARCH_ID": "R-ADR-002",
+    "DISCOVERY_ID": "D-ADR-002",
+    "PROBLEM": "LAYERED_MATERIAL_DYNAMICS",
+    "PRIORITY": "P0",
+    "RELATED_VIDEO_IDS": [
+      "V047",
+      "V048",
+      "V054",
+      "V071",
+      "V072",
+      "V075",
+      "V081",
+      "V085",
+      "V086",
+      "V098",
+      "V099",
+      "V102",
+      "V108",
+      "V109",
+      "V117",
+      "V118",
+      "V125",
+      "V128"
+    ],
+    "REQUIRED_DATA": "Video nguồn, PTS, reference SKU/rig/analytics nếu liên quan",
+    "REQUIRED_TOOLS": "OpenCV/FFmpeg/SciPy; bổ sung Thiếu segmentation/pose và thông tin vật liệu; chưa đo lag tóc/vải đáng tin.",
+    "RESEARCH_METHOD": "roi_summary.json roi_flow.json V081_garment_detail.jpg V047_sec.jpg",
+    "ACCEPTANCE_CRITERIA": "Mask từng lớp, định nghĩa onset/settle, đo lag có uncertainty; không suy lực từ pixel.",
+    "CURRENT_STATUS": "PARTIALLY_RESOLVED",
+    "EVIDENCE": [
+      "research_evidence/roi_summary.json",
+      "research_evidence/roi_flow.json",
+      "research_evidence/V081_garment_detail.jpg",
+      "research_evidence/V047_sec.jpg",
+      "batch006_evidence/V098_focus.jpg",
+      "evidence/V102.jpg",
+      "batch007_evidence/scan.json",
+      "batch008_evidence/focus.json"
+    ],
+    "RESULTS": "V081 0.8–4.2s: vùng tay phải 8.677, thân 1.883, gấu 7.868 px/3 frame; V047 2–7s: gấu 9.206, thân 6.308. Vùng không tương đương segmentation.",
+    "KNOWLEDGE_UPDATE": "K-R001-002",
+    "PRODUCTION_MODULE": "PM-R001-002",
+    "VALIDATION_STATUS": {
+      "research": "RESEARCHED",
+      "measurement": "MEASURED_PROXY",
+      "production": "NOT_RUN",
+      "effectiveness": "NOT_RUN"
+    },
+    "BLOCKER": "Thiếu segmentation/pose và thông tin vật liệu; chưa đo lag tóc/vải đáng tin.",
+    "NEXT_ACTION": "Mask từng lớp, định nghĩa onset/settle, đo lag có uncertainty; không suy lực từ pixel.",
+    "P001_RESEARCH_DELTA": [
+      {
+        "version": "B005.1-R001.1-P001.1",
+        "result": "GrabCut control IoU 1.0; V019 mask bỏ sót tay áo; không giải quyết layer dynamics.",
+        "evidence": [
+          "production_evidence/vision_results.json",
+          "production_evidence/audio_results.json",
+          "production_evidence/edl_results.json"
+        ],
+        "status_unchanged": "PARTIALLY_RESOLVED"
+      }
+    ],
+    "BATCH_UPDATES": [
+      {
+        "version": "B006.1-R001.1-P001.1",
+        "results": "Quan sát vùng váy/tay áo; chưa segmentation.",
+        "status": "PARTIALLY_RESOLVED"
+      },
+      {
+        "batch": "B007",
+        "results": "Mẫu gấu váy, tóc, dây thắt; chưa mask lớp.",
+        "evidence": [
+          "batch007_evidence/scan.json",
+          "batch007_evidence/focus.json",
+          "batch007_evidence/pair_screen.json"
+        ]
+      },
+      {
+        "version": "B008.1-R001.1-P001.1",
+        "results": "ROI V128 P90 trung vị thân 11.47, bèo 11.92, vùng đối chứng 8.86 px/0.2s; nền/che khuất gây nhiễu; không suy độ trễ.",
+        "evidence": "batch008_evidence/focus.json",
+        "status_unchanged": true
+      }
+    ]
+  },
+  {
+    "RESEARCH_ID": "R-ADR-003",
+    "DISCOVERY_ID": "D-ADR-003",
+    "PROBLEM": "EDITING_INTELLIGENCE",
+    "PRIORITY": "P1",
+    "RELATED_VIDEO_IDS": [
+      "V080",
+      "V082",
+      "V045",
+      "V036",
+      "V098",
+      "V099",
+      "V123"
+    ],
+    "REQUIRED_DATA": "Video nguồn, PTS, reference SKU/rig/analytics nếu liên quan",
+    "REQUIRED_TOOLS": "OpenCV/FFmpeg/SciPy; bổ sung Thiếu project dựng gốc, không xác minh AI hay hậu kỳ; V045 cần review vùng chuyên biệt.",
+    "RESEARCH_METHOD": "V080_transition_detail.jpg V082_blend_detail.jpg blend_fit.json replay_metrics.json",
+    "ACCEPTANCE_CRITERIA": "Kiểm frame kề, ROI/insert, blend model vs blur, PTS; phân loại theo hình thức; xác minh nguyên nhân bằng timeline dựng nếu có.",
+    "CURRENT_STATUS": "PARTIALLY_RESOLVED",
+    "EVIDENCE": [
+      "research_evidence/V080_transition_detail.jpg",
+      "research_evidence/V082_blend_detail.jpg",
+      "research_evidence/blend_fit.json",
+      "research_evidence/replay_metrics.json",
+      "batch006_evidence/V098_focus.jpg",
+      "batch006_evidence/V099_focus.jpg",
+      "batch008_evidence/V123_focus.jpg"
+    ],
+    "RESULTS": "V080 khoảng 12.375–12.833s có hình chồng; V082 vùng 4.6–5.167s có blend-like appearance; fit endpoint chỉ là proxy. V036 không có cặp frame kề bằng nhau ở ảnh xám thu nhỏ, chưa loại freeze gần đúng.",
+    "KNOWLEDGE_UPDATE": "K-R001-003",
+    "PRODUCTION_MODULE": "PM-R001-003",
+    "VALIDATION_STATUS": {
+      "research": "RESEARCHED",
+      "measurement": "MEASURED_PROXY",
+      "production": "NOT_RUN",
+      "effectiveness": "NOT_RUN"
+    },
+    "BLOCKER": "Thiếu project dựng gốc, không xác minh AI hay hậu kỳ; V045 cần review vùng chuyên biệt.",
+    "NEXT_ACTION": "Kiểm frame kề, ROI/insert, blend model vs blur, PTS; phân loại theo hình thức; xác minh nguyên nhân bằng timeline dựng nếu có.",
+    "BATCH_UPDATES": [
+      {
+        "version": "B006.1-R001.1-P001.1",
+        "results": "32 mẫu dày 8fps, điểm thay đổi frame và cắt ứng viên; chưa xác định nguyên nhân AI.",
+        "status": "PARTIALLY_RESOLVED"
+      },
+      {
+        "version": "B008.1-R001.1-P001.1",
+        "results": "16 frame liên tiếp 3.2–3.7s; hình chồng rõ 3.4–3.6s, nguyên nhân chưa xác định.",
+        "evidence": "batch008_evidence/V123_focus.jpg",
+        "status_unchanged": true
+      }
+    ]
+  },
+  {
+    "RESEARCH_ID": "R-ADR-004",
+    "DISCOVERY_ID": "D-ADR-004",
+    "PROBLEM": "ADAPTIVE_MOTION_RETARGETING",
+    "PRIORITY": "P1",
+    "RELATED_VIDEO_IDS": [
+      "V081",
+      "V080",
+      "V074",
+      "V107",
+      "V112",
+      "V126"
+    ],
+    "REQUIRED_DATA": "Video nguồn, PTS, reference SKU/rig/analytics nếu liên quan",
+    "REQUIRED_TOOLS": "OpenCV/FFmpeg/SciPy; bổ sung Chưa có rig/giới hạn khớp thật, không có hiệu chuẩn; không suy tỷ lệ theo tuổi.",
+    "RESEARCH_METHOD": "retarget_test.json retarget_test.py",
+    "ACCEPTANCE_CRITERIA": "Bảo toàn contact/goal khả thi, giới hạn joint thật, ground/COM, kiểm render.",
+    "CURRENT_STATUS": "PARTIALLY_RESOLVED",
+    "EVIDENCE": [
+      "research_evidence/retarget_test.json",
+      "research_evidence/retarget_test.py",
+      "batch007_evidence/scan.json",
+      "batch008_evidence/V126_focus.jpg"
+    ],
+    "RESULTS": "12 phép thử IK 2D từ 6 tư thế proxy V081 với hai skeleton giả định; 4 đích bị clamp; cả 12 đạt sai số chiều dài đoạn dưới 1e-6; 3 test tổng hợp đạt.",
+    "KNOWLEDGE_UPDATE": null,
+    "PRODUCTION_MODULE": "PM-R001-004",
+    "VALIDATION_STATUS": {
+      "research": "RESEARCHED",
+      "measurement": "MEASURED_PROXY",
+      "production": "NOT_RUN",
+      "effectiveness": "NOT_RUN"
+    },
+    "BLOCKER": "Chưa có rig/giới hạn khớp thật, không có hiệu chuẩn; không suy tỷ lệ theo tuổi.",
+    "NEXT_ACTION": "Bảo toàn contact/goal khả thi, giới hạn joint thật, ground/COM, kiểm render.",
+    "BATCH_UPDATES": [
+      {
+        "batch": "B007",
+        "results": "12 cặp pose tương ứng; chưa xác minh retargeting, cần pose and rig.",
+        "evidence": [
+          "batch007_evidence/scan.json",
+          "batch007_evidence/focus.json",
+          "batch007_evidence/pair_screen.json"
+        ]
+      },
+      {
+        "version": "B008.1-R001.1-P001.1",
+        "results": "13 mẫu 6–7.2s: phối cảnh tay gần máy, không suy chiều dài chi.",
+        "evidence": "batch008_evidence/V126_focus.jpg",
+        "status_unchanged": true
+      }
+    ]
+  },
+  {
+    "RESEARCH_ID": "R-ADR-005",
+    "DISCOVERY_ID": "D-ADR-005",
+    "PROBLEM": "SOURCE_INDEPENDENCE",
+    "PRIORITY": "P0",
+    "RELATED_VIDEO_IDS": [
+      "V071",
+      "V073",
+      "V009",
+      "V018",
+      "V019",
+      "V025",
+      "V032",
+      "V020",
+      "V030",
+      "V040",
+      "V058",
+      "V076",
+      "V078",
+      "V085",
+      "V087",
+      "V088",
+      "V090",
+      "V091",
+      "V041",
+      "V043",
+      "V063",
+      "V069",
+      "V097",
+      "V098",
+      "V099",
+      "V100",
+      "V101",
+      "V102",
+      "V103",
+      "V104",
+      "V105",
+      "V106",
+      "V107",
+      "V108",
+      "V109",
+      "V110",
+      "V111",
+      "V112",
+      "V113",
+      "V114",
+      "V115",
+      "V116",
+      "V117",
+      "V118",
+      "V119",
+      "V120",
+      "V121",
+      "V122",
+      "V123",
+      "V124",
+      "V125",
+      "V126",
+      "V127",
+      "V128",
+      "V129",
+      "V130"
+    ],
+    "REQUIRED_DATA": "Video nguồn, PTS, reference SKU/rig/analytics nếu liên quan",
+    "REQUIRED_TOOLS": "OpenCV/FFmpeg/SciPy; bổ sung Thiếu nguồn đăng và xác minh toàn bộ footage; audio mới fingerprint 1 cặp.",
+    "RESEARCH_METHOD": "fingerprint_visual.json fingerprint_visual_extra.json fingerprint_audio.json duplicate_geometric.json",
+    "ACCEPTANCE_CRITERIA": "Xác minh đoạn động tương ứng, control cùng nền, audio nếu khả dụng, nguồn/phiên quay; không nâng independence khi chỉ hash khác.",
+    "CURRENT_STATUS": "PARTIALLY_RESOLVED",
+    "EVIDENCE": [
+      "research_evidence/fingerprint_visual.json",
+      "research_evidence/fingerprint_visual_extra.json",
+      "research_evidence/fingerprint_audio.json",
+      "research_evidence/duplicate_geometric.json",
+      "batch006_evidence/fingerprint.json",
+      "batch007_evidence/scan.json",
+      "batch008_evidence/pairs.json"
+    ],
+    "RESULTS": "24 cặp pHash; V071/V073 ứng viên đoạn 10.25s/0.25s, mean 6/63 bit; ORB median MAE 11.91 so control 22.30; audio offset 18 vs 16 votes, chưa xác minh cùng bản thu.",
+    "KNOWLEDGE_UPDATE": null,
+    "PRODUCTION_MODULE": "PM-R001-005",
+    "VALIDATION_STATUS": {
+      "research": "RESEARCHED",
+      "measurement": "MEASURED_PROXY",
+      "production": "NOT_RUN",
+      "effectiveness": "NOT_RUN"
+    },
+    "BLOCKER": "Thiếu nguồn đăng và xác minh toàn bộ footage; audio mới fingerprint 1 cặp.",
+    "NEXT_ACTION": "Xác minh đoạn động tương ứng, control cùng nền, audio nếu khả dụng, nguồn/phiên quay; không nâng independence khi chỉ hash khác.",
+    "BATCH_UPDATES": [
+      {
+        "version": "B006.1-R001.1-P001.1",
+        "results": "4 cặp pHash, chưa xác minh footage độc lập.",
+        "status": "PARTIALLY_RESOLVED"
+      },
+      {
+        "batch": "B007",
+        "results": "136 cặp screened; V107/V112 tương ứng mạnh waveform và gesture; không gộp ID.",
+        "evidence": [
+          "batch007_evidence/scan.json",
+          "batch007_evidence/focus.json",
+          "batch007_evidence/pair_screen.json"
+        ]
+      },
+      {
+        "version": "B008.1-R001.1-P001.1",
+        "results": "45 cặp nội batch; r proxy cao nhất 0.0952, không xác nhận độc lập.",
+        "evidence": "batch008_evidence/pairs.json",
+        "status_unchanged": true
+      }
+    ]
+  },
+  {
+    "RESEARCH_ID": "R-ADR-006",
+    "DISCOVERY_ID": "D-ADR-006",
+    "PROBLEM": "REFLECTION_INTELLIGENCE",
+    "PRIORITY": "P1",
+    "RELATED_VIDEO_IDS": [
+      "V094",
+      "V084",
+      "V085",
+      "V087",
+      "V088",
+      "V090",
+      "V091",
+      "V101"
+    ],
+    "REQUIRED_DATA": "Video nguồn, PTS, reference SKU/rig/analytics nếu liên quan",
+    "REQUIRED_TOOLS": "OpenCV/FFmpeg/SciPy; bổ sung Thiếu calibration, plane segmentation và mẫu nước/kim loại đủ; chưa xác minh geometry 3D.",
+    "RESEARCH_METHOD": "V094_sec.jpg V085_sec.jpg V084_replay.jpg",
+    "ACCEPTANCE_CRITERIA": "Xác minh plane/geometry, phản chiếu đúng pose/SKU/occlusion và ánh sáng ở từng shot.",
+    "CURRENT_STATUS": "PARTIALLY_RESOLVED",
+    "EVIDENCE": [
+      "research_evidence/V094_sec.jpg",
+      "research_evidence/V085_sec.jpg",
+      "research_evidence/V084_replay.jpg",
+      "evidence/V101.jpg"
+    ],
+    "RESULTS": "V094 0–4s có hình phản chiếu bên trái khung, khi nhân vật đổi hướng góc thấy khác; V085 4–7s sàn bóng có điểm sáng phản chiếu.",
+    "KNOWLEDGE_UPDATE": "K-R001-006",
+    "PRODUCTION_MODULE": "PM-R001-006",
+    "VALIDATION_STATUS": {
+      "research": "RESEARCHED",
+      "measurement": "OBSERVED_SAMPLES",
+      "production": "NOT_RUN",
+      "effectiveness": "NOT_RUN"
+    },
+    "BLOCKER": "Thiếu calibration, plane segmentation và mẫu nước/kim loại đủ; chưa xác minh geometry 3D.",
+    "NEXT_ACTION": "Xác minh plane/geometry, phản chiếu đúng pose/SKU/occlusion và ánh sáng ở từng shot.",
+    "BATCH_UPDATES": [
+      {
+        "version": "B006.1-R001.1-P001.1",
+        "results": "Quan sát gương 7.33–22.03s; chưa calibration.",
+        "status": "PARTIALLY_RESOLVED"
+      }
+    ]
+  },
+  {
+    "RESEARCH_ID": "R-ADR-007",
+    "DISCOVERY_ID": "D-ADR-007",
+    "PROBLEM": "CATWALK_GAIT",
+    "PRIORITY": "P1",
+    "RELATED_VIDEO_IDS": [
+      "V085",
+      "V086",
+      "V087",
+      "V088",
+      "V091",
+      "V097",
+      "V098"
+    ],
+    "REQUIRED_DATA": "Video nguồn, PTS, reference SKU/rig/analytics nếu liên quan",
+    "REQUIRED_TOOLS": "OpenCV/FFmpeg/SciPy; bổ sung Không pose/ground calibration; chân bị che; chưa có mẫu đủ cho mọi kiểu giày.",
+    "RESEARCH_METHOD": "V085_focus_4.jpg V085_sec.jpg",
+    "ACCEPTANCE_CRITERIA": "Label contact và occlusion, theo dõi bàn chân trên mặt sàn đã bù camera; xác minh từng pha.",
+    "CURRENT_STATUS": "PARTIALLY_RESOLVED",
+    "EVIDENCE": [
+      "research_evidence/V085_focus_4.jpg",
+      "research_evidence/V085_sec.jpg",
+      "batch006_evidence/V098_focus.jpg"
+    ],
+    "RESULTS": "V085 4–7s 25 mẫu 0.125s; 4.5–6.625s chân xuất hiện luân phiên phía trước, tà váy che một phần, 6.75–7s crop đầu; không xác nhận chân trụ/force.",
+    "KNOWLEDGE_UPDATE": "K-R001-007",
+    "PRODUCTION_MODULE": "PM-R001-007",
+    "VALIDATION_STATUS": {
+      "research": "RESEARCHED",
+      "measurement": "OBSERVED_SAMPLES",
+      "production": "NOT_RUN",
+      "effectiveness": "NOT_RUN"
+    },
+    "BLOCKER": "Không pose/ground calibration; chân bị che; chưa có mẫu đủ cho mọi kiểu giày.",
+    "NEXT_ACTION": "Label contact và occlusion, theo dõi bàn chân trên mặt sàn đã bù camera; xác minh từng pha.",
+    "P001_RESEARCH_DELTA": [
+      {
+        "version": "B005.1-R001.1-P001.1",
+        "result": "Face box chạy V085 4.0s, không đo chân; vẫn thiếu contact.",
+        "evidence": [
+          "production_evidence/vision_results.json",
+          "production_evidence/audio_results.json",
+          "production_evidence/edl_results.json"
+        ],
+        "status_unchanged": "PARTIALLY_RESOLVED"
+      }
+    ],
+    "BATCH_UPDATES": [
+      {
+        "version": "B006.1-R001.1-P001.1",
+        "results": "24 mẫu V098 2–4.875s: không học bước qua cut; chân nhìn được sau đổi pose.",
+        "status": "PARTIALLY_RESOLVED"
+      }
+    ]
+  },
+  {
+    "RESEARCH_ID": "R-ADR-008",
+    "DISCOVERY_ID": "D-ADR-008",
+    "PROBLEM": "PRODUCT_VARIANT_CONTINUITY",
+    "PRIORITY": "P0",
+    "RELATED_VIDEO_IDS": [
+      "V094",
+      "V090",
+      "V071",
+      "V073",
+      "V006",
+      "V034",
+      "V099",
+      "V100",
+      "V101",
+      "V102",
+      "V103",
+      "V107",
+      "V112",
+      "V110",
+      "V119",
+      "V127",
+      "V129"
+    ],
+    "REQUIRED_DATA": "Video nguồn, PTS, reference SKU/rig/analytics nếu liên quan",
+    "REQUIRED_TOOLS": "OpenCV/FFmpeg/SciPy; bổ sung Chưa có catalog/SKU; không xác nhận cùng family thương mại.",
+    "RESEARCH_METHOD": "V094_sec.jpg V094_focus_4.jpg V094_focus_13.jpg V090_replay.jpg",
+    "ACCEPTANCE_CRITERIA": "Xác nhận mỗi biến thể từ ảnh SKU, boundary đúng EDL; không drift nội shot.",
+    "CURRENT_STATUS": "PARTIALLY_RESOLVED",
+    "EVIDENCE": [
+      "research_evidence/V094_sec.jpg",
+      "research_evidence/V094_focus_4.jpg",
+      "research_evidence/V094_focus_13.jpg",
+      "research_evidence/V090_replay.jpg",
+      "evidence/V099.jpg",
+      "evidence/V100.jpg",
+      "batch007_evidence/scan.json",
+      "batch008_evidence/scan.json"
+    ],
+    "RESULTS": "V094 mẫu đen 0–4s, trắng 5–13s, đỏ 14–23s; cùng dạng trễ vai và váy quấn/xẻ nhìn thấy; giày/túi/chi tiết riêng phải kiểm độc lập.",
+    "KNOWLEDGE_UPDATE": "K-R001-008",
+    "PRODUCTION_MODULE": "PM-R001-008",
+    "VALIDATION_STATUS": {
+      "research": "RESEARCHED",
+      "measurement": "OBSERVED_SAMPLES",
+      "production": "NOT_RUN",
+      "effectiveness": "NOT_RUN"
+    },
+    "BLOCKER": "Chưa có catalog/SKU; không xác nhận cùng family thương mại.",
+    "NEXT_ACTION": "Xác nhận mỗi biến thể từ ảnh SKU, boundary đúng EDL; không drift nội shot.",
+    "BATCH_UPDATES": [
+      {
+        "version": "B006.1-R001.1-P001.1",
+        "results": "Phụ kiện theo state riêng; không xác minh nhóm SKU.",
+        "status": "PARTIALLY_RESOLVED"
+      },
+      {
+        "batch": "B007",
+        "results": "Khóa mỗi outfit độc lập, không kết luận cùng SKU.",
+        "evidence": [
+          "batch007_evidence/scan.json",
+          "batch007_evidence/focus.json",
+          "batch007_evidence/pair_screen.json"
+        ]
+      },
+      {
+        "version": "B008.1-R001.1-P001.1",
+        "results": "Khóa vùng hình in/viền riêng; SKU chưa xác minh.",
+        "evidence": "batch008_evidence/scan.json",
+        "status_unchanged": true
+      }
+    ]
+  },
+  {
+    "RESEARCH_ID": "R-ADR-009",
+    "DISCOVERY_ID": "D-ADR-009",
+    "PROBLEM": "BACKGROUND_CHOREOGRAPHY",
+    "PRIORITY": "P1",
+    "RELATED_VIDEO_IDS": [
+      "V086",
+      "V080",
+      "V005",
+      "V006",
+      "V010",
+      "V101",
+      "V103"
+    ],
+    "REQUIRED_DATA": "Video nguồn, PTS, reference SKU/rig/analytics nếu liên quan",
+    "REQUIRED_TOOLS": "OpenCV/FFmpeg/SciPy; bổ sung Thiếu tracking danh tính liên tục, audio semantic; camera di chuyển.",
+    "RESEARCH_METHOD": "V086_focus_18.jpg V086_sec.jpg",
+    "ACCEPTANCE_CRITERIA": "Entity tracking có occlusion/entry/exit, state ledger, audio cue đã xác minh.",
+    "CURRENT_STATUS": "PARTIALLY_RESOLVED",
+    "EVIDENCE": [
+      "research_evidence/V086_focus_18.jpg",
+      "research_evidence/V086_sec.jpg",
+      "evidence/V101.jpg",
+      "evidence/V103.jpg"
+    ],
+    "RESULTS": "V086 18–23s: người mẫu cầm ô, phía sau có người qua vùng khung trái 19.5s; người cầm ô khác 21–22s; cột che khuất, 22.5–23s người ở xa; không xác nhận cùng ID ngoài vùng thấy.",
+    "KNOWLEDGE_UPDATE": "K-R001-009",
+    "PRODUCTION_MODULE": "PM-R001-009",
+    "VALIDATION_STATUS": {
+      "research": "RESEARCHED",
+      "measurement": "OBSERVED_SAMPLES",
+      "production": "NOT_RUN",
+      "effectiveness": "NOT_RUN"
+    },
+    "BLOCKER": "Thiếu tracking danh tính liên tục, audio semantic; camera di chuyển.",
+    "NEXT_ACTION": "Entity tracking có occlusion/entry/exit, state ledger, audio cue đã xác minh.",
+    "BATCH_UPDATES": [
+      {
+        "version": "B006.1-R001.1-P001.1",
+        "results": "Hậu cảnh có người tại cửa hàng; chưa tracking ID.",
+        "status": "PARTIALLY_RESOLVED"
+      }
+    ]
+  },
+  {
+    "RESEARCH_ID": "R-ADR-010",
+    "DISCOVERY_ID": "D-ADR-010",
+    "PROBLEM": "MUSIC_MOTION_ALIGNMENT",
+    "PRIORITY": "P0",
+    "RELATED_VIDEO_IDS": [
+      "V001",
+      "V002",
+      "V003",
+      "V004",
+      "V005",
+      "V006",
+      "V007",
+      "V008",
+      "V009",
+      "V010",
+      "V011",
+      "V012",
+      "V013",
+      "V014",
+      "V015",
+      "V016",
+      "V017",
+      "V018",
+      "V019",
+      "V020",
+      "V021",
+      "V022",
+      "V023",
+      "V024",
+      "V025",
+      "V026",
+      "V027",
+      "V028",
+      "V029",
+      "V030",
+      "V031",
+      "V032",
+      "V033",
+      "V034",
+      "V035",
+      "V036",
+      "V080",
+      "V095",
+      "V096",
+      "V097",
+      "V098",
+      "V099",
+      "V100",
+      "V101",
+      "V102",
+      "V103",
+      "V104",
+      "V105",
+      "V106",
+      "V107",
+      "V108",
+      "V109",
+      "V110",
+      "V111",
+      "V112",
+      "V113",
+      "V114",
+      "V115",
+      "V116",
+      "V117",
+      "V118",
+      "V119",
+      "V120",
+      "V121",
+      "V122",
+      "V123",
+      "V124",
+      "V125",
+      "V126",
+      "V127",
+      "V128",
+      "V129",
+      "V130"
+    ],
+    "REQUIRED_DATA": "Video nguồn, PTS, reference SKU/rig/analytics nếu liên quan",
+    "REQUIRED_TOOLS": "OpenCV/FFmpeg/SciPy; bổ sung Không nghe/xác minh semantic, chưa pose/contact; ứng viên grid chưa là beat map.",
+    "RESEARCH_METHOD": "music_research.json V080_signal_check.json",
+    "ACCEPTANCE_CRITERIA": "Xác nhận beat/downbeat/phrase và cue động tác bằng audio nghe + timestamp; đo delta có uncertainty.",
+    "CURRENT_STATUS": "PARTIALLY_RESOLVED",
+    "EVIDENCE": [
+      "research_evidence/music_research.json",
+      "research_evidence/V080_signal_check.json",
+      "batch006_evidence/scan.json",
+      "batch007_evidence/scan.json",
+      "batch008_evidence/scan.json"
+    ],
+    "RESULTS": "36 audio STFT/flux/ACF, 13 có đỉnh ACF >=0.5; V003 ứng viên 142.86/71.43, V012 65.22/130.43; V080 tương quan flow-audio 0.009/0.065, không chứng minh beat.",
+    "KNOWLEDGE_UPDATE": null,
+    "PRODUCTION_MODULE": "PM-R001-010",
+    "VALIDATION_STATUS": {
+      "research": "RESEARCHED",
+      "measurement": "MEASURED_PROXY",
+      "production": "NOT_RUN",
+      "effectiveness": "NOT_RUN"
+    },
+    "BLOCKER": "Không nghe/xác minh semantic, chưa pose/contact; ứng viên grid chưa là beat map.",
+    "NEXT_ACTION": "Xác nhận beat/downbeat/phrase và cue động tác bằng audio nghe + timestamp; đo delta có uncertainty.",
+    "P001_RESEARCH_DELTA": [
+      {
+        "version": "B005.1-R001.1-P001.1",
+        "result": "librosa beat_track/onset/tempogram 8 video, 120 BPM control; chưa xác nhận source beat/downbeat/motion sync; EDL 24/30s control đạt.",
+        "evidence": [
+          "production_evidence/vision_results.json",
+          "production_evidence/audio_results.json",
+          "production_evidence/edl_results.json"
+        ],
+        "status_unchanged": "PARTIALLY_RESOLVED"
+      }
+    ],
+    "BATCH_UPDATES": [
+      {
+        "version": "B006.1-R001.1-P001.1",
+        "results": "9 audio STFT/onset/ACF; 4 đỉnh >=0.5, tempo không khóa.",
+        "status": "PARTIALLY_RESOLVED"
+      },
+      {
+        "batch": "B007",
+        "results": "17 audio đo autocorr; 4 cửa sổ V107/V112 cùng offset, chưa beat map.",
+        "evidence": [
+          "batch007_evidence/scan.json",
+          "batch007_evidence/focus.json",
+          "batch007_evidence/pair_screen.json"
+        ]
+      },
+      {
+        "version": "B008.1-R001.1-P001.1",
+        "results": "10 audio đo STFT/flux; 8 ứng viên AC ≥0.5; chưa khóa beat.",
+        "evidence": "batch008_evidence/scan.json",
+        "status_unchanged": true
+      }
+    ]
+  },
+  {
+    "RESEARCH_ID": "R-ADR-011",
+    "DISCOVERY_ID": "D-ADR-011",
+    "PROBLEM": "MOTION_MEASUREMENT",
+    "PRIORITY": "P0",
+    "RELATED_VIDEO_IDS": [
+      "V047",
+      "V081",
+      "V080",
+      "V036",
+      "V045",
+      "V027",
+      "V031",
+      "V033",
+      "V095",
+      "V096",
+      "V097",
+      "V098",
+      "V099",
+      "V100",
+      "V101",
+      "V102",
+      "V103",
+      "V104",
+      "V105",
+      "V106",
+      "V107",
+      "V108",
+      "V109",
+      "V110",
+      "V111",
+      "V112",
+      "V113",
+      "V114",
+      "V115",
+      "V116",
+      "V117",
+      "V118",
+      "V119",
+      "V120",
+      "V121",
+      "V122",
+      "V123",
+      "V124",
+      "V125",
+      "V126",
+      "V127",
+      "V128",
+      "V129",
+      "V130"
+    ],
+    "REQUIRED_DATA": "Video nguồn, PTS, reference SKU/rig/analytics nếu liên quan",
+    "REQUIRED_TOOLS": "OpenCV/FFmpeg/SciPy; bổ sung Không pose estimator/segmentation được xác minh, affine không loại parallax/zoom mọi trường hợp.",
+    "RESEARCH_METHOD": "roi_flow.json roi_summary.json replay_metrics.json",
+    "ACCEPTANCE_CRITERIA": "Đối chiếu track với manual landmarks, báo sai số, loại camera/cut, lưu PTS và coverage.",
+    "CURRENT_STATUS": "PARTIALLY_RESOLVED",
+    "EVIDENCE": [
+      "research_evidence/roi_flow.json",
+      "research_evidence/roi_summary.json",
+      "research_evidence/replay_metrics.json",
+      "batch006_evidence/scan.json",
+      "batch007_evidence/scan.json",
+      "batch008_evidence/focus.json"
+    ],
+    "RESULTS": "ROI flow dùng affine proxy nền; V081 có 28/34 khoảng dùng proxy, V047 50/50, V080 96/96; phải giữ aspect và tách đoạn cut.",
+    "KNOWLEDGE_UPDATE": null,
+    "PRODUCTION_MODULE": "PM-R001-011",
+    "VALIDATION_STATUS": {
+      "research": "RESEARCHED",
+      "measurement": "MEASURED_PROXY",
+      "production": "NOT_RUN",
+      "effectiveness": "NOT_RUN"
+    },
+    "BLOCKER": "Không pose estimator/segmentation được xác minh, affine không loại parallax/zoom mọi trường hợp.",
+    "NEXT_ACTION": "Đối chiếu track với manual landmarks, báo sai số, loại camera/cut, lưu PTS và coverage.",
+    "P001_RESEARCH_DELTA": [
+      {
+        "version": "B005.1-R001.1-P001.1",
+        "result": "LK/affine synthetic 200 inliers, MIL tracking 16 frames; GrabCut V019 lỗi mask; không xác nhận pose/ID.",
+        "evidence": [
+          "production_evidence/vision_results.json",
+          "production_evidence/audio_results.json",
+          "production_evidence/edl_results.json"
+        ],
+        "status_unchanged": "PARTIALLY_RESOLVED"
+      }
+    ],
+    "BATCH_UPDATES": [
+      {
+        "version": "B006.1-R001.1-P001.1",
+        "results": "893 mẫu motion ~4Hz; median translation proxy; không pose.",
+        "status": "PARTIALLY_RESOLVED"
+      },
+      {
+        "batch": "B007",
+        "results": "1256 mẫu flow, 9388 frame giải mã; MAD và median residual proxy.",
+        "evidence": [
+          "batch007_evidence/scan.json",
+          "batch007_evidence/focus.json",
+          "batch007_evidence/pair_screen.json"
+        ]
+      },
+      {
+        "version": "B008.1-R001.1-P001.1",
+        "results": "487 mẫu flow; 51 frame focus bổ sung, camera chưa tách.",
+        "evidence": "batch008_evidence/focus.json",
+        "status_unchanged": true
+      }
+    ]
+  },
+  {
+    "RESEARCH_ID": "R-ADR-012",
+    "DISCOVERY_ID": "D-ADR-012",
+    "PROBLEM": "PRODUCT_ONLY_FASHION",
+    "PRIORITY": "P1",
+    "RELATED_VIDEO_IDS": [
+      "V019",
+      "V025",
+      "V031",
+      "V032",
+      "V070",
+      "V083",
+      "V099"
+    ],
+    "REQUIRED_DATA": "Video nguồn, PTS, reference SKU/rig/analytics nếu liên quan",
+    "REQUIRED_TOOLS": "OpenCV/FFmpeg/SciPy; bổ sung Chưa đo lực/độ rủ vật lý, chưa nghe Foley; mannequin chưa nghiên cứu sâu.",
+    "RESEARCH_METHOD": "V019_replay.jpg V025_replay.jpg V031_replay.jpg V032_replay.jpg",
+    "ACCEPTANCE_CRITERIA": "Khóa SKU, contact rõ, phân biệt treo/flat-lay/mannequin, âm thanh đúng nguồn.",
+    "CURRENT_STATUS": "PARTIALLY_RESOLVED",
+    "EVIDENCE": [
+      "research_evidence/V019_replay.jpg",
+      "research_evidence/V025_replay.jpg",
+      "research_evidence/V031_replay.jpg",
+      "research_evidence/V032_replay.jpg",
+      "batch006_evidence/V099_focus.jpg",
+      "evidence/V099.jpg"
+    ],
+    "RESULTS": "V019 0–2s áo treo, 3–6s nâng/đỡ vải, 7–9s thả, 14–17s tay chỉ/cầm vùng cúc, 19–20s nâng vùng tay áo.",
+    "KNOWLEDGE_UPDATE": "K-R001-012",
+    "PRODUCTION_MODULE": "PM-R001-012",
+    "VALIDATION_STATUS": {
+      "research": "RESEARCHED",
+      "measurement": "OBSERVED_SAMPLES",
+      "production": "NOT_RUN",
+      "effectiveness": "NOT_RUN"
+    },
+    "BLOCKER": "Chưa đo lực/độ rủ vật lý, chưa nghe Foley; mannequin chưa nghiên cứu sâu.",
+    "NEXT_ACTION": "Khóa SKU, contact rõ, phân biệt treo/flat-lay/mannequin, âm thanh đúng nguồn.",
+    "P001_RESEARCH_DELTA": [
+      {
+        "version": "B005.1-R001.1-P001.1",
+        "result": "GrabCut V019 thử tách foreground không đạt product mask.",
+        "evidence": [
+          "production_evidence/vision_results.json",
+          "production_evidence/audio_results.json",
+          "production_evidence/edl_results.json"
+        ],
+        "status_unchanged": "PARTIALLY_RESOLVED"
+      }
+    ],
+    "BATCH_UPDATES": [
+      {
+        "version": "B006.1-R001.1-P001.1",
+        "results": "Mặc → cầm/móc → mặc; cắt ứng viên 6.8s.",
+        "status": "PARTIALLY_RESOLVED"
+      }
+    ]
+  },
+  {
+    "RESEARCH_ID": "R-ADR-013",
+    "DISCOVERY_ID": "D-ADR-013",
+    "PROBLEM": "UNIVERSAL_CURIOSITY",
+    "PRIORITY": "P1",
+    "RELATED_VIDEO_IDS": [
+      "V029",
+      "V086",
+      "V080",
+      "V114",
+      "V115",
+      "V126"
+    ],
+    "REQUIRED_DATA": "Video nguồn, PTS, reference SKU/rig/analytics nếu liên quan",
+    "REQUIRED_TOOLS": "OpenCV/FFmpeg/SciPy; bổ sung Không eye tracking/retention; không quan sát trực tiếp cả 446 frame.",
+    "RESEARCH_METHOD": "V029_replay.jpg V086_focus_18.jpg",
+    "ACCEPTANCE_CRITERIA": "Phân loại vị trí cue và tiến trình; kiểm product visibility, payoff nếu câu hỏi cần giải đáp.",
+    "CURRENT_STATUS": "PARTIALLY_RESOLVED",
+    "EVIDENCE": [
+      "research_evidence/V029_replay.jpg",
+      "research_evidence/V086_focus_18.jpg",
+      "batch007_evidence/scan.json",
+      "batch008_evidence/V126_focus.jpg"
+    ],
+    "RESULTS": "V029 446 frame giải mã; 15 mẫu 0–14s: hộp che đầu từ frame đầu và còn ở mẫu cuối, tay đổi pose, nền ổn định; không có reveal mặt ở mẫu đã xem.",
+    "KNOWLEDGE_UPDATE": "K-R001-013",
+    "PRODUCTION_MODULE": "PM-R001-013",
+    "VALIDATION_STATUS": {
+      "research": "RESEARCHED",
+      "measurement": "OBSERVED_SAMPLES",
+      "production": "NOT_RUN",
+      "effectiveness": "NOT_RUN"
+    },
+    "BLOCKER": "Không eye tracking/retention; không quan sát trực tiếp cả 446 frame.",
+    "NEXT_ACTION": "Phân loại vị trí cue và tiến trình; kiểm product visibility, payoff nếu câu hỏi cần giải đáp.",
+    "BATCH_UPDATES": [
+      {
+        "batch": "B007",
+        "results": "Đạo cụ đầu, cử chỉ gần máy; không đo retention.",
+        "evidence": [
+          "batch007_evidence/scan.json",
+          "batch007_evidence/focus.json",
+          "batch007_evidence/pair_screen.json"
+        ]
+      },
+      {
+        "version": "B008.1-R001.1-P001.1",
+        "results": "Tay tiến gần máy là điểm nhấn thị giác; hiệu suất chưa biết.",
+        "evidence": "batch008_evidence/V126_focus.jpg",
+        "status_unchanged": true
+      }
+    ]
+  },
+  {
+    "RESEARCH_ID": "R-ADR-014",
+    "DISCOVERY_ID": "D-ADR-014",
+    "PROBLEM": "LIVING_WORLD_VALIDATION",
+    "PRIORITY": "P1",
+    "RELATED_VIDEO_IDS": [
+      "V086",
+      "V029",
+      "V005",
+      "V006",
+      "V010",
+      "V101",
+      "V103",
+      "V104",
+      "V105",
+      "V106",
+      "V107",
+      "V108",
+      "V109",
+      "V110",
+      "V111",
+      "V112",
+      "V113",
+      "V114",
+      "V115",
+      "V116",
+      "V117",
+      "V118",
+      "V119",
+      "V120",
+      "V121",
+      "V122",
+      "V123",
+      "V124",
+      "V125",
+      "V126",
+      "V127",
+      "V128",
+      "V129",
+      "V130"
+    ],
+    "REQUIRED_DATA": "Video nguồn, PTS, reference SKU/rig/analytics nếu liên quan",
+    "REQUIRED_TOOLS": "OpenCV/FFmpeg/SciPy; bổ sung BLOCKED_DATA: thiếu analytics và quyền/chương trình phân phối test.",
+    "RESEARCH_METHOD": "V086_focus_18.jpg V029_replay.jpg",
+    "ACCEPTANCE_CRITERIA": "A/B cùng SKU, nhạc, duration, camera, offer, CTA; khác một event nền; định trước metric và phân tích confounding.",
+    "CURRENT_STATUS": "BLOCKED_DATA",
+    "EVIDENCE": [
+      "research_evidence/V086_focus_18.jpg",
+      "research_evidence/V029_replay.jpg",
+      "evidence/V101.jpg",
+      "evidence/V103.jpg",
+      "batch007_evidence/scan.json",
+      "batch008_evidence/scan.json"
+    ],
+    "RESULTS": "Quan sát được hoạt động nền và đạo cụ chính nhưng không có retention, CTR, order hoặc thử nghiệm.",
+    "KNOWLEDGE_UPDATE": null,
+    "PRODUCTION_MODULE": "PM-R001-014",
+    "VALIDATION_STATUS": {
+      "research": "RESEARCHED",
+      "measurement": "OBSERVED_SAMPLES",
+      "production": "NOT_RUN",
+      "effectiveness": "NOT_RUN"
+    },
+    "BLOCKER": "BLOCKED_DATA: thiếu analytics và quyền/chương trình phân phối test.",
+    "NEXT_ACTION": "A/B cùng SKU, nhạc, duration, camera, offer, CTA; khác một event nền; định trước metric và phân tích confounding.",
+    "BATCH_UPDATES": [
+      {
+        "version": "B006.1-R001.1-P001.1",
+        "results": "Bổ sung bối cảnh người qua lại; chưa dữ liệu hiệu suất.",
+        "status": "BLOCKED_DATA"
+      },
+      {
+        "batch": "B007",
+        "results": "Nền cửa tương tự; không có retention/CTR; giữ BLOCKED_DATA.",
+        "evidence": [
+          "batch007_evidence/scan.json",
+          "batch007_evidence/focus.json",
+          "batch007_evidence/pair_screen.json"
+        ]
+      },
+      {
+        "version": "B008.1-R001.1-P001.1",
+        "results": "Không thấy sự kiện nền độc lập rõ ở mẫu; vẫn thiếu analytics.",
+        "evidence": "batch008_evidence/scan.json",
+        "status_unchanged": true
+      }
+    ]
+  }
+]

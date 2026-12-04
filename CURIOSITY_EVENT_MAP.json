@@ -1,0 +1,11 @@
+{
+  "video_id": "V029",
+  "mechanism": "UNUSUAL_OBJECT_MAIN_SUBJECT",
+  "sample_range": [
+    0,
+    14
+  ],
+  "observed": "head box stays in sampled frames; outfit visible; no face reveal in samples",
+  "effectiveness": "UNVERIFIED",
+  "evidence": "research_evidence/V029_replay.jpg"
+}

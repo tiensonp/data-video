@@ -1,0 +1,47 @@
+{
+  "video_id": "V086",
+  "timebase": "source PTS",
+  "events": [
+    {
+      "id": "WE-R001-1",
+      "t": [
+        18,
+        23
+      ],
+      "entity": "main_subject",
+      "observation": "holds clear umbrella, poses/walks"
+    },
+    {
+      "id": "WE-R001-2",
+      "t": [
+        19.5,
+        19.5
+      ],
+      "entity": "background_person_proxy_A",
+      "observation": "passes left region"
+    },
+    {
+      "id": "WE-R001-3",
+      "t": [
+        21,
+        22
+      ],
+      "entity": "background_umbrella_actor_proxy_B",
+      "observation": "appears behind/left near pole; occlusion possible"
+    }
+  ],
+  "links": [
+    {
+      "from": "WE-R001-2",
+      "to": "WE-R001-1",
+      "relation": "CO_OCCURS_NOT_CAUSAL"
+    },
+    {
+      "from": "WE-R001-3",
+      "to": "WE-R001-1",
+      "relation": "CO_OCCURS_NOT_CAUSAL"
+    }
+  ],
+  "evidence": "research_evidence/V086_focus_18.jpg",
+  "limits": "sampled; no verified ID trajectory, audio or gaze"
+}

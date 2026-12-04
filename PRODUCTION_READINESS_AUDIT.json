@@ -1,0 +1,910 @@
+{
+  "version": "B008.1-R001.1-P001.1",
+  "counts": {
+    "PROMPT_READY": 26,
+    "NEEDS_REFERENCE": 22,
+    "NEEDS_RENDER_TEST": 5,
+    "NEEDS_TOOL": 1,
+    "RESEARCH_ONLY": 3
+  },
+  "modules": [
+    {
+      "module_id": "PM-B001-001",
+      "knowledge_ids": [
+        "K-B001-001"
+      ],
+      "readiness": "PROMPT_READY",
+      "reason": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Từ vị trí gần/xa, thiết kế thay đổi khoảng cách có kiểm soát để chuyển từ biểu cảm sang form áo hoặc ngược lại.",
+      "requirements": "Giữ camera/bối cảnh ổn định; không suy camera cố định tuyệt đối.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B001-002",
+      "knowledge_ids": [
+        "K-B001-002"
+      ],
+      "readiness": "PROMPT_READY",
+      "reason": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Chính diện → nghiêng nhẹ → chính diện; giữ hướng nhìn phù hợp, giới hạn góc theo ảnh SKU.",
+      "requirements": "Chỉ dùng mặt bên có tham chiếu; không tự thiết kế lưng.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [
+        "T02"
+      ],
+      "next_action": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B001-003",
+      "knowledge_ids": [
+        "K-B001-003"
+      ],
+      "readiness": "PROMPT_READY",
+      "reason": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Tay mở hoặc đưa gần vai/mặt, rồi hạ; để khoảng nghỉ giữa cử chỉ.",
+      "requirements": "Động tác tay đơn giản; nhạc thật trước khi khóa cue.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [
+        "T01"
+      ],
+      "next_action": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B001-004",
+      "knowledge_ids": [
+        "K-B001-004"
+      ],
+      "readiness": "PROMPT_READY",
+      "reason": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Mở tay vừa phải cho thấy đường vai, chiều rộng tay và thân áo.",
+      "requirements": "Không suy khả năng co giãn; giữ vai, tay áo đúng SKU.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B001-005",
+      "knowledge_ids": [
+        "K-B001-005"
+      ],
+      "readiness": "PROMPT_READY",
+      "reason": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Sau khung form, đưa chi tiết đã xác minh gần máy để thấy vân dệt/bo tay.",
+      "requirements": "Ảnh cận thật, giữ màu và đường may; không claim vật liệu.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B001-006",
+      "knowledge_ids": [
+        "K-B001-006"
+      ],
+      "readiness": "PROMPT_READY",
+      "reason": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Xen góc toàn thân và cận cảnh theo mục tiêu trình diễn, quay lại khung rõ sản phẩm.",
+      "requirements": "EDL thực tế, giữ mẫu và trang phục; cắt theo hành động/nhạc đã kiểm.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [
+        "T20"
+      ],
+      "next_action": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B001-007",
+      "knowledge_ids": [
+        "K-B001-007"
+      ],
+      "readiness": "NEEDS_REFERENCE",
+      "reason": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Mở gói → chi tiết áo → mặc thử → form trong gương.",
+      "requirements": "Chỉ thực hiện từ ảnh/video có quyền; giữ chữ/logo đúng nguồn.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B001-008",
+      "knowledge_ids": [
+        "K-B001-008"
+      ],
+      "readiness": "NEEDS_REFERENCE",
+      "reason": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Cầm từng biến thể áo để người xem thấy màu/hình in, người mẫu mặc một mẫu đã xác minh.",
+      "requirements": "Ảnh từng SKU/biến thể; không gán đặc tính từ mẫu khác.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B001-009",
+      "knowledge_ids": [
+        "K-B001-009"
+      ],
+      "readiness": "PROMPT_READY",
+      "reason": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Dùng kiến trúc, cây, bàn ghế, đồ trang trí làm chiều sâu; đặt chủ thể và áo là trọng tâm.",
+      "requirements": "Không ép tuyến tò mò; kiểm rìa, người nền và bóng.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [
+        "T08"
+      ],
+      "next_action": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B001-010",
+      "knowledge_ids": [
+        "K-B001-010"
+      ],
+      "readiness": "PROMPT_READY",
+      "reason": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Ưu tiên mặt, vai, cử chỉ tay trong bố cục ngồi; không cần vũ đạo chân.",
+      "requirements": "Không áp vào người đang lái xe; giữ dây an toàn và bối cảnh.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B001-011",
+      "knowledge_ids": [
+        "K-B001-011"
+      ],
+      "readiness": "PROMPT_READY",
+      "reason": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Xen pose nâng chân, đứng thẳng, tay gần vai và cận cổ; không tái tạo chính xác routine.",
+      "requirements": "Tham chiếu toàn thân; kiểm thăng bằng và chân trụ trước render.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [
+        "T03"
+      ],
+      "next_action": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B001-012",
+      "knowledge_ids": [
+        "K-B001-012"
+      ],
+      "readiness": "PROMPT_READY",
+      "reason": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Học trình tự mở bao bì và cho thấy mặt sản phẩm; có thể thử áp dụng đa ngành.",
+      "requirements": "Giữ cơ chế và claim theo SKU, không sao chép vật lý ngành khác.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [
+        "T14"
+      ],
+      "next_action": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B002-001",
+      "knowledge_ids": [
+        "K-B002-001"
+      ],
+      "readiness": "PROMPT_READY",
+      "reason": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Giữ móc và vai áo ổn định; nâng vạt bằng tay còn lại, thả có kiểm soát, trở về form treo.",
+      "requirements": "Ảnh/nguồn sản phẩm đủ và công cụ phù hợp; quyền chưa xác minh.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B002-002",
+      "knowledge_ids": [
+        "K-B002-002"
+      ],
+      "readiness": "NEEDS_REFERENCE",
+      "reason": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Từ chính diện, xoay móc chậm, giữ áo không chạm vật khác, trở về mặt trước.",
+      "requirements": "Ảnh/nguồn sản phẩm đủ và công cụ phù hợp; quyền chưa xác minh.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B002-003",
+      "knowledge_ids": [
+        "K-B002-003"
+      ],
+      "readiness": "PROMPT_READY",
+      "reason": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Dùng camera hướng xuống, bố trí áo ngay ngắn, chuyển cận từng điểm, giữ màu và số cúc.",
+      "requirements": "Ảnh/nguồn sản phẩm đủ và công cụ phù hợp; quyền chưa xác minh.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B002-004",
+      "knowledge_ids": [
+        "K-B002-004"
+      ],
+      "readiness": "NEEDS_REFERENCE",
+      "reason": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Thiết kế mặc áo → thao tác khóa đúng cấu tạo → điều chỉnh mũ → toàn thân.",
+      "requirements": "Ảnh/nguồn sản phẩm đủ và công cụ phù hợp; quyền chưa xác minh.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B002-005",
+      "knowledge_ids": [
+        "K-B002-005"
+      ],
+      "readiness": "NEEDS_REFERENCE",
+      "reason": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Nếu phù hợp concept, dùng đạo cụ độc lập an toàn, giữ phần áo/quần nhìn thấy, không lấn sản phẩm.",
+      "requirements": "Ảnh/nguồn sản phẩm đủ và công cụ phù hợp; quyền chưa xác minh.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B002-006",
+      "knowledge_ids": [
+        "K-B002-006"
+      ],
+      "readiness": "PROMPT_READY",
+      "reason": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Khóa form, ánh sáng và điểm nét áo; giữ người nền đơn giản, không che sản phẩm.",
+      "requirements": "Ảnh/nguồn sản phẩm đủ và công cụ phù hợp; quyền chưa xác minh.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B002-007",
+      "knowledge_ids": [
+        "K-B002-007"
+      ],
+      "readiness": "NEEDS_REFERENCE",
+      "reason": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Dùng gương nếu phù hợp; giữ điện thoại và phản chiếu đúng, thay pose nhẹ.",
+      "requirements": "Ảnh/nguồn sản phẩm đủ và công cụ phù hợp; quyền chưa xác minh.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B002-008",
+      "knowledge_ids": [
+        "K-B002-008"
+      ],
+      "readiness": "NEEDS_REFERENCE",
+      "reason": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Chọn lớp phối có nguồn xác thực, giữ cổ/tay và phần phân lớp rõ.",
+      "requirements": "Ảnh/nguồn sản phẩm đủ và công cụ phù hợp; quyền chưa xác minh.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B003-001",
+      "knowledge_ids": [
+        "K-B003-001"
+      ],
+      "readiness": "PROMPT_READY",
+      "reason": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Thiết kế tay tạo hình ngắn, trả vùng cổ và ngực áo về trạng thái không che. Không gán nhịp khi chưa đo.",
+      "requirements": "Đúng SKU, tham chiếu có quyền; các cue chỉ là điểm mẫu.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B003-002",
+      "knowledge_ids": [
+        "K-B003-002"
+      ],
+      "readiness": "NEEDS_REFERENCE",
+      "reason": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Dùng khăn có tham chiếu; nâng tay vừa phải rồi hạ, cho khăn rủ lại theo trọng lực; kiểm tra không xuyên tà.",
+      "requirements": "Đúng SKU, tham chiếu có quyền; các cue chỉ là điểm mẫu.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B003-003",
+      "knowledge_ids": [
+        "K-B003-003"
+      ],
+      "readiness": "PROMPT_READY",
+      "reason": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Khóa vị trí nguồn sáng, giữ màu sản phẩm, đổi góc thân có kiểm soát để kiểm tra highlight qua từng mẫu.",
+      "requirements": "Đúng SKU, tham chiếu có quyền; các cue chỉ là điểm mẫu.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [
+        "T09"
+      ],
+      "next_action": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B003-004",
+      "knowledge_ids": [
+        "K-B003-004"
+      ],
+      "readiness": "NEEDS_REFERENCE",
+      "reason": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Dùng hai ảnh/clip SKU đúng màu, cùng tỷ lệ khung; xen cận chi tiết đã xác minh.",
+      "requirements": "Đúng SKU, tham chiếu có quyền; các cue chỉ là điểm mẫu.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B003-005",
+      "knowledge_ids": [
+        "K-B003-005"
+      ],
+      "readiness": "NEEDS_REFERENCE",
+      "reason": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Khóa số lượng, tay cầm, vị trí đạo cụ theo trạng thái; đặt lệch vùng cần thấy họa tiết.",
+      "requirements": "Đúng SKU, tham chiếu có quyền; các cue chỉ là điểm mẫu.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B003-006",
+      "knowledge_ids": [
+        "K-B003-006"
+      ],
+      "readiness": "PROMPT_READY",
+      "reason": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Giữ đường cổ, eo và nếp rủ; xen tay cao, ngang, hạ, dùng chuyển trọng tâm nhẹ nếu tham chiếu cho phép.",
+      "requirements": "Đúng SKU, tham chiếu có quyền; các cue chỉ là điểm mẫu.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B003-007",
+      "knowledge_ids": [
+        "K-B003-007"
+      ],
+      "readiness": "NEEDS_REFERENCE",
+      "reason": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Giữ pattern mắt dệt và lớp trong theo ảnh thật; xen tổng thể và cận; kiểm tra chữ/chi tiết phản chiếu.",
+      "requirements": "Đúng SKU, tham chiếu có quyền; các cue chỉ là điểm mẫu.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B003-008",
+      "knowledge_ids": [
+        "K-B003-008"
+      ],
+      "readiness": "NEEDS_REFERENCE",
+      "reason": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Tạo riêng ảnh/video mặc thử có quyền và đúng SKU, chèn ngoài vùng cổ và thân áo quan trọng.",
+      "requirements": "Đúng SKU, tham chiếu có quyền; các cue chỉ là điểm mẫu.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B003-009",
+      "knowledge_ids": [
+        "K-B003-009"
+      ],
+      "readiness": "PROMPT_READY",
+      "reason": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Giữ toàn bộ các thành phần outfit trong khung; chủ động crop mặt nếu yêu cầu, tránh cắt mất giày.",
+      "requirements": "Đúng SKU, tham chiếu có quyền; các cue chỉ là điểm mẫu.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B003-010",
+      "knowledge_ids": [
+        "K-B003-010"
+      ],
+      "readiness": "PROMPT_READY",
+      "reason": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Giữ nền làm lớp ngữ cảnh, hạn chế chi tiết chuyển động cạnh tranh, không tự gán dịp lễ cụ thể khi thiếu bằng chứng.",
+      "requirements": "Đúng SKU, tham chiếu có quyền; các cue chỉ là điểm mẫu.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B004-001",
+      "knowledge_ids": [
+        "K-B004-001"
+      ],
+      "readiness": "NEEDS_REFERENCE",
+      "reason": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Tạo bố cục đủ hai người, chừa khoảng trống cho tà áo, hướng nhìn tương tác tự nhiên; chuyển sang cận khi đã thấy cả hai bộ.",
+      "requirements": "Đúng hai SKU và phụ kiện, tham chiếu có quyền, cử chỉ và bối cảnh phù hợp độ tuổi.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B004-002",
+      "knowledge_ids": [
+        "K-B004-002"
+      ],
+      "readiness": "PROMPT_READY",
+      "reason": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Nâng/hạ tay biên độ nhỏ, để tay áo rủ theo trọng lực và có thời gian ổn định.",
+      "requirements": "Cần ảnh tham chiếu các lớp tay áo; chuyển động phù hợp độ tuổi.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B004-003",
+      "knowledge_ids": [
+        "K-B004-003"
+      ],
+      "readiness": "PROMPT_READY",
+      "reason": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Tách shot thật và lớp transition; giữ nhịp, không dùng hòa hình tại cảnh cần kiểm tra chi tiết.",
+      "requirements": "Các ảnh/clip thành phần có quyền; kiểm tra chữ, tay và form sau transition.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B004-004",
+      "knowledge_ids": [
+        "K-B004-004"
+      ],
+      "readiness": "NEEDS_REFERENCE",
+      "reason": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Toàn bộ set trước, cận cấu tạo đã xác minh, trở lại toàn bộ set; chỉ đưa biến thể đúng nguồn.",
+      "requirements": "Có ảnh chính xác từng thành phần; không suy phụ kiện đi kèm nếu chưa xác nhận.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B004-005",
+      "knowledge_ids": [
+        "K-B004-005"
+      ],
+      "readiness": "PROMPT_READY",
+      "reason": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Từ tư thế ổn định mở tay hướng trước, giữ khoảng cách vừa phải rồi thu về; mặt và áo vẫn rõ.",
+      "requirements": "Khung trung cảnh, bàn tay không che điểm thiết kế chính; beat thực trước khi khóa nhịp.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B005-001",
+      "knowledge_ids": [
+        "K-B005-001"
+      ],
+      "readiness": "NEEDS_REFERENCE",
+      "reason": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Chọn đường đi rõ, giới hạn số người nền, giữ ô và váy liên tục; không che form.",
+      "requirements": "Tham chiếu đúng sản phẩm, bối cảnh, quyền và công cụ.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B005-002",
+      "knowledge_ids": [
+        "K-B005-002"
+      ],
+      "readiness": "PROMPT_READY",
+      "reason": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Giữ đường dọc nền ổn định, ánh sáng và phản chiếu nhất quán khi đổi góc.",
+      "requirements": "Tham chiếu đúng sản phẩm, bối cảnh, quyền và công cụ.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Có thể biên dịch thành prompt mẫu từ instruction/preconditions; vẫn cần reference và tool thực tế. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B005-003",
+      "knowledge_ids": [
+        "K-B005-003"
+      ],
+      "readiness": "NEEDS_REFERENCE",
+      "reason": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Khóa form và chi tiết đã xác minh cho từng SKU; dựng từng biến thể, giữ bố cục tương đương khi phù hợp.",
+      "requirements": "Tham chiếu đúng sản phẩm, bối cảnh, quyền và công cụ.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-R001-001",
+      "knowledge_ids": [
+        "K-R001-001"
+      ],
+      "readiness": "NEEDS_REFERENCE",
+      "reason": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Hai timeline riêng; đi cạnh nhau, tương tác tay và ánh mắt theo cue, giữ khoảng cách; kiểm điểm nối.",
+      "requirements": "Dữ liệu tham chiếu đúng quyền và đúng mục tiêu; Track ID qua che khuất, contact, bước và hướng nhìn; so sánh cue audio xác minh.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [
+        "T12"
+      ],
+      "next_action": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-R001-002",
+      "knowledge_ids": [
+        "K-R001-002"
+      ],
+      "readiness": "NEEDS_RENDER_TEST",
+      "reason": "Module có cấu trúc thiết kế đầy đủ, chưa kiểm thử render.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Tách hành động nâng tay/xoay thân với phản ứng vải; giữ điểm gắn và độ trễ tự nhiên theo reference; cho vải ổn định trước seam.",
+      "requirements": "Dữ liệu tham chiếu đúng quyền và đúng mục tiêu; Mask từng lớp, định nghĩa onset/settle, đo lag có uncertainty; không suy lực từ pixel.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [
+        "T07"
+      ],
+      "next_action": "Module có cấu trúc thiết kế đầy đủ, chưa kiểm thử render. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-R001-003",
+      "knowledge_ids": [
+        "K-R001-003"
+      ],
+      "readiness": "NEEDS_RENDER_TEST",
+      "reason": "Module có cấu trúc thiết kế đầy đủ, chưa kiểm thử render.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Chọn hard cut hoặc dissolve có chủ đích, ghi vùng overlap, không đo motion trong transition.",
+      "requirements": "Dữ liệu tham chiếu đúng quyền và đúng mục tiêu; Kiểm frame kề, ROI/insert, blend model vs blur, PTS; phân loại theo hình thức; xác minh nguyên nhân bằng timeline dựng nếu có.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [
+        "T15"
+      ],
+      "next_action": "Module có cấu trúc thiết kế đầy đủ, chưa kiểm thử render. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-R001-004",
+      "knowledge_ids": [],
+      "readiness": "NEEDS_TOOL",
+      "reason": "Cần rig/pose-control được xác minh; thử nghiệm IK 2D không đủ.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Tách mục tiêu động tác khỏi góc khớp; dùng tỷ lệ đích, giới hạn tầm với, đổi sải và biên độ khi cần.",
+      "requirements": "Dữ liệu tham chiếu đúng quyền và đúng mục tiêu; Bảo toàn contact/goal khả thi, giới hạn joint thật, ground/COM, kiểm render.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Cần rig/pose-control được xác minh; thử nghiệm IK 2D không đủ. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-R001-005",
+      "knowledge_ids": [],
+      "readiness": "RESEARCH_ONLY",
+      "reason": "Phương pháp nghiên cứu/đối chứng, không phải chỉ dẫn sinh video độc lập.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Không tính các cặp nghi vấn như nguồn độc lập; lưu quan hệ theo đoạn và ưu tiên mẫu khác.",
+      "requirements": "Dữ liệu tham chiếu đúng quyền và đúng mục tiêu; Xác minh đoạn động tương ứng, control cùng nền, audio nếu khả dụng, nguồn/phiên quay; không nâng independence khi chỉ hash khác.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Phương pháp nghiên cứu/đối chứng, không phải chỉ dẫn sinh video độc lập. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-R001-006",
+      "knowledge_ids": [
+        "K-R001-006"
+      ],
+      "readiness": "NEEDS_REFERENCE",
+      "reason": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Giữ mặt gương/sàn ổn định; phản chiếu phụ thuộc pose, bề mặt và camera; kiểm bằng render thực.",
+      "requirements": "Dữ liệu tham chiếu đúng quyền và đúng mục tiêu; Xác minh plane/geometry, phản chiếu đúng pose/SKU/occlusion và ánh sáng ở từng shot.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [
+        "T10"
+      ],
+      "next_action": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-R001-007",
+      "knowledge_ids": [
+        "K-R001-007"
+      ],
+      "readiness": "NEEDS_RENDER_TEST",
+      "reason": "Module có cấu trúc thiết kế đầy đủ, chưa kiểm thử render.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Bước tiến luân phiên, giữ sải phù hợp trang phục, tay cầm túi ổn định, để tà váy theo sau; giữ bàn chân trong khung khi cần QA.",
+      "requirements": "Dữ liệu tham chiếu đúng quyền và đúng mục tiêu; Label contact và occlusion, theo dõi bàn chân trên mặt sàn đã bù camera; xác minh từng pha.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [
+        "T04",
+        "T06"
+      ],
+      "next_action": "Module có cấu trúc thiết kế đầy đủ, chưa kiểm thử render. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-R001-008",
+      "knowledge_ids": [
+        "K-R001-008"
+      ],
+      "readiness": "NEEDS_REFERENCE",
+      "reason": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Khóa mỗi variant với reference riêng, chuyển màu có chủ đích bằng cut, giữ đặc điểm riêng.",
+      "requirements": "Dữ liệu tham chiếu đúng quyền và đúng mục tiêu; Xác nhận mỗi biến thể từ ảnh SKU, boundary đúng EDL; không drift nội shot.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [
+        "T18"
+      ],
+      "next_action": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-R001-009",
+      "knowledge_ids": [
+        "K-R001-009"
+      ],
+      "readiness": "NEEDS_REFERENCE",
+      "reason": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Một tuyến nền độc lập, đường đi sau chủ thể; giữ khu vực sản phẩm không bị che; không reset nhân vật.",
+      "requirements": "Dữ liệu tham chiếu đúng quyền và đúng mục tiêu; Entity tracking có occlusion/entry/exit, state ledger, audio cue đã xác minh.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [
+        "T11"
+      ],
+      "next_action": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-R001-010",
+      "knowledge_ids": [],
+      "readiness": "NEEDS_REFERENCE",
+      "reason": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Khóa một master audio hợp lệ, chỉ đặt cue đã xác minh vào timeline, giữ phase qua clip, retime có kiểm.",
+      "requirements": "Dữ liệu tham chiếu đúng quyền và đúng mục tiêu; Xác nhận beat/downbeat/phrase và cue động tác bằng audio nghe + timestamp; đo delta có uncertainty.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [
+        "T05",
+        "T16"
+      ],
+      "next_action": "Cần reference chuyên biệt đúng quyền/chi tiết; chưa có asset sản xuất được khóa. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-R001-011",
+      "knowledge_ids": [],
+      "readiness": "RESEARCH_ONLY",
+      "reason": "Phương pháp nghiên cứu/đối chứng, không phải chỉ dẫn sinh video độc lập.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Dùng ROI motion làm tín hiệu sàng lọc; kiểm reference thật và các biên bằng mắt.",
+      "requirements": "Dữ liệu tham chiếu đúng quyền và đúng mục tiêu; Đối chiếu track với manual landmarks, báo sai số, loại camera/cut, lưu PTS và coverage.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [
+        "T19"
+      ],
+      "next_action": "Phương pháp nghiên cứu/đối chứng, không phải chỉ dẫn sinh video độc lập. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-R001-012",
+      "knowledge_ids": [
+        "K-R001-012"
+      ],
+      "readiness": "NEEDS_RENDER_TEST",
+      "reason": "Module có cấu trúc thiết kế đầy đủ, chưa kiểm thử render.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Treo áo chính diện, đỡ bằng tay từ dưới, thả tự nhiên, cận cúc/bo tay rồi trở lại toàn áo.",
+      "requirements": "Dữ liệu tham chiếu đúng quyền và đúng mục tiêu; Khóa SKU, contact rõ, phân biệt treo/flat-lay/mannequin, âm thanh đúng nguồn.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [
+        "T13",
+        "T17"
+      ],
+      "next_action": "Module có cấu trúc thiết kế đầy đủ, chưa kiểm thử render. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-R001-013",
+      "knowledge_ids": [
+        "K-R001-013"
+      ],
+      "readiness": "NEEDS_RENDER_TEST",
+      "reason": "Module có cấu trúc thiết kế đầy đủ, chưa kiểm thử render.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Đạo cụ ở chủ thể có thể thay hook nền; giữ outfit rõ, không cần thêm subplot khi không phù hợp.",
+      "requirements": "Dữ liệu tham chiếu đúng quyền và đúng mục tiêu; Phân loại vị trí cue và tiến trình; kiểm product visibility, payoff nếu câu hỏi cần giải đáp.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Module có cấu trúc thiết kế đầy đủ, chưa kiểm thử render. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-R001-014",
+      "knowledge_ids": [],
+      "readiness": "RESEARCH_ONLY",
+      "reason": "Phương pháp nghiên cứu/đối chứng, không phải chỉ dẫn sinh video độc lập.",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Tạo bản A nền đơn giản, B một event nền không che sản phẩm; dùng metric mục tiêu thương mại và retention phụ.",
+      "requirements": "Dữ liệu tham chiếu đúng quyền và đúng mục tiêu; A/B cùng SKU, nhạc, duration, camera, offer, CTA; khác một event nền; định trước metric và phân tích confounding.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [],
+      "next_action": "Phương pháp nghiên cứu/đối chứng, không phải chỉ dẫn sinh video độc lập. Không nâng trạng thái nếu chưa có render."
+    },
+    {
+      "module_id": "PM-B006-001",
+      "knowledge_ids": [
+        "K-B006-001"
+      ],
+      "readiness": "PROMPT_READY",
+      "reason": "Thiết kế có điều kiện, chưa render",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Chọn hai shot pose trước/sau, hard cut có chủ đích; nếu yêu cầu xoay liên tục thì phải tạo và kiểm tra các frame trung gian.",
+      "requirements": "Reference và tool thực tế",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [
+        "T06",
+        "T19"
+      ]
+    },
+    {
+      "module_id": "PM-B006-002",
+      "knowledge_ids": [
+        "K-B006-002"
+      ],
+      "readiness": "PROMPT_READY",
+      "reason": "Thiết kế có điều kiện, chưa render",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Lập state ledger riêng cho áo, vòng cổ, kính, túi; chỉ đổi state ở cue thao tác hoặc điểm cắt đã thiết kế.",
+      "requirements": "Reference và tool thực tế",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [
+        "T02",
+        "T18",
+        "T19"
+      ]
+    },
+    {
+      "module_id": "PM-B007-001",
+      "knowledge_ids": [
+        "K-B007-001"
+      ],
+      "readiness": "PROMPT_READY",
+      "reason": "Cue template, chưa kiểm thử",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Thiết kế timeline gesture độc lập; dùng cùng cue thời gian với hai bộ reference SKU tách biệt; thích nghi biên độ theo tay áo, form và che khuất; giữ chi tiết từng SKU, kiểm cue và sản phẩm riêng.",
+      "requirements": "Hai SKU reference có quyền, renderer",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [
+        "T02",
+        "T05",
+        "T18",
+        "T21"
+      ]
+    },
+    {
+      "module_id": "PM-B008-001",
+      "knowledge_ids": [
+        "K-B008-001"
+      ],
+      "readiness": "PROMPT_READY",
+      "reason": "Thiết kế chưa render",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Maintain the supplied garment, fixed high camera viewpoint and coherent perspective. Move one hand from hip toward camera, return smoothly; keep face and collar readable.",
+      "requirements": "Ảnh reference góc phù hợp; tay/khuôn mặt nhìn rõ; không suy góc máy hoặc chiều dài chi tuyệt đối.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [
+        "T02",
+        "T03",
+        "T19"
+      ]
+    },
+    {
+      "module_id": "PM-B008-002",
+      "knowledge_ids": [
+        "K-B008-002"
+      ],
+      "readiness": "NEEDS_REFERENCE",
+      "reason": "Thiết kế chưa render",
+      "prior_status": "DESIGN_ONLY",
+      "prompt_template": "Preserve the supplied print placement, shape, colors and trim throughout the hand gesture; reveal the unchanged artwork after the hand passes.",
+      "requirements": "Ảnh sản phẩm đủ nét, chính diện và các góc liên quan; chỉ dùng hình in được phép.",
+      "render_access": "BLOCKED_TOOL",
+      "production_validation": "NOT_RUN",
+      "related_tests": [
+        "T02",
+        "T18",
+        "T19"
+      ]
+    }
+  ],
+  "note": "Readiness là phân loại ưu tiên; renderer hiện chưa khả dụng. PROMPT_READY chỉ là mẫu."
+}

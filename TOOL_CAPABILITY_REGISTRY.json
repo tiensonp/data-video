@@ -1,0 +1,227 @@
+{
+  "external": [
+    {
+      "tool_id": "FLOW",
+      "name": "Google Flow / Veo",
+      "documented_model": "Veo 3.1 Lite / Omni Flash 1.2",
+      "documented_claim": "Tài liệu nêu input text/image/frames/reference, extension phụ thuộc model/gói; Veo Extend đã dừng 2026-11-05.",
+      "source_urls": [
+        "https://support.google.com/flow/answer/16352836",
+        "https://support.google.com/flow/answer/16353334"
+      ],
+      "checked_date": "2026-11-27",
+      "documentation_status": "DOCUMENTED_NOT_RUNTIME_VERIFIED",
+      "runtime_status": "BLOCKED_TOOL",
+      "actual_version": null,
+      "render_count": 0,
+      "capability_validation": {
+        "prompt_adherence": "UNTESTED",
+        "identity": "UNTESTED",
+        "product_fidelity": "UNTESTED",
+        "motion": "UNTESTED",
+        "background": "UNTESTED",
+        "audio": "UNTESTED",
+        "beat_sync": "UNTESTED",
+        "reference": "UNTESTED",
+        "continuation": "UNTESTED",
+        "failure_rates": "UNTESTED"
+      }
+    },
+    {
+      "tool_id": "KLING",
+      "name": "Kling",
+      "documented_model": "4.0",
+      "documented_claim": "Kuaishou công bố image/video reference cho chuyển động, camera, biểu diễn; không kiểm chứng UI/API.",
+      "source_urls": [
+        "https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-officially-launches-next-generation-kling-40-raising/",
+        "https://ir.kuaishou.com/news-releases/news-release-details/kuaishou-technology-announces-third-quarter-2026-unaudited"
+      ],
+      "checked_date": "2026-11-27",
+      "documentation_status": "DOCUMENTED_NOT_RUNTIME_VERIFIED",
+      "runtime_status": "BLOCKED_TOOL",
+      "actual_version": null,
+      "render_count": 0,
+      "capability_validation": {
+        "prompt_adherence": "UNTESTED",
+        "identity": "UNTESTED",
+        "product_fidelity": "UNTESTED",
+        "motion": "UNTESTED",
+        "background": "UNTESTED",
+        "audio": "UNTESTED",
+        "beat_sync": "UNTESTED",
+        "reference": "UNTESTED",
+        "continuation": "UNTESTED",
+        "failure_rates": "UNTESTED"
+      }
+    },
+    {
+      "tool_id": "SEEDANCE",
+      "name": "Seedance",
+      "documented_model": "2.5",
+      "documented_claim": "Nhà phát triển công bố tạo audio-video 30s và reference/extension; chưa kiểm chứng tài khoản hoặc beat precision.",
+      "source_urls": [
+        "https://seed.bytedance.com/en/seedance2_5",
+        "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5"
+      ],
+      "checked_date": "2026-11-27",
+      "documentation_status": "DOCUMENTED_NOT_RUNTIME_VERIFIED",
+      "runtime_status": "BLOCKED_TOOL",
+      "actual_version": null,
+      "render_count": 0,
+      "capability_validation": {
+        "prompt_adherence": "UNTESTED",
+        "identity": "UNTESTED",
+        "product_fidelity": "UNTESTED",
+        "motion": "UNTESTED",
+        "background": "UNTESTED",
+        "audio": "UNTESTED",
+        "beat_sync": "UNTESTED",
+        "reference": "UNTESTED",
+        "continuation": "UNTESTED",
+        "failure_rates": "UNTESTED"
+      }
+    },
+    {
+      "tool_id": "HAILUO",
+      "name": "Hailuo / MiniMax",
+      "documented_model": "Hailuo 2.3 (tài liệu gói); model thực tế UNKNOWN",
+      "documented_claim": "Trang chính thức liệt kê video generation; tài liệu sản phẩm có image-to-video; giới hạn model chưa xác nhận.",
+      "source_urls": [
+        "https://platform.minimax.io/subscribe/token-plan",
+        "https://hailuoai.video/tools/image-to-video"
+      ],
+      "checked_date": "2026-11-27",
+      "documentation_status": "DOCUMENTED_NOT_RUNTIME_VERIFIED",
+      "runtime_status": "BLOCKED_TOOL",
+      "actual_version": null,
+      "render_count": 0,
+      "capability_validation": {
+        "prompt_adherence": "UNTESTED",
+        "identity": "UNTESTED",
+        "product_fidelity": "UNTESTED",
+        "motion": "UNTESTED",
+        "background": "UNTESTED",
+        "audio": "UNTESTED",
+        "beat_sync": "UNTESTED",
+        "reference": "UNTESTED",
+        "continuation": "UNTESTED",
+        "failure_rates": "UNTESTED"
+      }
+    },
+    {
+      "tool_id": "RUNWAY",
+      "name": "Runway",
+      "documented_model": "Gen-4.5 / Gen-4",
+      "documented_claim": "Gen-4.5 có text-to-video và image-to-video; Gen-4 tài liệu nêu 5/10s; không dùng chung giới hạn phiên bản.",
+      "source_urls": [
+        "https://help.runwayml.com/hc/en-us/articles/46974685288467-Creating-with-Gen-4-5",
+        "https://help.runwayml.com/hc/en-us/articles/37327109429011-Creating-with-Gen-4-Video"
+      ],
+      "checked_date": "2026-11-27",
+      "documentation_status": "DOCUMENTED_NOT_RUNTIME_VERIFIED",
+      "runtime_status": "BLOCKED_TOOL",
+      "actual_version": null,
+      "render_count": 0,
+      "capability_validation": {
+        "prompt_adherence": "UNTESTED",
+        "identity": "UNTESTED",
+        "product_fidelity": "UNTESTED",
+        "motion": "UNTESTED",
+        "background": "UNTESTED",
+        "audio": "UNTESTED",
+        "beat_sync": "UNTESTED",
+        "reference": "UNTESTED",
+        "continuation": "UNTESTED",
+        "failure_rates": "UNTESTED"
+      }
+    }
+  ],
+  "local": [
+    {
+      "tool_id": "FFMPEG",
+      "status": "AVAILABLE",
+      "evidence_or_blocker": "Đã xuất/đọc MP4 đối chứng 24/30s; không tạo sinh AI."
+    },
+    {
+      "tool_id": "OPENCV_AFFINE",
+      "status": "AVAILABLE_LIMITED",
+      "evidence_or_blocker": "Control dịch 6,-4 px; proxy camera, không 3D."
+    },
+    {
+      "tool_id": "GRABCUT",
+      "status": "LIMITED",
+      "evidence_or_blocker": "Control IoU 1; V019 bỏ sót tay áo, không đủ mask SKU."
+    },
+    {
+      "tool_id": "TRACKER_MIL",
+      "status": "LIMITED",
+      "evidence_or_blocker": "16 frame đối chứng; không multi-person ID/occlusion."
+    },
+    {
+      "tool_id": "HAAR_FACE_BOX",
+      "status": "LIMITED",
+      "evidence_or_blocker": "Chạy V085; không landmark, không nhận diện."
+    },
+    {
+      "tool_id": "LIBROSA_BEAT",
+      "status": "LIMITED",
+      "evidence_or_blocker": "Beat track, onset, tempogram chạy 8 nguồn và control; downbeat chưa xác nhận."
+    },
+    {
+      "tool_id": "POSE_MULTI_PERSON",
+      "status": "BLOCKED_TOOL",
+      "evidence_or_blocker": "Không có model weights chuyên dụng; mediapipe pip index không có bản khả dụng."
+    },
+    {
+      "tool_id": "HAND_TRACKING",
+      "status": "BLOCKED_TOOL",
+      "evidence_or_blocker": "Không có model/weights chuyên dụng đã xác minh."
+    },
+    {
+      "tool_id": "FACIAL_LANDMARK",
+      "status": "BLOCKED_TOOL",
+      "evidence_or_blocker": "Chỉ có face box, không landmark."
+    },
+    {
+      "tool_id": "VIDEO_LAYER_SEGMENTATION",
+      "status": "BLOCKED_TOOL",
+      "evidence_or_blocker": "GrabCut tĩnh không đạt mask SKU V019; thiếu model tracking mask."
+    },
+    {
+      "tool_id": "DEPTH_ESTIMATION",
+      "status": "BLOCKED_TOOL",
+      "evidence_or_blocker": "Không có weights xác minh."
+    },
+    {
+      "tool_id": "FOOT_CONTACT",
+      "status": "BLOCKED_TOOL",
+      "evidence_or_blocker": "Thiếu pose/ground annotation; có thể review thủ công."
+    },
+    {
+      "tool_id": "DOWNBEAT",
+      "status": "BLOCKED_TOOL",
+      "evidence_or_blocker": "Librosa beat track không xác nhận downbeat; thiếu model/ground truth."
+    },
+    {
+      "tool_id": "SOURCE_SEPARATION",
+      "status": "BLOCKED_TOOL",
+      "evidence_or_blocker": "Demucs package có nhưng chưa xác minh model weights; chưa chạy tách."
+    },
+    {
+      "tool_id": "AUDIO_FINGERPRINT",
+      "status": "LIMITED",
+      "evidence_or_blocker": "R001 có 1 cặp đã chạy; không thêm kiểm thử trong P001."
+    },
+    {
+      "tool_id": "MATERIAL_MOTION",
+      "status": "LIMITED",
+      "evidence_or_blocker": "ROI affine/flow proxy R001; chưa segment từng lớp."
+    }
+  ],
+  "test_evidence": [
+    "production_evidence/vision_results.json",
+    "production_evidence/audio_results.json",
+    "production_evidence/edl_results.json"
+  ],
+  "install_attempt": "pip index versions mediapipe --timeout 3 --retries 0: no matching distribution; no model downloaded or installed. No video generation connector discovered."
+}
